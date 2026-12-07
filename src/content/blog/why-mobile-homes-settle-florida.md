@@ -37,7 +37,7 @@ Every structure settles a little. A mobile home in Florida settles more, and mor
 
 Put those three together and you get the classic Florida pattern: a home that was dead level at setup drifts out of level within three to five years, usually on one side or one corner first.
 
-If you're already seeing sticking doors or sloped floors, don't wait for it to get worse. Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441) or [request a free written estimate](/contact/). We'll check every pier and tell you exactly where you stand, in writing, at no cost.
+If you're already seeing sticking doors or sloped floors, don't wait for it to get worse. Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441) or [request a free written estimate](/contact/). Ask for a check of every pier, in writing, at no cost.
 
 ## The Trouble With Sand: What's Really Under Marion County
 
@@ -57,15 +57,15 @@ If sand is the fuel, rain is the engine. Ask anyone who's owned a mobile home he
 
 Here's the cycle. Dry season firms the sand up. Then June arrives, afternoon storms drop an inch or two at a time, and the soil under your home saturates. Saturated sand loses bearing strength, so heavily loaded piers press deeper. Then the water drains away fast, because sand drains fast, and the grains settle into a slightly different, slightly lower arrangement. Repeat 60 or 70 times a season.
 
-That's why so many of our leveling calls come in September and October. Homeowners notice the changes after the wet season has done its work. We wrote a whole piece on this pattern in [why mobile homes settle after heavy rain](/blog/mobile-home-settling-after-rain/) if you want the deeper dive.
+That's why leveling requests tend to peak in September and October. Homeowners notice the changes after the wet season has done its work. We wrote a whole piece on this pattern in [why mobile homes settle after heavy rain](/blog/mobile-home-settling-after-rain/) if you want the deeper dive.
 
-Ramona in Belleview is a good example. Her double wide sat level for six years, then one wet August her back door started dragging on the frame and a hairline crack opened above the hallway arch. When we crawled under, three piers along the northeast corner had sunk almost an inch where a clogged gutter had been sheeting water off the roof edge all summer. The fix was a relevel with new shims and one replacement pad, $780 total, plus twenty minutes of her son's time cleaning the gutter so it wouldn't happen again.
+A common pattern is a home that sat level for years, then one wet August the back door starts dragging and a hairline crack opens above the hallway arch. Underneath, a few piers on one corner have sunk where a clogged gutter sheeted water off the roof edge all summer. The fix is a relevel with new shims and maybe a replacement pad, plus cleaning the gutter so it doesn't repeat.
 
 Drainage problems compound quietly. Standing water under a home doesn't just sink piers. It rots belly board, rusts anchors, and feeds mold. If you've got puddles under there after storms, start with our guide to [water pooling under a mobile home](/blog/water-under-mobile-home/), because fixing the water problem is half of fixing the settling problem.
 
 ## How Fast Do Mobile Homes Settle in Florida?
 
-There's no single number, but after years of crawling under homes across Marion, Sumter, and Citrus counties, we see consistent patterns.
+There's no single number, but the patterns are consistent.
 
 **New setups move the most.** The first two to three years after a home is set, the disturbed soil under the pads is still finding its final density. Some settling in year one and two is completely normal and usually even. This is why smart owners get a level check around year three.
 
@@ -73,13 +73,13 @@ There's no single number, but after years of crawling under homes across Marion,
 
 **One side always leads.** Settling almost never happens evenly. The wet side, the shaded side, or the downhill side drops first. That's why symptoms cluster: doors stick along one wall, floors slope toward one corner, skirting buckles on one run.
 
-Walt in Dunnellon learned this the hard way. He bought a 1998 single wide and skipped the underside check because the floors "felt fine." Two years later the kitchen end had dropped enough that cabinet doors swung open on their own. A downspout had been discharging against the skirting since before he bought the place, and the sand under two piers had washed into a low channel. His bill was $1,450: a full relevel, two new pier pads, and regrading a short swale to route the water away. Half of that cost was preventable with a $15 downspout extension.
+Skipping the underside check because the floors "felt fine" is a common mistake. A downspout discharging against the skirting can wash sand out from under a couple of piers, and a $15 downspout extension would have prevented half the repair bill.
 
-The honest rule of thumb for our area: plan on a professional relevel every three to five years, and get a check anytime symptoms show up. Our post on [how often a mobile home needs releveling](/blog/how-often-relevel-mobile-home/) breaks down the schedule by home age and lot condition.
+The honest rule of thumb for this area: plan on a professional relevel every three to five years, and get a check anytime symptoms show up. Our post on [how often a mobile home needs releveling](/blog/how-often-relevel-mobile-home/) breaks down the schedule by home age and lot condition.
 
 ## What Settling Costs to Fix in Ocala and Marion County
 
-Here's the part most homeowners actually want: real numbers. Settling repairs are far cheaper than most people fear, especially caught early. These are typical ranges we see across our service area.
+Here's the part most homeowners actually want: real numbers. Settling repairs are far cheaper than most people fear, especially caught early. These are typical ranges across the Ocala area.
 
 | Repair | Typical Cost | When You Need It |
 |---|---|---|
@@ -93,19 +93,19 @@ Here's the part most homeowners actually want: real numbers. Settling repairs ar
 
 That last row isn't a scare tactic, it's math. Settling itself is cheap to fix. What's expensive is what unlevel homes do over time: flexed plumbing joints that leak into the belly, subfloor that soaks and softens, doors and windows racked out of square. A $700 relevel skipped today has a way of becoming a $4,000 subfloor and plumbing job later. The full breakdown of what drives price up or down is in our [mobile home leveling cost guide](/mobile-home-leveling-cost/).
 
-Gene in Summerfield got the timing right. He was prepping his home for sale and his agent warned him the buyer's four-point inspection would flag anything unlevel. We found moderate settling along one beam, releveled it for $650, and gave him written documentation. The sale closed on schedule with zero inspection credits. His neighbor, same model home, ignored the same symptoms and ended up crediting a buyer $2,500 at closing for "foundation concerns" that would have cost a third of that to actually fix.
+Timing matters when selling. A buyer's four-point inspection can flag anything unlevel, so releveling and getting written documentation before listing can avoid inspection credits at closing that would have cost a fraction to actually fix.
 
-Want to know which category your home falls in? [Get a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We serve Ocala, Belleview, Summerfield, Silver Springs, Dunnellon, Lady Lake, Citra, and the rest of Marion, Sumter, and Citrus counties.
+Want to know which category your home falls in? [Get a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We cover Ocala, Belleview, Summerfield, Silver Springs, Dunnellon, Lady Lake, Citra, and the rest of Marion, Sumter, and Citrus counties.
 
 ## How to Slow Settling Down Under Your Home
 
-You can't change Florida's soil, but you can change how fast it moves. These five habits do more than anything else we've seen.
+You can't change Florida's soil, but you can change how fast it moves. These five habits do more than anything else.
 
 **Move roof water away from the home.** Gutters with downspout extensions that discharge at least four feet from the skirting. This is the single highest-value fix in Central Florida, period.
 
 **Check your grading once a year.** The ground should slope away from the home on all sides. Sand migrates, mulch builds up, and lots flatten out over time. A weekend with a rake can restore a proper slope on minor issues. If water is actively flowing under the home, that's a job for a pro with equipment.
 
-**Keep the crawl space dry and sealed.** A good vapor barrier keeps ground moisture from cycling up into your floor system, and intact [skirting in good condition](/mobile-home-skirting-ocala/) keeps blowing rain and animals out. If your barrier is torn or missing, our [vapor barrier service page](/vapor-barrier-ocala/) covers what replacement involves.
+**Keep the crawl space dry and sealed.** A good vapor barrier keeps ground moisture from cycling up into your floor system, and intact [skirting in good condition](/mobile-home-skirting-ocala/) keeps blowing rain and animals out. If your barrier is torn or missing, our [vapor barrier page](/vapor-barrier-ocala/) covers what replacement involves.
 
 **Do a marble-and-door check every season.** Roll a marble in a few rooms, swing every door, and eyeball your skirting line from across the yard. Ten minutes, four times a year. Our checklist of [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) tells you exactly what to look for.
 

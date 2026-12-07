@@ -2,7 +2,7 @@
 title: "Mobile Home Pier Replacement Cost: What to Expect Per Pier"
 navTitle: "Mobile Home Pier Replacement"
 metaTitle: "Mobile Home Pier Replacement Cost: Per Pier Prices"
-metaDescription: "Mobile home pier replacement cost runs $150 to $600 per pier in Central Florida. See real Ocala area prices, what drives the bill, and when to call a pro."
+metaDescription: "Mobile home pier replacement cost runs $150 to $600 per pier in Central Florida. See typical Ocala area prices, what drives the bill, and when to call a pro."
 primaryKeyword: "mobile home pier replacement cost"
 secondaryKeywords: "cost to replace mobile home piers, pier replacement cost per pier, mobile home pier repair cost, replacing piers under a mobile home"
 publishedDate: "2026-08-28"
@@ -23,11 +23,11 @@ One cracked pier can cost you around $300 to replace today, or a few thousand do
 
 So let's get straight to it. Mobile home pier replacement cost in Central Florida typically runs $150 to $600 per pier, installed. Most homeowners in Marion County land in the $250 to $400 range for a standard concrete block pier with a new pad and cap. Replace a handful during a releveling job and you're usually looking at $800 to $2,500 total, not a second mortgage.
 
-In this guide, we'll break down what you pay per pier, why prices swing so much, and what real jobs in Belleview, Dunnellon, and Citra actually cost. We'll also cover when a pier can be repaired instead of replaced, because sometimes the answer is a $40 shim adjustment, not a $400 pier.
+In this guide, we'll break down what you pay per pier, why prices swing so much, and what typical jobs in the Ocala area cost. We'll also cover when a pier can be repaired instead of replaced, because sometimes the answer is a $40 shim adjustment, not a $400 pier.
 
 ## What Mobile Home Pier Replacement Cost Looks Like Per Pier
 
-Here's the honest range we see across Ocala and Marion County, plus Sumter and Citrus counties:
+Here's the typical range across Ocala and Marion County, plus Sumter and Citrus counties:
 
 - **Single pier replacement (standard block):** $150 to $400
 - **Pier with new footing pad:** $250 to $500
@@ -37,7 +37,7 @@ Here's the honest range we see across Ocala and Marion County, plus Sumter and C
 
 Why the wide range? A pier isn't just a stack of blocks. The price includes crawling under the home, jacking the frame safely, removing the failed pier, setting a new footing on stable soil, stacking and capping the new pier, and lowering the home back onto it. Labor and access are most of the bill, not the concrete.
 
-That's also why replacing five piers doesn't cost five times as much as replacing one. Once a crew is under the home with jacks set, each additional pier gets cheaper. Expect a minimum service charge of around $300 to $500 for any single-pier visit, because the setup work is the same whether we replace one pier or eight.
+That's also why replacing five piers doesn't cost five times as much as replacing one. Once a crew is under the home with jacks set, each additional pier gets cheaper. Expect a minimum service charge of around $300 to $500 for any single-pier visit, because the setup work is the same whether it's one pier or eight.
 
 If you're seeing sloping floors or doors that stick along with a bad pier, the smart move is a full inspection first. We check every pier, not just the obvious one, and give you a free written estimate before anything gets jacked up. Call us at [(352) 820-4441](tel:+13528204441) or [request your free estimate here](/contact/).
 
@@ -69,37 +69,27 @@ Here's what actually kills piers around here:
 
 **Cracked blocks.** Concrete blocks handle compression well, but once a home goes out of level, blocks start carrying weight at an angle. That's when they crack and crumble.
 
-**Bad original installation.** We still find piers set on bare sand with no pad, or stacked with the block cores facing sideways. Pre-1976 homes are the usual suspects, but we've seen it on homes from the 2000s too.
+**Bad original installation.** Piers set on bare sand with no pad, or stacked with the block cores facing sideways, turn up in poor installs. Pre-1976 homes are the usual suspects, but newer homes can have it too.
 
 The good news: pier failure is slow and it announces itself. Doors that won't latch, cracks at window corners, a bounce in the hallway floor. If you're seeing those signs, pay attention, because pier problems and leveling problems are usually the same problem.
 
 ## What Drives Your Pier Replacement Cost Up or Down
 
-Two neighbors can call us the same week and get quotes that differ by $1,000. Here's why.
+Two neighbors can get quotes that differ by $1,000. Here's why.
 
 **Number of piers.** The biggest factor, obviously. A single wide typically sits on 12 to 20 piers, a double wide on 24 to 40 plus centerline supports. Replacing 3 piers is a half-day job. Replacing 15 is a full releveling project.
 
 **Access under the home.** A home with 30 inches of clearance and removable skirting panels is fast. A home sitting 14 inches off the grade with mud underneath takes twice as long, and time is money.
 
-**Soil condition.** If the old pier failed because of washout or soft soil, we can't just set a new pier in the same hole. Larger footings, ABS pads, or compacted fill add $50 to $150 per pier but stop you from paying for this again in five years.
+**Soil condition.** If the old pier failed because of washout or soft soil, you can't just set a new pier in the same hole. Larger footings, ABS pads, or compacted fill add $50 to $150 per pier but stop you from paying for this again in five years.
 
-**Whether leveling is included.** Here's something a lot of homeowners miss: you almost never replace piers without releveling, because the home has already shifted by the time a pier fails. Many contractors, us included, bundle pier replacement into a leveling job. A full [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) with a few pier replacements included often costs less than paying for the two jobs separately. Our post on [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/) walks through that bundle math.
+**Whether leveling is included.** Here's something a lot of homeowners miss: you almost never replace piers without releveling, because the home has already shifted by the time a pier fails. Many contractors bundle pier replacement into a leveling job. A full [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) with a few pier replacements included often costs less than paying for the two jobs separately. Our post on [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/) walks through that bundle math.
 
-**Tie-down condition.** While we're under the home, we check anchors and straps. Rusted anchors don't change your pier bill, but replacing them in the same visit saves you a second service charge. It also matters for insurance, since Florida's four-point inspections look hard at tie-downs. See our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) for what that adds.
+**Tie-down condition.** While a crew is under the home, it's worth checking anchors and straps. Rusted anchors don't change your pier bill, but replacing them in the same visit saves you a second service charge. It also matters for insurance, since Florida's four-point inspections look hard at tie-downs. See our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) for what that adds.
 
 **Permits.** In Florida, structural work on manufactured homes may require a permit and, in some cases, an installer license. Marion County handles mobile home permits through its building department, and the state regulates installers under the Department of Highway Safety and Motor Vehicles. HUD sets the federal construction standards for the homes themselves, which you can read at [hud.gov](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome). A legitimate contractor handles permitting for you and includes it in the quote.
 
-## Real Pier Replacement Jobs Around Marion County
-
-Numbers on a page are one thing. Here's what actual jobs look like.
-
-**Ray in Belleview: 4 piers, $1,150.** Ray noticed his back door dragging and a crack over the kitchen window. Under his 1998 double wide, we found four piers along the marriage line had settled after a wet summer. Two needed full replacement with new pads, two just needed re-stacking and shims. Total came to $1,150 including releveling that section of the home. His door closed right that same afternoon.
-
-**Donna in Dunnellon: full releveling with 9 pier replacements, $2,850.** Donna's single wide near the Rainbow River sat on piers with no footing pads, installed sometime in the 1980s. Nine piers had sunk or cracked. We replaced all nine with block piers on ABS pads, adjusted the rest, and releveled the whole home. At $2,850 total, her per-pier cost worked out to far less than piecemeal repairs would have, and the floors stopped bouncing for the first time in years.
-
-**Marcus in Citra: 1 emergency pier, $425.** Marcus was under contract to sell when the buyer's inspector flagged a crumbled pier under the master bedroom. Closing was in six days. We got out there in two, replaced the pier with a new footing, and gave him written documentation for the buyer's lender. $425 total, and the sale closed on time.
-
-If you've got an inspection deadline or an insurance issue breathing down your neck, that's exactly what our emergency line is for. Call [(352) 820-4441](tel:+13528204441) any time, day or night.
+If you've got an inspection deadline or an insurance issue, call [(352) 820-4441](tel:+13528204441) and say so.
 
 ## Can You Replace a Mobile Home Pier Yourself?
 
@@ -111,13 +101,13 @@ There's also the accuracy problem. Set the new pier an eighth of an inch too hig
 
 The DIY math rarely works anyway. By the time you rent jacks, buy blocks, pads, caps, and shims, you've spent $150 to $250 to do one pier, without insurance, without a warranty, and without anyone checking the other 25 piers. Worker safety agencies treat work under supported loads as a serious hazard for good reason; OSHA's guidance on jacking and cribbing safety at [osha.gov](https://www.osha.gov/) applies to pros, and the risks don't shrink for homeowners.
 
-If you want to understand what a proper crew does step by step, we've written about the full process. The short version: let someone with insurance crawl under the house.
+The short version: let someone with insurance crawl under the house.
 
 ## How to Keep Pier Costs Down Long Term
 
 The cheapest pier is the one you never have to replace. A few habits make a real difference in Florida:
 
-**Fix drainage first.** Gutters, downspout extensions, and grading that moves water away from the skirting will do more for your piers than any upgrade. Most washout failures we see were preventable with $200 of drainage work.
+**Fix drainage first.** Gutters, downspout extensions, and grading that moves water away from the skirting will do more for your piers than any upgrade. Most washout failures are preventable with $200 of drainage work.
 
 **Get under the home once a year.** Or have someone do it. A 20-minute look catches a tipping pier while it's still a $100 re-stack instead of a $400 replacement plus subfloor damage.
 

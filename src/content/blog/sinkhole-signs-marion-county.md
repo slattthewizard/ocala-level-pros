@@ -15,7 +15,7 @@ faq:
   - question: "Will my insurance cover sinkhole damage to a mobile home?"
     answer: "Florida law requires insurers to offer catastrophic ground cover collapse coverage, which pays when the ground abruptly collapses, the home is condemned, and the damage is visible. Full sinkhole loss coverage, which pays for less dramatic sinkhole damage, is an optional endorsement many owners skip. Read your specific policy, because the two coverages pay in very different situations. Document everything with dated photos from the first sign onward, since claims often hinge on timelines."
   - question: "Can releveling fix a home over a sinkhole?"
-    answer: "No, and any contractor who says otherwise is selling you the wrong fix. Releveling restores a home over stable soil, and it's the right repair for the vast majority of sunken piers in our area. If the soil itself is raveling into a void, the ground needs stabilization by a geotechnical specialist first, usually through compaction grouting. After the ground is certified stable, releveling is the finishing step, not the cure."
+    answer: "No, and any contractor who says otherwise is selling you the wrong fix. Releveling restores a home over stable soil, and it's the right repair for the vast majority of sunken piers in this area. If the soil itself is raveling into a void, the ground needs stabilization by a geotechnical specialist first, usually through compaction grouting. After the ground is certified stable, releveling is the finishing step, not the cure."
   - question: "How do I tell sinkhole activity from normal settling after heavy rain?"
     answer: "Rain-related settling is broad, gradual, and worst where drainage is poor, and it usually stabilizes once the soil dries. Sinkhole activity is concentrated, often circular, and keeps progressing in dry weather. If the same spot keeps dropping after repairs, or a depression deepens without rain, treat it as a soil problem, not a leveling problem. Our post on mobile home settling after rain covers the drainage side in detail."
 ---
@@ -23,7 +23,7 @@ Here's a number that surprises most folks: Florida logs more reported sinkholes 
 
 The good news is that most of what looks scary turns out to be ordinary settling. The trick is knowing the difference. This guide walks through the real sinkhole signs Marion County mobile home owners should watch for, how to tell them apart from normal soil movement, and what it actually costs to get answers.
 
-We level and support mobile homes across Marion, Sumter, and Citrus counties every week, so we see both sides: homes that just need a relevel, and the rare ones that need a geologist. Let's sort out which is which.
+Some homes just need a relevel, and the rare ones need a geologist. Let's sort out which is which.
 
 ## Why Marion County Sits in Sinkhole Country
 
@@ -39,7 +39,7 @@ Two types matter for homeowners:
 
 Mobile homes actually give you an advantage here that site-built homes don't. Because your home sits on piers over a crawl space, the ground underneath is visible. You can literally look at the soil your home stands on, which means problems tend to announce themselves early if you know what to look for.
 
-If you're not sure your setup is even stable to begin with, our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/) includes a full pier and soil check. Or just call us at [(352) 820-4441](tel:+13528204441) and describe what you're seeing. That first conversation is free, and we'll tell you straight whether it sounds like settling or something worth escalating.
+If you're not sure your setup is even stable to begin with, see our page on [mobile home leveling in Ocala](/mobile-home-leveling-ocala/). Or just call [(352) 820-4441](tel:+13528204441) and describe what you're seeing. That first conversation is free.
 
 ## Sinkhole Warning Signs Marion County Homeowners Notice First
 
@@ -71,7 +71,7 @@ This is where mobile home owners have the edge. Twice a year, take a flashlight 
 
 Inside the home, the signs echo what's happening below. Doors that suddenly won't latch, cracks that appear over doorways and windows, and floors that develop a slope all track ground movement. The catch is that every one of those symptoms is also a symptom of ordinary settling. Our guide on [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) walks through the common, non-scary causes first, because that's where most homes land.
 
-Here's a real example. Ruth in Belleview called us last spring convinced she had a sinkhole. Her back door had stopped latching, her hallway felt tilted, and a crack had opened over the kitchen window. She'd already gotten a quote for $2,500 of engineering work. We crawled the home first and found four piers on the north side had settled into soil that stayed wet from a misdirected gutter downspout. The fix was a relevel and new pier pads for $680, plus a $40 downspout extension she installed herself. No sinkhole, no engineer needed.
+A common pattern is a homeowner convinced they have a sinkhole because the back door stopped latching, the hallway feels tilted, and a crack opened over a window, and who has already been quoted for engineering work. Crawling the home first often shows a few piers settled into soil kept wet by a misdirected gutter downspout. The fix is a relevel, new pier pads, and a downspout extension, not an engineer.
 
 ## Sinkhole or Settling? How to Tell the Difference
 
@@ -88,15 +88,15 @@ Still, there are patterns that point one way or the other. Use this table as a f
 | Yard clues | None, or general low spots after rain | Leaning posts, dying patch of grass, new pond |
 | After releveling | Home stays level for years | Same section drops again within months |
 
-That last row matters most. A properly releveled mobile home on stable soil should hold its level for three to five years or more. If we relevel a section and it sinks again in six months, we tell the homeowner plainly that the soil needs professional evaluation, and we help them find a licensed geotechnical firm. Releveling over an active void just buries the evidence.
+That last row matters most. A properly releveled mobile home on stable soil should hold its level for three to five years or more. If a releveled section sinks again in six months, the soil needs professional evaluation by a licensed geotechnical firm. Releveling over an active void just buries the evidence.
 
-Marcus in Dunnellon lived that sequence two years ago. His double-wide's southwest corner dropped, got releveled by another outfit, then dropped again inside a season. When he called us, we found a two-foot-wide cone of raveling sand under that corner and a matching depression in the yard outside the skirting. We told him not to spend another dollar on leveling until the ground was tested. A geotechnical firm ran soil borings for $2,400, confirmed an active raveling zone, and his insurance carrier handled remediation from there. Total ground stabilization came in around $17,000, covered under his policy's catastrophic ground cover collapse provision. The $2,400 test protected a claim worth many times that.
+A different pattern: one corner drops, gets releveled, then drops again inside a season. Under that corner there's a cone of raveling sand and a matching depression in the yard outside the skirting. At that point, stop spending on leveling until a geotechnical firm tests the ground. Soil borings confirm or rule out an active raveling zone, and a confirmed one can be handled under a catastrophic ground cover collapse provision if the policy has it. The test is a small cost next to the claim it can support.
 
 ## What Sinkhole Checks and Repairs Actually Cost
 
-Money questions deserve straight answers, so here are the ranges we see homeowners in Marion, Sumter, and Citrus counties actually pay.
+Money questions deserve straight answers, so here are the ranges homeowners in Marion, Sumter, and Citrus counties typically pay.
 
-A visual under-home inspection from a leveling contractor runs $150 to $400, and many companies, ours included, credit it toward repair work. A full geotechnical investigation with soil borings runs $1,500 to $4,000 depending on how many borings the engineer needs. Ground stabilization for a confirmed sinkhole, usually compaction grouting, runs $10,000 to $40,000 or more, though that's the scenario insurance most often covers.
+A visual under-home inspection from a leveling contractor runs $150 to $400, and many companies credit it toward repair work. A full geotechnical investigation with soil borings runs $1,500 to $4,000 depending on how many borings the engineer needs. Ground stabilization for a confirmed sinkhole, usually compaction grouting, runs $10,000 to $40,000 or more, though that's the scenario insurance most often covers.
 
 Compare that to the routine fixes. A standard relevel runs $450 to $1,200 for most single-wides and $800 to $2,500 for double-wides, and our [mobile home leveling cost guide](/mobile-home-leveling-cost/) breaks down what moves the price. Replacing a few sunken piers typically adds $150 to $300 per pier.
 
@@ -104,7 +104,7 @@ The math tells you the smart order of operations. Spend a couple hundred dollars
 
 One more cost angle Florida owners should know. Standard homeowners policies here must offer coverage for catastrophic ground cover collapse by law, but full sinkhole coverage is an optional add-on with its own deductible. Pull out your policy and check which one you carry before you ever need it. If you're buying a home, fold this into your due diligence before you sign anything.
 
-Denise in Summerfield learned the value of checking early. She noticed her skirting buckling along one side and a soft dip in the lawn beside it. Our inspection found the piers fine but the perimeter soil eroding from roof runoff, cutting a channel that mimicked subsidence. A $520 relevel of two piers and a gutter fix ended it. She'd been quoted $3,000 by a company that wanted to "stabilize" the whole side of the home without ever crawling under it.
+Buckling skirting along one side and a soft dip in the lawn beside it can also be perimeter soil eroding from roof runoff, cutting a channel that mimics subsidence. A look under the home and a gutter fix can end it, which is why a company that wants to "stabilize" a whole side of the home without ever crawling under it deserves a second opinion.
 
 ## What to Do the Day You Spot Something
 
@@ -122,7 +122,7 @@ Keep this simple sequence handy.
 
 Watch the yard, check the crawl space twice a year, photograph changes, and act on patterns instead of single scary moments.
 
-If something under your home doesn't look right, don't sit on it and don't panic either. [Request a free written estimate](/contact/) or call our line at (352) 820-4441, which is answered 24/7 for inspection deadlines and time-sensitive situations. We'll tell you honestly whether you need us, an engineer, or nobody at all.
+If something under your home doesn't look right, don't sit on it and don't panic either. [Request a free written estimate](/contact/) or call (352) 820-4441 to find out whether you need a leveling pro, an engineer, or nobody at all.
 
 ## Frequently Asked Questions
 
@@ -136,7 +136,7 @@ Florida law requires insurers to offer catastrophic ground cover collapse covera
 
 ### Can releveling fix a home over a sinkhole?
 
-No, and any contractor who says otherwise is selling you the wrong fix. Releveling restores a home over stable soil, and it's the right repair for the vast majority of sunken piers in our area. If the soil itself is raveling into a void, the ground needs stabilization by a geotechnical specialist first, usually through compaction grouting. After the ground is certified stable, releveling is the finishing step, not the cure.
+No, and any contractor who says otherwise is selling you the wrong fix. Releveling restores a home over stable soil, and it's the right repair for the vast majority of sunken piers in this area. If the soil itself is raveling into a void, the ground needs stabilization by a geotechnical specialist first, usually through compaction grouting. After the ground is certified stable, releveling is the finishing step, not the cure.
 
 ### How do I tell sinkhole activity from normal settling after heavy rain?
 

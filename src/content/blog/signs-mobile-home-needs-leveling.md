@@ -21,7 +21,7 @@ faq:
 ---
 Drop a marble on your kitchen floor. If it rolls to the same corner every time, your home is trying to tell you something.
 
-Here in Marion County, we look at unlevel mobile homes every week, and most owners had no idea anything was wrong until a door stopped latching or a crack showed up over a window. The good news is that the signs a mobile home needs leveling are easy to spot once you know what to look for. Catch them early and you're usually looking at a few hundred dollars. Ignore them for a year or two and the bill can triple, because an unlevel frame slowly damages everything attached to it.
+Here in Marion County, most owners of an unlevel mobile home had no idea anything was wrong until a door stopped latching or a crack showed up over a window. The good news is that the signs a mobile home needs leveling are easy to spot once you know what to look for. Catch them early and you're usually looking at a few hundred dollars. Ignore them for a year or two and the bill can triple, because an unlevel frame slowly damages everything attached to it.
 
 This guide walks through the 7 signs your mobile home needs leveling, what each one means, real numbers from jobs around Ocala, and how to tell the difference between "keep an eye on it" and "call somebody this week."
 
@@ -59,8 +59,6 @@ Patching drywall on a home that's still out of level is throwing money away. The
 
 Walk your hallway. Does the floor flex under your heel? Does a spot near the bathroom feel spongy? Floors are where unlevel homes get expensive, because a sagging frame lets the subfloor flex beyond what it was built for, and in Florida that flexing often pairs up with moisture damage from below.
 
-Mike and Donna in Summerfield noticed a soft spot outside their master bathroom in early 2025 and figured they'd deal with it later. By the time we crawled under the home fourteen months on, three piers had settled, the belly board was torn, and the subfloor in two rooms was rotted. The relevel was $850. The subfloor repair was another $2,250. Total: $3,100 for a problem that started as an $850 fix.
-
 Soft floors don't always mean leveling alone will solve it, so read our guide to [soft spots in mobile home floors](/blog/soft-spots-mobile-home-floor/) before assuming the worst. But bounce plus a slope you can feel is a strong signal the piers underneath need attention.
 
 ### 4. Skirting That Buckles, Bulges, or Pulls Away
@@ -89,7 +87,7 @@ A 4-foot level on the floor confirms it. Anything past about half a bubble off a
 
 ## What Releveling Costs in Marion County
 
-Here's the honest math on why early action pays. These are typical ranges we see across Ocala, Belleview, Summerfield, Dunnellon, and the surrounding area. Your written estimate may differ based on home size and access, but this is the ballpark.
+Here's the honest math on why early action pays. These are typical ranges across Ocala, Belleview, Summerfield, Dunnellon, and the surrounding area. Your written estimate may differ based on home size and access, but this is the ballpark.
 
 | Job | Typical Cost Range | When You Need It |
 |---|---|---|
@@ -100,8 +98,6 @@ Here's the honest math on why early action pays. These are typical ranges we see
 | Relevel plus belly board and vapor barrier work | $1,800 to $4,000 | Moisture damage underneath from prolonged settling |
 
 The pattern is clear. A plain relevel is a few hundred to about fifteen hundred dollars. Every season you wait adds the chance that "relevel" becomes "relevel plus," and the plus is where costs jump. Our [mobile home leveling cost guide](/mobile-home-leveling-cost/) breaks down every factor that moves the price.
-
-One more real example. Ray in Dunnellon called us two weeks before closing on the sale of his double wide. The buyer's inspector had flagged an unlevel frame and two deteriorated piers, and the buyer wanted $5,000 off the price. We releveled the home and replaced both piers for $1,340, provided documentation, and the sale closed at full price. If you're selling, get ahead of the inspector. It's almost always cheaper.
 
 Want a real number for your home instead of a range? [Request a free written estimate](/contact/) and we'll put it on paper, no pressure and no phone tag required.
 
@@ -126,7 +122,7 @@ Call a professional when you see any two of the seven signs at the same time, wh
 
 Here's what the visit looks like with us. We come out, take laser and water level readings across the frame, inspect every pier, and hand you a written estimate on the spot. If the home checks out level, we tell you that too and you've lost nothing, because the estimate is free. Most relevels are done in a single day, and we're in [Ocala](/mobile-home-leveling-ocala/), Belleview, Summerfield, Silver Springs, Dunnellon, Lady Lake, and Citra constantly.
 
-If you've got an insurance deadline or a closing bearing down on you, our emergency line runs 24/7. Call [(352) 820-4441](tel:+13528204441) or [request your free estimate online](/contact/). Ten minutes on the phone now beats a subfloor bill next year.
+If you've got an insurance deadline or a closing bearing down on you, call [(352) 820-4441](tel:+13528204441) or [request your free estimate online](/contact/). Ten minutes on the phone now beats a subfloor bill next year.
 
 ## Frequently Asked Questions
 

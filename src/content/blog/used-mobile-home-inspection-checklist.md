@@ -23,7 +23,7 @@ That $45,000 single wide in Silver Springs could be the best deal you make all y
 
 The difference between those two outcomes usually comes down to one afternoon with a flashlight and a good used mobile home inspection checklist. Most buyers walk the kitchen, flush a toilet, check the AC, and sign. Almost nobody crawls under the home, and that's exactly where the expensive surprises live.
 
-We level, anchor, and repair mobile homes all over Ocala and Marion County, and a big chunk of our calls come from people who bought a used home three months ago and are just now finding out what the seller didn't mention. This checklist is built from what we see under those homes every week.
+A common story is a buyer who finds out three months after closing what the seller didn't mention. This checklist is built around the problems that most often turn up under used homes.
 
 ## Why You Need a Used Mobile Home Inspection Checklist Before You Sign
 
@@ -35,7 +35,7 @@ And the stakes aren't small. A home that needs releveling, new anchors, and subf
 
 There's an insurance angle too. Florida insurers routinely require a four point inspection or proof of proper tie-downs before they'll write a policy on an older mobile home. If the home can't pass, you can end up owning a home you can't insure. Our guide to the [four point inspection for mobile homes](/blog/four-point-inspection-mobile-home/) covers that process in detail.
 
-If you're already looking at a specific home and want a second set of trained eyes under it, [reach out for a free written estimate](/contact/). We inspect the foundation system, document what we find with photos, and put repair numbers on paper you can take straight into negotiations.
+If you're already looking at a specific home and want a second set of trained eyes under it, [reach out for a free written estimate](/contact/) and we'll connect you with a local pro. A good foundation inspection documents what's found with photos and puts repair numbers on paper you can take straight into negotiations.
 
 ## Under the Home: The First 4 Checks on the List
 
@@ -81,7 +81,7 @@ Hairline cracks at drywall seams are normal in an older home. Diagonal cracks ra
 
 Check ceilings for brown stains, especially around vents and in corners. In the bathrooms and kitchen, look under sinks for old leak damage. Ask the seller the age of the roof, water heater, and AC. These aren't foundation items, but they're the other big-ticket repairs, and insurers will ask about all of them.
 
-A quick note on real numbers: Ray and Donna were under contract on a 1998 double wide in Belleview last year. The home showed beautifully inside. Under it, an inspection found eleven piers shimmed out with scrap lumber and a low corner that had dropped almost two inches. They took the report back to the seller and negotiated $4,500 off the price. The actual releveling job cost them $1,300. That afternoon under the home paid for itself three times over.
+A common pattern is a home that shows beautifully inside while the underside has piers shimmed out with scrap lumber and a low corner that has dropped an inch or two. Taking a written inspection report back to the seller can win a price reduction that's larger than the cost of the relevel itself.
 
 ## Paperwork, Wind Zone, and Insurance: Checks 9 Through 12
 
@@ -103,13 +103,13 @@ Ask the seller for any existing tie-down certification or a recent four point in
 
 Verify the title is clean and matches the seller's name. In Florida, mobile home titles run through the state's motor vehicle system, and [FLHSMV's mobile home page](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/) explains how titling works, including homes that have been converted to real property. Also ask about permits for any additions, porches, or roof-overs. Unpermitted additions are a common four point inspection failure.
 
-Linda in Summerfield learned the insurance lesson the hard way. She paid cash for a tidy 2003 single wide, then called for insurance. The carrier wanted proof of anchoring, and the inspection found more than half her straps rusted through near the ground. The anchor and strap work came to $2,700 before she could bind a policy. Nothing about the house had changed, but her first month of ownership cost a lot more than she planned.
+Insurance is another common surprise. A buyer pays cash for a tidy home, then the carrier asks for proof of anchoring and the inspection finds many straps rusted through near the ground. The anchor and strap work has to be done before a policy can bind, so budget for it going in.
 
-If you want the foundation side of this checklist handled by someone who does it every day, call us at [(352) 820-4441](tel:+13528204441). We work pre-purchase inspections all over Marion, Sumter, and Citrus counties, and we keep a 24/7 line open for buyers up against closing deadlines.
+If you want the foundation side of this checklist handled by a local pro, call [(352) 820-4441](tel:+13528204441). Pre-purchase inspections are available across Marion, Sumter, and Citrus counties, so mention it if you're up against a closing deadline.
 
 ## What Repairs Actually Cost in Marion County
 
-Use these ranges to turn inspection findings into negotiation numbers. Every home is different, but these reflect what we commonly see locally.
+Use these ranges to turn inspection findings into negotiation numbers. Every home is different, but these are typical for the area.
 
 | Problem found | Typical repair | Common cost range |
 |---|---|---|
@@ -120,9 +120,9 @@ Use these ranges to turn inspection findings into negotiation numbers. Every hom
 | Soft spots and subfloor rot | Subfloor repair | $300 to $3,000+ |
 | Damaged or missing skirting | Skirting replacement | $1,000 to $3,500 |
 
-Two things jump out from that table. First, no single item is usually a deal killer on its own. Second, they stack fast. A neglected home can need four of these at once, and now you're looking at a five-figure problem. For a deeper breakdown of what drives the biggest line item, read our post on [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/).
+Two things jump out from that table. First, no single item is usually a deal killer on its own. Second, they stack fast. A neglected home can need four of these at once, and now you're looking at a five-figure problem. Our post on [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/) breaks down what drives the biggest line item.
 
-Carl ran into the stacking problem in Dunnellon. The 1995 double wide he was eyeing was priced $8,000 under comparable homes, which felt like a win. Our look underneath found a shredded vapor barrier, two rotted subfloor sections, and standing water from a bad gutter setup. Total estimated repairs: about $7,800. He didn't walk away, but he went back to the table with our written estimate and got the seller to split the cost. Without the inspection, that "discount" was no discount at all.
+A common pattern is a home priced thousands under comparable homes that turns out to have a shredded vapor barrier, rotted subfloor sections, and standing water from a bad gutter setup. Taking a written repair estimate back to the seller can get the cost split. Without the inspection, that "discount" may be no discount at all.
 
 ## Mobile Home Inspection Before Buying: When to Bring In a Pro
 
@@ -139,7 +139,7 @@ A professional foundation inspection also gives you something a flashlight can't
 
 One more honest tip: don't rely on the seller's handyman or a general home inspector who has never worked on manufactured homes. Mobile home foundations are their own trade, with their own standards. Ask whoever inspects the home how many mobile homes they've been under, and see our page on [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) for what a proper foundation evaluation covers.
 
-Ready to look at a home this week? [Request your free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We're licensed and insured, we put every finding in writing, and if you're up against a closing date or an insurance deadline, our emergency line runs 24/7.
+Ready to look at a home this week? [Request your free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). Estimates are free and in writing, and if you're up against a closing date or an insurance deadline, mention it up front.
 
 ## Frequently Asked Questions
 

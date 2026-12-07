@@ -19,7 +19,7 @@ faq:
   - question: "What happens if my tie-downs fail a 4-point inspection?"
     answer: "Usually the insurer gives you a window to fix the problems and submit proof, often photos and a contractor's invoice or an engineer's letter. If you don't respond, the policy can be declined or non-renewed. Most tie-down corrections around Ocala cost between a few hundred dollars and about $3,000, and once documented, coverage typically moves forward."
 ---
-Quick question: when did anyone last crawl under your home and actually look at the straps holding it to the ground? If you can't remember, you're in good company. Most owners we meet around Ocala have never seen their own tie-downs, and plenty are surprised to learn the state has rules about them at all.
+Quick question: when did anyone last crawl under your home and actually look at the straps holding it to the ground? If you can't remember, you're in good company. Most owners around Ocala have never seen their own tie-downs, and plenty are surprised to learn the state has rules about them at all.
 
 Florida mobile home tie down requirements aren't complicated once someone translates them out of code language. That's what this article does. We'll cover who writes the rules, what your wind zone means, how many anchors your home probably needs, what fixes cost in Marion County, and why your insurance company suddenly cares so much.
 
@@ -35,9 +35,9 @@ The state side is the Florida Department of Highway Safety and Motor Vehicles, w
 
 Here's the plain-English version of why the rules exist. A mobile home sitting on piers is heavy, but it's not attached to the earth. Wind doesn't just push on a home, it lifts it, the same way air lifts an airplane wing. Tie-downs are steel straps that run from the home's frame (and sometimes over the roof) to anchors screwed four feet or more into the ground. They turn "sitting on blocks" into "connected to the ground."
 
-That connection is what the state inspects, what insurance companies ask about, and what we spend a lot of our week fixing.
+That connection is what the state inspects and what insurance companies ask about.
 
-Not sure where your home stands? Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441) and we'll take a look. The written estimate is free, and we'll tell you honestly if everything's fine down there.
+Not sure where your home stands? Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441) to get a free written estimate from a local pro.
 
 ## Florida Mobile Home Tie-Down Requirements by Wind Zone
 
@@ -72,13 +72,13 @@ Let's get concrete about the hardware, because this is where inspections pass or
 
 **Anchors.** The standard ground anchor is a steel shaft, usually four feet long, with helix blades that screw into the soil. In Central Florida's sandy soil, stabilizer plates matter a lot. A stabilizer plate is a flat steel plate driven in beside the anchor head that keeps the anchor from slicing sideways through sand under load. Around here, an anchor without one is often an anchor that moves.
 
-**Straps.** Code calls for galvanized steel strapping, typically 1.25 inches wide, rated with the anchor as a system. Straps must be tight, not rusted through, and not spliced with baling wire or ratchet straps from the hardware store. Yes, we've seen both.
+**Straps.** Code calls for galvanized steel strapping, typically 1.25 inches wide, rated with the anchor as a system. Straps must be tight, not rusted through, and not spliced with baling wire or ratchet straps from the hardware store. Both turn up.
 
 **Spacing.** Frame ties are spaced along the home's main steel beams, generally no more than about 5 feet 4 inches apart in Zone II installs, closer in Zone III. The ends of the home need ties near each corner. Longitudinal ties go at the ends of the home to stop it from sliding lengthwise.
 
 **Connections.** Every strap connects to the anchor with a bolt-and-buckle tensioning head. The strap wraps the frame beam or attaches with an approved connector, never hooked over a bolt head or wrapped around plumbing.
 
-Here's a real example of why the details matter. Ruth in Belleview called us after her insurance company sent a non-renewal notice following a 4-point inspection. Her 1987 single wide had the right number of anchors, but eleven of them had rusted through at the soil line and several straps had lost all tension. We replaced the failed anchors, added stabilizer plates, and re-tensioned the system for $1,850. Her agent accepted our documentation and the policy was reinstated. The home hadn't moved an inch in 35 years, but the paperwork and the steel both have to hold up.
+A common pattern is a home with the right number of anchors, but with many rusted through at the soil line and straps that have lost tension. That's how a home fails a 4-point inspection with the paperwork looking fine.
 
 If your straps look orange and flaky, start with our post on [rusted mobile home anchors](/blog/rusted-mobile-home-anchors/), then have someone qualified confirm what you're seeing.
 
@@ -86,7 +86,7 @@ If your straps look orange and flaky, start with our post on [rusted mobile home
 
 Tie-down work is one of the more affordable structural fixes on a mobile home, especially compared to what failing an inspection can cost you in premiums or a lost sale.
 
-Here's what we typically see locally:
+Here's what typical local ranges look like:
 
 | Job | Typical cost range | When you need it |
 |---|---|---|
@@ -100,7 +100,7 @@ Here's what we typically see locally:
 
 Prices move with anchor count, soil, and how much junk is under the home, so treat these as honest ranges. We break the numbers down further in our guide to [mobile home tie-down cost](/blog/mobile-home-tie-down-cost/).
 
-Timing matters more than most people expect. Mike in Summerfield was buying a 2004 double wide last spring, and his lender required a foundation certification. The inspection found no longitudinal ties and six loose straps. Because he caught it before closing, he negotiated $2,400 off the purchase price. Our actual repair bill was $1,650. He walked away ahead by catching it early, and that's the norm, not the exception.
+Timing matters more than most people expect. If a lender requires a foundation certification before closing and it turns up missing longitudinal ties or loose straps, catching it early gives you room to negotiate the price or schedule the repair.
 
 Ready for real numbers on your home? [Request a free written estimate](/contact/) and we'll put everything in writing, itemized, with no pressure.
 
@@ -116,9 +116,9 @@ A few practical insurance notes:
 
 - Keep every receipt and photo from tie-down work. Documentation often matters as much as the steel.
 - If a carrier asks for "proof of tie-downs," ask exactly what format they want. Some accept contractor documentation, some want an engineer's letter.
-- Tie-downs work with your foundation, not instead of it. A home that's out of level puts uneven load on straps and piers, so insurers and inspectors look at both. If doors are sticking or floors slope, our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/) usually gets bundled with anchor work in one visit.
+- Tie-downs work with your foundation, not instead of it. A home that's out of level puts uneven load on straps and piers, so insurers and inspectors look at both. If doors are sticking or floors slope, [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) is often bundled with anchor work in one visit.
 
-Carla in Dunnellon learned the bundling lesson the efficient way. Her quote for tie-down repairs came in at $1,200, but the crew found her home had also settled almost two inches on the north side, which is why half her straps had gone slack in the first place. Re-leveling plus re-tensioning ran $2,700 total, and both problems were fixed in one day instead of paying twice for two visits.
+Bundling matters too. Slack straps are sometimes a symptom of a home that has settled, so a tie-down quote can turn into a leveling-plus-re-tensioning job done in one visit instead of two.
 
 ## Simple Checks You Can Do This Weekend
 
@@ -132,7 +132,7 @@ You don't need to be a contractor to spot the obvious stuff. With a flashlight a
 
 Now the important part: know when to stop. Tightening a strap changes the load on every strap near it, and a corroded anchor can snap under tension. Crawling under a home with failing supports is genuinely dangerous, and DIY anchor work can void the documentation your insurer needs anyway. Look, don't wrench. If anything on that list shows up, close the panel and call someone licensed.
 
-That's where we come in. Ocala Level Pros handles [mobile home tie-downs in Ocala](/mobile-home-tie-downs-ocala/) and across Marion, Sumter, and Citrus counties, from single strap fixes to full system installs with documentation your insurer will accept. Call [(352) 820-4441](tel:+13528204441), any hour if you're up against a closing date or an insurance deadline. Estimates are free and always in writing.
+Ocala Level Pros can connect you with a pro for [mobile home tie-downs in Ocala](/mobile-home-tie-downs-ocala/) and across Marion, Sumter, and Citrus counties, from single strap fixes to full system installs with documentation your insurer will accept. Call [(352) 820-4441](tel:+13528204441) if you're up against a closing date or an insurance deadline. Estimates are free and in writing.
 
 ## Frequently Asked Questions
 

@@ -15,7 +15,7 @@ faq:
   - question: "How long does it take to level a mobile home?"
     answer: "Most single wides take 2 to 4 hours, and most double wides take 4 to 8 hours. Jobs that include pier rebuilds or replacements can stretch to a full day or two. You can stay in the home during the work; you'll just hear some noise and feel small movements as the frame comes up."
   - question: "How much does mobile home leveling cost in the Ocala area?"
-    answer: "Most single wide relevels run $450 to $1,500, and double wides run $800 to $2,500. Pier repairs, soft soil, or long-neglected settling can push totals higher. We give free written estimates so you know the exact number before any work starts."
+    answer: "Most single wide relevels run $450 to $1,500, and double wides run $800 to $2,500. Pier repairs, soft soil, or long-neglected settling can push totals higher. Written estimates are free so you know the exact number before any work starts."
   - question: "How often should a mobile home be releveled?"
     answer: "In Central Florida, plan on a check every 2 to 3 years and expect most homes to need an actual relevel every 3 to 5 years. Sandy soil and heavy rainy seasons here move piers faster than in drier states. Homes with good drainage and well-compacted pads can go noticeably longer between visits."
 ---
@@ -23,7 +23,7 @@ Your bedroom door swings open by itself. A crack just showed up over the kitchen
 
 If you've been searching for how to level a mobile home, this article walks you through the whole process the way a professional crew does it. You'll see every step, what the tools look like, what it costs here in Marion County, and where the line sits between a job you can handle and one that can hurt you.
 
-We level homes all over Ocala, Belleview, Summerfield, Dunnellon, Silver Springs, and down into Lady Lake. The steps below are the same ones our crews run through under hundreds of homes a year.
+The steps below are the ones a professional crew runs through on a typical home around Ocala and Marion County.
 
 ## Why Mobile Homes Get Out of Level in Florida
 
@@ -33,9 +33,7 @@ Central Florida ground moves. Our sandy soil drains fast, then compacts when it 
 
 If you're seeing those symptoms now, our post on the [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) breaks down which ones matter most. The short version: the earlier you catch it, the cheaper the fix.
 
-Ruth in Belleview is a good example. She called us because two interior doors had stopped latching over the course of a spring. Our tech found four piers along one side had settled between a quarter inch and three quarters of an inch. The relevel ran $1,400, took about five hours, and both doors latched again before the crew packed up. No drywall repair, no subfloor work, because she called early.
-
-Not sure if your home has drifted out of level? Call us at [(352) 820-4441](tel:+13528204441) and we'll come check it for free. The estimate is written, and there's no pressure attached to it.
+Not sure if your home has drifted out of level? Call [(352) 820-4441](tel:+13528204441) for a free level check. The estimate is written, and there's no pressure attached to it.
 
 ## How Pros Check a Mobile Home for Level Before Lifting Anything
 
@@ -64,11 +62,11 @@ Once the frame is mapped, the actual leveling starts. Here's how the work goes, 
 
 **Step 3: Lift in small increments.** This is the part that separates pros from weekend attempts. The frame comes up slowly, an eighth to a quarter inch at a time, often at multiple points in sequence. Lift one spot two inches in one shot and you can crack drywall, split the ceiling at the marriage line of a double wide, or stress plumbing joints. Small moves, constant re-checking against the reference point.
 
-**Step 4: Rebuild and shim the piers.** With the frame held at the correct height, the crew rebuilds each pier stack to fit the new gap. Cracked blocks get replaced. Then hardwood wedge shims get driven in from both sides between the pier cap and the frame until the fit is snug. Shims are the fine tuning of the whole job; there's a reason we wrote a whole post just on [mobile home leveling shims](/blog/mobile-home-leveling-shims/).
+**Step 4: Rebuild and shim the piers.** With the frame held at the correct height, the crew rebuilds each pier stack to fit the new gap. Cracked blocks get replaced. Then hardwood wedge shims get driven in from both sides between the pier cap and the frame until the fit is snug. Shims are the fine tuning of the whole job; there's a reason there's a whole post just on [mobile home leveling shims](/blog/mobile-home-leveling-shims/).
 
 **Step 5: Lower and verify.** The jacks come down slowly so the full weight transfers onto the rebuilt piers. Then the tech runs the water level across every pier point again. Anything off gets adjusted before the crew moves on.
 
-**Step 6: Re-check tie-downs and close up.** Lifting a frame changes the tension on anchor straps. A good crew re-checks the tie-downs before reinstalling skirting, because a strap that went slack during the lift isn't protecting you in a storm. Florida regulates mobile home installation and tie-down standards through the state, and the [Florida Highway Safety and Motor Vehicles mobile home program](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/) is the agency behind those rules. If your straps are rusted or loose, our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) handles re-anchoring, often in the same visit.
+**Step 6: Re-check tie-downs and close up.** Lifting a frame changes the tension on anchor straps. A good crew re-checks the tie-downs before reinstalling skirting, because a strap that went slack during the lift isn't protecting you in a storm. Florida regulates mobile home installation and tie-down standards through the state, and the [Florida Highway Safety and Motor Vehicles mobile home program](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/) is the agency behind those rules. If your straps are rusted or loose, our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) page explains re-anchoring.
 
 **Step 7: Test inside the home.** Doors, windows, floor slope. The problems that brought you to this article should be visibly better before the crew leaves.
 
@@ -88,9 +86,9 @@ Here's what leveling work typically runs in our service area. Every home is diff
 
 What pushes a job toward the high end? Bad pier condition, poor access under the home, very soft or washed-out soil that needs new pads or footers, and homes that sat unlevel for years and developed structural stress. Our [mobile home leveling cost guide](/mobile-home-leveling-cost/) breaks the pricing down line by line.
 
-Two quick local examples. Mike in Summerfield had a double wide with a settled marriage line: humps in the floor down the center hallway and a kitchen ceiling crack. His relevel plus six replaced blocks came to $2,100, done in one day. Carla in Dunnellon waited about three years after her doors first started sticking. By then, water pooling under the home had rotted several pier caps and the settling had opened a gap at the marriage line. Her job needed twelve pier rebuilds along with the relevel and came to $4,700. Same size home as Mike's. The difference was time.
+The biggest swing factor is how long the problem has been ignored. A home that gets leveled when the doors first start sticking is usually a straightforward job, while one that sat for years with water pooling underneath can need a dozen pier rebuilds on top of the relevel.
 
-If you'd rather not find out which example you are, [request a free written estimate](/contact/) and we'll put real numbers on paper for your home.
+If you'd rather not find out which end of the range you're on, [request a free written estimate](/contact/) and get real numbers on paper for your home.
 
 ## Can You Level a Mobile Home Yourself?
 
@@ -100,7 +98,7 @@ What you can safely do yourself: crawl the perimeter with a flashlight and look 
 
 Where DIY gets dangerous is the lift. You're putting tons of steel and structure on hydraulic jacks in a crawl space you can't stand up in. A jack that kicks sideways, cribbing that sinks into soft sand, or a lift point that buckles can drop the frame with you under it. People are killed this way, and the federal standards that govern manufactured home installation exist partly because of it. The [HUD manufactured housing program](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome) sets the construction and installation standards these homes are built and set to, and Florida layers its own installer licensing on top.
 
-There's also the quiet cost of getting it wrong. An uneven DIY lift can crack drywall, break plumbing joints, and stress the frame in ways that cost more to fix than the professional relevel would have. We wrote up the full risk-and-reward picture in our [DIY mobile home leveling guide](/blog/diy-mobile-home-leveling/) if you're weighing it.
+There's also the quiet cost of getting it wrong. An uneven DIY lift can crack drywall, break plumbing joints, and stress the frame in ways that cost more to fix than the professional relevel would have. The full risk-and-reward picture is in our [DIY mobile home leveling guide](/blog/diy-mobile-home-leveling/) if you're weighing it.
 
 Our rule of thumb: measure and inspect yourself all you want. The moment the fix requires a jack under the frame, call a pro.
 
@@ -114,7 +112,7 @@ Re-check level every couple of years, or after any hurricane or unusually wet se
 
 And keep your paperwork. If you sell the home or your insurer asks for a 4-point inspection, a written record of professional leveling and tie-down work makes those conversations a lot easier.
 
-Ready to get your home sitting flat again? Call [(352) 820-4441](tel:+13528204441), day or night if you're up against an inspection or insurance deadline, or [send us a note](/contact/) and we'll schedule your free level check anywhere in Marion, Sumter, or Citrus County.
+Ready to get your home sitting flat again? Call [(352) 820-4441](tel:+13528204441) or [send a note](/contact/) to schedule your free level check anywhere in Marion, Sumter, or Citrus County.
 
 ## Frequently Asked Questions
 
@@ -128,7 +126,7 @@ Most single wides take 2 to 4 hours, and most double wides take 4 to 8 hours. Jo
 
 ### How much does mobile home leveling cost in the Ocala area?
 
-Most single wide relevels run $450 to $1,500, and double wides run $800 to $2,500. Pier repairs, soft soil, or long-neglected settling can push totals higher. We give free written estimates so you know the exact number before any work starts.
+Most single wide relevels run $450 to $1,500, and double wides run $800 to $2,500. Pier repairs, soft soil, or long-neglected settling can push totals higher. Written estimates are free so you know the exact number before any work starts.
 
 ### How often should a mobile home be releveled?
 

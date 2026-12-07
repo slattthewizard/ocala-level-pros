@@ -23,7 +23,7 @@ A mother raccoon can squeeze through a gap the size of a softball. Once she move
 
 If you're searching for how to keep animals out from under a mobile home, you've probably already heard the scratching at 2 a.m., smelled something off coming through the floor vents, or spotted a fresh burrow next to your skirting. The good news is this is a fixable problem. The fix just has to happen in the right order: get the animals out first, then seal the crawl space so nothing moves back in.
 
-We crawl under mobile homes across Ocala and Marion County every week, and animal damage is one of the most common things we find. Here's the full playbook we'd use on our own homes.
+Animal damage is one of the most common problems under mobile homes in Ocala and Marion County. Here's the full playbook.
 
 ## Why the Space Under Your Mobile Home Is Prime Real Estate for Critters
 
@@ -37,9 +37,9 @@ Around Marion County, the usual suspects are:
 - **Rats and mice**, which chew wiring, ductwork, and water lines
 - **Snakes**, which follow the rodents in
 
-Every one of these animals got in through an opening you can find and close. Damaged skirting is the number one entry point we see. A single missing or [buckled skirting panel](/blog/mobile-home-skirting-buckling/) is an open door with a welcome mat.
+Every one of these animals got in through an opening you can find and close. Damaged skirting is the most common entry point. A single missing or [buckled skirting panel](/blog/mobile-home-skirting-buckling/) is an open door with a welcome mat.
 
-Ruth in Belleview learned that the hard way last spring. A raccoon family found a loose panel behind her AC unit, and by the time she called us, they'd pulled down insulation under two bedrooms and soaked the belly wrap with urine. The repair ran $2,750 for belly board patching, new insulation, and cleanup. The skirting fix that would have prevented all of it? About $85 in panels.
+A common pattern is a raccoon family finding a loose panel, then tearing down insulation and soaking the belly wrap before anyone notices. The skirting fix that would have prevented it costs a small fraction of the repair.
 
 If you suspect something is living under your home right now, don't wait for the damage to spread. [Request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441) and we'll take a look at the whole underside, not just the entry hole.
 
@@ -73,11 +73,11 @@ Once the crawl space is empty, you have a short window to close every opening be
 
 **5. Fix the moisture that attracts them.** Animals seek water as much as shelter. A dripping drain line or [standing water under your mobile home](/blog/water-under-mobile-home/) is a magnet for everything from rats to snakes. Repair leaks, regrade so rain drains away from the skirting, and make sure your [vapor barrier](/vapor-barrier-ocala/) is intact so the ground under the home stays dry.
 
-Miguel in Summerfield skipped step three the first time around. He replaced his chewed-up skirting himself for about $400 and thought he was done. An armadillo dug right under the new panels within a month, and its burrows settled two pier footings enough that his hallway doors started sticking. The relevel ran $1,450, plus $300 for the dig barrier he needed from the start. Total cost of the shortcut: nearly $1,800.
+Skipping the dig barrier is a common mistake. New panels alone won't stop an armadillo, and its burrows can settle pier footings enough that interior doors start sticking.
 
 ## What Animal Damage Under a Mobile Home Costs to Fix
 
-Here's what the most common animal-related repairs run in the Ocala area. Every job is different, but these ranges reflect what we actually see on estimates.
+Here's what the most common animal-related repairs run in the Ocala area. Every job is different, but treat these as general ranges.
 
 | Repair | Typical Cost in Marion County | Usual Culprit |
 |---|---|---|
@@ -112,11 +112,11 @@ Plenty of this work is honest weekend DIY: flour tests, hardware cloth over vent
 
 Call a licensed wildlife trapper if you're dealing with a raccoon that won't leave, any animal acting strangely in daylight, a snake you can't identify, or a large raccoon latrine. Call an electrician the moment you find chewed wiring, because rodent-damaged wires are a real fire risk and a common 4-point inspection failure.
 
-And call an under-home specialist when the damage goes past the skirting. Torn belly wrap, wet insulation, crushed ducts, or any sign the home has shifted over disturbed soil all need someone who works under mobile homes for a living. Dana in Silver Springs called us after rats shredded the belly board under her kitchen. We found the real problem was a leaking drain line that had been feeding them water for months. Fixing the belly without fixing the leak would have been a $600 patch on a repeat problem. The full repair, leak included, came to $1,150 and it has stayed dry since.
+And call an under-home specialist when the damage goes past the skirting. Torn belly wrap, wet insulation, crushed ducts, or any sign the home has shifted over disturbed soil all need someone who works under mobile homes for a living. A common pattern is rats shredding belly board because a leaking drain line has been feeding them water for months. Patching the belly without fixing the leak just sets up a repeat problem.
 
 That's the value of getting eyes on the whole underside. Ocala Level Pros handles [belly board repair](/blog/mobile-home-belly-board-repair/), skirting, vapor barriers, and releveling as one package, so you're not coordinating three contractors over one raccoon.
 
-Estimates are free and in writing, we're licensed and insured, and if you're up against an insurance deadline or a pre-closing inspection, our emergency line answers around the clock. Call [(352) 820-4441](tel:+13528204441) or [reach out here](/contact/) and we'll get under your home this week.
+Estimates are free and in writing. Call [(352) 820-4441](tel:+13528204441) or [reach out here](/contact/) and we'll set up a time to look at your home.
 
 ## Frequently Asked Questions
 

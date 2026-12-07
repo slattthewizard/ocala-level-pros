@@ -39,7 +39,7 @@ A few things the certification is not:
 
 The letter typically costs $400 to $650 in our area and takes 3 to 7 business days once the inspection happens. The catch is that a lot of homes don't pass on the first look, and that's where the timeline gets tight.
 
-If you're under contract right now and the clock is running, call us at [(352) 820-4441](tel:+13528204441). We keep a 24/7 line for pre-closing deadlines because we know how fast these files move.
+If you're under contract right now and the clock is running, call [(352) 820-4441](tel:+13528204441) and say what your deadline is.
 
 ## HUD Permanent Foundation Requirements Your Mobile Home Must Meet
 
@@ -47,7 +47,7 @@ The PFGMH runs a few hundred pages, but for a typical single wide or double wide
 
 **1. The home must bear on a permanent support system.** Piers under the steel frame need to sit on footings that transfer the load to the ground. Dry stacked blocks on bare dirt won't cut it. The engineer wants to see poured footings, ABS pads rated for the load, or runners, with piers built and spaced correctly. If you want the deeper background, our post on [permanent foundations versus piers](/blog/permanent-foundation-vs-piers/) walks through the difference.
 
-**2. The home must be anchored against wind and flotation.** In Florida that means tie downs and ground anchors that meet state wind zone requirements. Marion County sits in Wind Zone II, so spacing and strap condition matter. Rusted straps and loose anchor heads are the single most common failure we see. Our [mobile home tie down service in Ocala](/mobile-home-tie-downs-ocala/) exists mostly because of this requirement.
+**2. The home must be anchored against wind and flotation.** In Florida that means tie downs and ground anchors that meet state wind zone requirements. Marion County sits in Wind Zone II, so spacing and strap condition matter. Rusted straps and loose anchor heads are among the most common failures. Our [mobile home tie down service in Ocala](/mobile-home-tie-downs-ocala/) exists mostly because of this requirement.
 
 **3. The wheels, axles, and tongue must be removed.** HUD's logic is simple: a permanent home shouldn't be ready to roll away. Plenty of older homes in Silver Springs and Citra still have axles bolted on under the belly. Removing them is usually a quick job, but the engineer will fail the certification if they're still attached.
 
@@ -65,9 +65,7 @@ They'll check pier spacing against the home's data plate and setup requirements,
 
 Then they'll walk the perimeter, checking skirting condition, ventilation, grading, and whether the tongue and axles are gone. Inside, they may note doors that won't latch or floors that slope, since those symptoms point back at the foundation.
 
-Marcus in Belleview learned how this plays out last spring. He had a 2004 double wide under contract with an FHA buyer, and the engineer's first visit found six piers on crushed dry stacked blocks with no footings, plus four straps rusted through near the anchor heads. The certification came back "does not comply." We re-piered those six points on proper pads, replaced the straps, and releveled the home in a day and a half for $2,850. The engineer re-reviewed with our photos, issued the letter, and Marcus closed nine days later.
-
-That's the typical pattern: fail, fix, recertify. Engineers in our area usually charge a reduced re-inspection fee, often $150 to $250, when the repair contractor documents the work with photos.
+The typical pattern is fail, fix, recertify. Engineers in the area often charge a reduced re-inspection fee, often $150 to $250, when the repair contractor documents the work with photos.
 
 ## What FHA Foundation Certification Costs in Marion County
 
@@ -87,11 +85,9 @@ Here's what buyers and sellers around Ocala are actually paying in 2026. Your nu
 
 A few notes on that table. Who pays is a negotiation, not a rule. In a buyer's market the seller usually eats the retrofit. When inventory is tight, buyers often split it or cover it to keep the deal alive. And if the home also needs [leveling work](/mobile-home-leveling-ocala/), it's cheaper to do it in the same visit as the pier retrofit, since the equipment and crew are already under the home.
 
-Donna in Summerfield ran into the bigger end of that range. She was refinancing her 1998 double wide out of a chattel loan into an FHA mortgage to cut her interest rate. The engineer found the axles still attached, no vapor barrier, and eleven piers that needed footings. Total retrofit came to $4,300. It stung, but the refinance dropped her payment by $310 a month, so the work paid for itself in about 14 months.
-
 ## Common Reasons Mobile Homes Fail the First Inspection
 
-After years of retrofit calls, we see the same failures over and over. In rough order of frequency around Marion County:
+The same failures come up over and over. In rough order of frequency around Marion County:
 
 1. **Dry stacked piers with no footings.** Blocks sitting on dirt, sometimes on a scrap of plywood. This is the number one killer, especially on homes set before the county tightened enforcement.
 2. **Rusted or missing tie down straps.** Our sandy, humid soil eats galvanized steel. If your straps are original to a 1990s setup, assume some have failed.
@@ -100,11 +96,9 @@ After years of retrofit calls, we see the same failures over and over. In rough 
 5. **Home out of level.** Settled piers show up as gaps between the frame and pier caps, crushed shims, and doors that stick inside.
 6. **Skirting gaps or missing access.** Minor, but it can hold up the letter.
 
-None of these are exotic. Every one of them is a routine repair for a crew that works under manufactured homes daily. The mistake we see buyers make is hiring a general handyman who's never read the PFGMH, then failing the re-inspection because the piers were rebuilt without footings. The engineer certifies to HUD's standard, not to "looks sturdy."
+None of these are exotic. Every one of them is a routine repair for a crew that works under manufactured homes daily. A common mistake buyers make is hiring a general handyman who's never read the PFGMH, then failing the re-inspection because the piers were rebuilt without footings. The engineer certifies to HUD's standard, not to "looks sturdy."
 
 One honest caution about DIY: you can clear brush, fix skirting panels, and improve grading yourself. Do not jack the home, rebuild piers, or tension straps on your own. A double wide can weigh 40,000 pounds, and a slipped jack under a steel frame is how people get killed. When the job involves lifting or load bearing supports, stop and call a professional.
-
-Anna in Lady Lake took the smart middle path. Selling her single wide to an FHA buyer, she handled the cleanup and skirting patches herself over a weekend, then had us remove the tongue and axles and swap five rusted straps for $1,150 total. The engineer passed the home on the first visit, and her certification letter cost just the base $450 because there was no re-inspection.
 
 ## How to Pass Your FHA Foundation Certification the First Time
 

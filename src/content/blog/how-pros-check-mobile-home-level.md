@@ -11,11 +11,11 @@ subtitle: "Set a marble on your kitchen floor. If it takes off rolling toward th
 canonical: "https://ocalalevelpros.com/blog/how-pros-check-mobile-home-level/"
 faq:
   - question: "Can I check if my mobile home is level myself?"
-    answer: "You can do a useful first pass. Roll a marble on hard floors, test every door and window, and sight along the skirting line from a distance. You can even run a $20 water level at a few piers if you're comfortable in the crawl space. What you shouldn't do is jack or lift anything yourself. Leave the correction work to an insured crew."
+    answer: "You can do a useful first pass. Roll a marble on hard floors, test every door and window, and sight along the skirting line from a distance. You can even run a $20 water level at a few piers if you're comfortable in the crawl space. What you shouldn't do is jack or lift anything yourself. Leave the correction work to an insured pro."
   - question: "How much out of level is too much for a mobile home?"
     answer: "Most installers work to a tolerance of about a quarter inch over any 10-foot span, and roughly an inch or less across the whole home. Readings beyond that start stressing the frame, floors, and walls. If a pro's map shows any pier more than an inch out, releveling is worth scheduling soon rather than someday."
   - question: "What does a professional level check cost in the Ocala area?"
-    answer: "A standalone instrument check with a written pier-by-pier report typically runs $100 to $200 in Marion County, and we apply it toward the work if releveling is needed. Full releveling for most single wides lands between $500 and $1,200, with double wides running higher. You can see what drives the price on our mobile home leveling cost page."
+    answer: "A standalone instrument check with a written pier-by-pier report typically runs $100 to $200 in Marion County. Full releveling for most single wides lands between $500 and $1,200, with double wides running higher. You can see what drives the price on our mobile home leveling cost page."
   - question: "Are laser levels more accurate than water levels?"
     answer: "Not meaningfully, for this job. A good rotary laser reads to about a sixteenth of an inch per hundred feet, and a water level to about an eighth of an inch over a home's length. Both beat the tolerance the work requires. Lasers are faster, water levels handle cluttered crawl spaces better, and experienced crews often carry both."
 ---
@@ -38,9 +38,9 @@ Here's what pros look for on the initial walkthrough:
 
 None of these prove anything on their own. Florida humidity swells doors, and old subfloors get soft for their own reasons. But two or three signs showing up together in the same end of the home is a strong pattern. We break the full list down in our guide to the [signs a mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/).
 
-Ruth in Belleview called us last spring for exactly this reason. Her coffee mug kept sliding to one side of the kitchen table, and her back door had stopped latching. She'd assumed the door was just old. Our tech ran a water level under the home and found the rear corner sitting 2.5 inches low. Six piers needed adjustment and new shims. Total bill: $850, and her door latched again before the truck left the driveway.
+A common pattern is a coffee mug that keeps sliding on the table and a back door that stops latching. Owners often assume the door is just old, when a water level shows a corner sitting low and a handful of piers needing adjustment and new shims.
 
-If your home is showing two or more of these signs, don't wait for the marble test to get worse. [Request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441). The check itself takes under an hour at most homes.
+If your home is showing two or more of these signs, don't wait for the marble test to get worse. [Request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). The check itself takes under an hour at most homes.
 
 ## The Water Level: The $20 Tool Pros Still Trust Most
 
@@ -71,7 +71,7 @@ Then there's the string line, the humblest tool of the three. Pull a mason's lin
 
 A quality check by a pro usually combines methods. The laser or water level maps the pier heights, and the string line confirms the frame itself is running straight and true between them. A frame can sit on level piers and still be twisted, which is why one tool alone never tells the whole story. That's also why the little bubble level from your junk drawer, set on the kitchen floor, can lie to you. It reads one 2-foot spot on a 70-foot structure.
 
-Marcus in Dunnellon learned the value of a full check before buying. He was under contract on a used single wide and asked us to inspect before closing. His own torpedo level on the countertop read dead flat. Our laser map told a different story: the far end sat 1.75 inches low across four piers, and the string line showed the beam sagging between two of them. He took the report back to the seller, negotiated $1,200 off the price, and paid us $700 after closing to relevel it. He came out ahead by about $500 and got a straight home out of the deal.
+A full instrument check matters most before buying. A torpedo level on the countertop can read dead flat while a laser map shows one end sitting low across several piers, and that report can be used to negotiate the price.
 
 ## Water Level vs. Laser vs. Bubble Level: How the Tools Compare
 
@@ -94,11 +94,11 @@ On a releveling job, the crew works from the measurement map. Hydraulic bottle j
 
 Two things matter here for homeowners. First, never let anyone shim with scrap lumber, stacked plywood offcuts, or bricks. Soft or brittle materials crush and crack under a point load of several thousand pounds. Second, shimming is a symptom-level fix if the pier below it is sinking. A pier settling because of soil movement will keep settling, and the shim stack just gets taller and less stable each visit. At that point the pad and pier need attention, not more wedges.
 
-We cover the materials and methods in more depth in our post on [mobile home leveling shims](/blog/mobile-home-leveling-shims/), and the full jack-and-pier process step by step in [how mobile home leveling works](/blog/how-mobile-home-leveling-works/). If you'd rather have a pro map your piers and handle the shimming, our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/) includes a written pier-by-pier report with every estimate.
+We cover the materials and methods in more depth in our post on [mobile home leveling shims](/blog/mobile-home-leveling-shims/), and the full jack-and-pier process step by step in [how mobile home leveling works](/blog/how-mobile-home-leveling-works/). If you'd rather have a pro map your piers and handle the shimming, see our page on [mobile home leveling in Ocala](/mobile-home-leveling-ocala/), and ask for a written pier-by-pier report with any estimate.
 
 ## How Often Should You Check If a Mobile Home Is Level in Florida?
 
-In Marion County, the honest answer is more often than the national advice says. Central Florida sits on sandy soil over limestone, and our wet season dumps rain from June through September. Wet sand compacts. Dry sand shifts. Homes here settle in cycles that follow the weather.
+In Marion County, the honest answer is more often than the national advice says. Central Florida sits on sandy soil over limestone, and the wet season dumps rain from June through September. Wet sand compacts. Dry sand shifts. Homes here settle in cycles that follow the weather.
 
 A practical schedule looks like this:
 
@@ -107,19 +107,19 @@ A practical schedule looks like this:
 - **After any event that moves soil or water:** a tropical storm, a plumbing leak under the home, new drainage problems in the yard, or heavy construction next door.
 - **Before buying or selling.** Level readings are a standard part of a smart pre-purchase inspection, and Florida's program for licensed mobile home installers falls under the state's Division of Motorist Services, which you can read about at [flhsmv.gov](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/).
 
-Ed in Summerfield skipped the checkups for about eight years. Nothing seemed wrong until the summer of back-to-back tropical systems, when three doors quit latching in the same month. By the time we mapped his piers, the north side had settled unevenly, two pier stacks had tilted, and the frame was twisted enough to crack the drywall in two rooms. The releveling itself ran $1,150, but the drywall and trim repairs added another $900 he could have avoided with a $150 checkup a few years earlier.
+Skipping checkups for years is how small settling turns into tilted pier stacks, a twisted frame, and cracked drywall. A routine instrument check costs far less than the drywall and trim repairs that follow.
 
 The lesson isn't fear, it's timing. Settling caught early is a shim adjustment. Settling caught late is a repair bill with three trades on it.
 
 One safety note: looking is fine, lifting is not. Never put any part of your body under the frame while jacking, and never trust a jack alone to hold a home. A single section weighs upwards of 15,000 pounds. When the readings say something needs to move, call a crew with the jacks, blocking, and insurance to do it safely.
 
-Ready to know exactly where your home stands? [Schedule a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We check homes across Ocala, Marion, Sumter, and Citrus counties, and our 24/7 line covers pre-closing deadlines when a sale can't wait.
+Ready to know exactly where your home stands? [Schedule a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We cover Ocala, Marion, Sumter, and Citrus counties.
 
 ## Frequently Asked Questions
 
 ### Can I check if my mobile home is level myself?
 
-You can do a useful first pass. Roll a marble on hard floors, test every door and window, and sight along the skirting line from a distance. You can even run a $20 water level at a few piers if you're comfortable in the crawl space. What you shouldn't do is jack or lift anything yourself. Leave the correction work to an insured crew.
+You can do a useful first pass. Roll a marble on hard floors, test every door and window, and sight along the skirting line from a distance. You can even run a $20 water level at a few piers if you're comfortable in the crawl space. What you shouldn't do is jack or lift anything yourself. Leave the correction work to an insured pro.
 
 ### How much out of level is too much for a mobile home?
 
@@ -127,7 +127,7 @@ Most installers work to a tolerance of about a quarter inch over any 10-foot spa
 
 ### What does a professional level check cost in the Ocala area?
 
-A standalone instrument check with a written pier-by-pier report typically runs $100 to $200 in Marion County, and we apply it toward the work if releveling is needed. Full releveling for most single wides lands between $500 and $1,200, with double wides running higher. You can see what drives the price on our [mobile home leveling cost](/mobile-home-leveling-cost/) page.
+A standalone instrument check with a written pier-by-pier report typically runs $100 to $200 in Marion County. Full releveling for most single wides lands between $500 and $1,200, with double wides running higher. You can see what drives the price on our [mobile home leveling cost](/mobile-home-leveling-cost/) page.
 
 ### Are laser levels more accurate than water levels?
 

@@ -19,9 +19,9 @@ faq:
   - question: "Who pays for tie-downs and anchors in a mobile home park?"
     answer: "The homeowner does, because tie-downs are part of the home's installation, not the land. Florida requires homes to be anchored to current standards, and insurers check tie-down condition during 4-point inspections. If yours are rusted or loose, budget roughly $1,500 to $4,000 for a full replacement set and keep the certification letter for your insurance file."
 ---
-Your steps are pulling away from the door, the lot floods every June, and the park manager keeps saying "that's not our problem." Sound familiar? Questions about mobile home park repair responsibility in Florida come up in our office almost every week, and the answers surprise a lot of people. Some repairs are 100 percent yours. Some are 100 percent the park's. And a few sit in a gray zone that Florida law sorts out in ways most residents have never read.
+Your steps are pulling away from the door, the lot floods every June, and the park manager keeps saying "that's not our problem." Sound familiar? Questions about mobile home park repair responsibility in Florida come up a lot, and the answers surprise people. Some repairs are 100 percent yours. Some are 100 percent the park's. And a few sit in a gray zone that Florida law sorts out in ways most residents have never read.
 
-Here's the deal in plain English, with real numbers from real situations around Marion, Sumter, and Citrus counties.
+Here's the deal in plain English, with typical numbers for Marion, Sumter, and Citrus counties.
 
 ## The Short Answer: You Own the Home, the Park Owns the Land
 
@@ -31,9 +31,9 @@ If it's attached to your home or part of your home, it's yours to fix. That mean
 
 If it's part of the land or the park's shared systems, it's the park's job. That covers the roads, the common areas, the park's water and sewer lines up to your connection point, drainage for the community, streetlights, and the clubhouse.
 
-The confusion starts underneath the home. Your piers and anchors are yours, but they sit on the park's soil. When that soil moves because of drainage the park controls, responsibility gets messy fast. We'll get to that, because it's where the biggest dollar amounts hide.
+The confusion starts underneath the home. Your piers and anchors are yours, but they sit on the park's soil. When that soil moves because of drainage the park controls, responsibility gets messy fast. More on that below, because it's where the biggest dollar amounts hide.
 
-Not sure whether the sag in your floor is a "you" problem or a "park" problem? Call us at [(352) 820-4441](tel:+13528204441) and we'll take a look. The visit comes with a free written estimate, and our report often settles the argument with the park office before it starts.
+Not sure whether the sag in your floor is a "you" problem or a "park" problem? Call [(352) 820-4441](tel:+13528204441) for a free written estimate. A written report from a contractor can help settle the argument with the park office.
 
 ## What Florida Law Says About Mobile Home Park Repair Responsibility
 
@@ -52,7 +52,7 @@ One more thing worth knowing. Florida's Department of Business and Professional 
 
 ## Repairs That Are Almost Always the Homeowner's Job
 
-Because you own the structure, everything structural belongs to you. In our part of Florida, the split usually looks like this:
+Because you own the structure, everything structural belongs to you. In this part of Florida, the split usually looks like this:
 
 | Repair | Who Pays | Typical Cost Range in Marion County |
 |---|---|---|
@@ -65,9 +65,9 @@ Because you own the structure, everything structural belongs to you. In our part
 | Park water/sewer lines to your connection | Park owner | Covered by lot rent |
 | Community drainage systems | Park owner | Covered by lot rent |
 
-The first five rows matter for insurance too. Florida insurers lean hard on tie-down condition and structural soundness during 4-point inspections, and "the park should fix it" is not an answer an underwriter accepts. If your carrier is asking for proof, our [tie-down inspection and installation service](/mobile-home-tie-downs-ocala/) can get you the paperwork.
+The first five rows matter for insurance too. Florida insurers lean hard on tie-down condition and structural soundness during 4-point inspections, and "the park should fix it" is not an answer an underwriter accepts. If your carrier is asking for proof, a [tie-down inspection and installation](/mobile-home-tie-downs-ocala/) can get you the paperwork.
 
-Here's a real example. Dale in Summerfield noticed his doors sticking and a slope in the hallway last spring. He assumed the park had to handle it since "the ground is theirs." The park pointed him to his prospectus, which said homeowners maintain their own setup. Dale's home needed a standard relevel with fresh shims and two new pier caps. Total bill: $950. Not fun, but far cheaper than the $4,000 in subfloor and door frame damage he'd have faced by waiting another year. If you're seeing the same warning signs, our post on [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) walks through what to check this weekend.
+A common pattern is an owner noticing sticking doors and a slope in the hallway and assuming the park has to handle it since "the ground is theirs." The park points to the prospectus, which says homeowners maintain their own setup, and the home needs a standard relevel. That's cheaper than the subfloor and door frame damage that comes from waiting another year. If you're seeing the same warning signs, our post on [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) walks through what to check this weekend.
 
 ## Repairs the Park Owner Must Handle
 
@@ -77,7 +77,7 @@ The park's responsibilities are narrower than most residents hope, but they're r
 
 **Utility infrastructure.** If the park's water main breaks, the park pays. If the sewer line backs up before it reaches your home's connection, the park pays. Once the problem is inside your home's own lines, it flips to you.
 
-**Community drainage.** Parks are responsible for the drainage systems that serve the community. This is the big one for us, because bad drainage is one of the top reasons homes in this area go out of level. Central Florida's sandy soil washes and compacts when water sits on it, and piers settle right along with it. Our article on [mobile home settling after rain](/blog/mobile-home-settling-after-rain/) explains why one wet summer can undo years of stability.
+**Community drainage.** Parks are responsible for the drainage systems that serve the community. This is the big one, because bad drainage is one of the top reasons homes in this area go out of level. Central Florida's sandy soil washes and compacts when water sits on it, and piers settle right along with it. Our article on [mobile home settling after rain](/blog/mobile-home-settling-after-rain/) explains why one wet summer can undo years of stability.
 
 **Trees in common areas.** Trees on park property outside your lot are generally the park's to maintain. Trees on your rented lot often fall to you, depending on the prospectus. Read yours before you assume anything.
 
@@ -85,23 +85,21 @@ The park's responsibilities are narrower than most residents hope, but they're r
 
 ## The Gray Zone: When the Park's Problem Damages Your Home
 
-This is where the real money gets argued over, and it's the situation we see most often as leveling contractors.
+This is where the real money gets argued over, and it's a common situation in leveling work.
 
 Picture this. The park regrades a neighboring lot or lets a drainage swale clog up. Water starts channeling under your home every time it storms. Within a year, your piers have settled unevenly, your floors bounce, and there's standing water soaking your vapor barrier.
 
 The releveling is technically your repair, because piers and setup belong to the homeowner. But the cause was a condition the park controls. In that situation you may have a claim against the park for the damage, even though you'll likely need to fix the home first and fight about the money second.
 
-Linda in Lady Lake lived exactly this story. A park-owned water line leaked slowly under the edge of her lot for months. By the time anyone caught it, the soil under her home's east side had washed out and four piers had sunk. Our crew releveled the home and reset the piers on new pads for $1,650, and she paid another $1,100 to replace the soaked section of vapor barrier. Because she had photos, our written findings, and the park's own repair record for the water line, the park's insurer reimbursed her the full $2,750. Without that paper trail, she'd have eaten the whole cost.
+Compare two cases. In one, a park-owned water line leaks under a lot, the soil washes out, and piers sink. With photos, a written description of the cause, and the park's own repair record for the line, the park's insurer may reimburse the repair. In the other, a home settles from plain Florida soil compaction with no park involvement, and the relevel is the owner's bill alone, which is normal and fair. The difference is documentation and cause.
 
-Compare that with Ray in Dunnellon, whose home settled from plain old Florida soil compaction, no park involvement at all. His relevel ran $1,200 and it was his bill alone, which is normal and fair. The difference between Linda's outcome and Ray's wasn't luck. It was documentation and cause.
-
-Three lessons from those two jobs:
+Three lessons from that comparison:
 
 1. **Fix the home promptly either way.** A home left out of level gets worse and more expensive every month. Frame stress doesn't wait for a dispute to resolve.
 2. **Document before and during the repair.** Photos, dates, and a contractor's written description of the cause are what turn "he said, she said" into a reimbursement check.
 3. **Put complaints to the park in writing.** A dated letter or email about the drainage problem, sent before the damage got bad, is powerful evidence later.
 
-If you suspect park drainage or a utility leak is behind your settling, don't wait for the office to admit it. [Request a free estimate](/contact/) and ask us to note the likely cause in writing. That one page has paid for the whole repair more than once.
+If you suspect park drainage or a utility leak is behind your settling, don't wait for the office to admit it. [Request a free estimate](/contact/) and ask the contractor to note the likely cause in writing. That one page can matter a lot in a reimbursement claim.
 
 ## How to Push Back When the Park Won't Fix Its Side
 
@@ -117,21 +115,21 @@ If the park is ignoring a repair that's clearly theirs, Florida gives you a proc
 
 **5. Talk to a lawyer for big-dollar damage.** If park negligence caused thousands in damage to your home, a consultation is worth it. The [Florida courts' self-help resources](https://www.flcourts.gov/Resources-Services/Court-Improvement/Family-Courts/Self-Help-Information) can point you toward options if private counsel isn't in the budget.
 
-One thing we tell every customer in this spot: keep your own home's maintenance current while the fight plays out. A park will happily point at your rusted anchors or torn vapor barrier to muddy the water about whose neglect caused what. Walking under your home twice a year with our [underside inspection checklist](/blog/mobile-home-underside-inspection-checklist/) keeps your side of the ledger clean.
+One thing worth doing in this spot: keep your own home's maintenance current while the fight plays out. A park will happily point at your rusted anchors or torn vapor barrier to muddy the water about whose neglect caused what. Walking under your home twice a year with an [underside inspection checklist](/blog/mobile-home-underside-inspection-checklist/) keeps your side of the ledger clean.
 
 ## What This Means for Your Budget
 
 If you own a home in a Florida park, plan on these being your bills, on your schedule:
 
-- A relevel check every couple of years in our sandy soil, more often on wet lots. What drives the price up or down is broken out in our guide to [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/).
+- A relevel check every couple of years in sandy soil, more often on wet lots. What drives the price up or down is broken out in our guide to [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/).
 - Tie-down and anchor upkeep, especially before insurance renewals and hurricane season.
-- Vapor barrier and skirting repairs when weather, pets, or critters get to them. Our [vapor barrier service](/vapor-barrier-ocala/) handles the crawl space side of that list.
+- Vapor barrier and skirting repairs when weather, pets, or critters get to them. The [vapor barrier service](/vapor-barrier-ocala/) page covers the crawl space side of that list.
 
 And plan on these being covered by your lot rent: roads, common areas, park utilities to your connection, and community drainage. If lot rent keeps climbing while the park skips those items, that's exactly what the state complaint process exists for.
 
 The good news? The homeowner-side repairs are predictable and manageable when you catch them early. A $600 relevel today beats a $5,000 subfloor and frame repair three years from now. That math works in every park from Citra to Lady Lake.
 
-Want a straight answer on what's wrong under your home and whose bill it should be? Ocala Level Pros serves every park in Marion, Sumter, and Citrus counties. Call [(352) 820-4441](tel:+13528204441) for a free written estimate, or [reach us through the contact form](/contact/). We'll tell you what we see, what caused it, and what it costs, in writing.
+Want a straight answer on what's wrong under your home and whose bill it should be? Call [(352) 820-4441](tel:+13528204441) for a free written estimate anywhere in Marion, Sumter, and Citrus counties, or [reach out through the contact form](/contact/). Ask for the findings, the likely cause, and the cost in writing.
 
 ## Frequently Asked Questions
 

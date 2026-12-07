@@ -19,9 +19,9 @@ faq:
   - question: "Can I replace mobile home anchors myself before a storm?"
     answer: "We don't recommend it. Anchors have to be sized to your soil type, driven to the correct depth, and installed to Florida's wind zone specs, and a mis-installed anchor gives false confidence that's worse than a known problem. Tightening an accessible turnbuckle is reasonable DIY, but anchor replacement, pier work, and anything requiring you to go under an unstable home should go to a licensed professional."
 ---
-A Category 1 hurricane pushes winds of 74 to 95 mph across Marion County, and a mobile home with loose tie-downs can start shifting on its piers in gusts well below that. The good news? Most of the damage we see after a storm was preventable for a few hundred dollars and a weekend of attention.
+A Category 1 hurricane pushes winds of 74 to 95 mph across Marion County, and a mobile home with loose tie-downs can start shifting on its piers in gusts well below that. The good news? Much of the damage after a storm is preventable for a few hundred dollars and a weekend of attention.
 
-That's what this guide is for. It's a practical, no-panic approach to hurricane preparation for mobile homes, built from what we actually see under homes in Ocala, Belleview, Summerfield, and the rest of Marion, Sumter, and Citrus counties. We'll cover what to check 30 days out, what to do the week before landfall, what it all costs, and when to stop DIYing and pick up the phone.
+That's what this guide is for. It's a practical, no-panic approach to hurricane preparation for mobile homes, written for homeowners in Ocala, Belleview, Summerfield, and the rest of Marion, Sumter, and Citrus counties. We'll cover what to check 30 days out, what to do the week before landfall, what it all costs, and when to stop DIYing and pick up the phone.
 
 If you'd rather have a professional look things over before the season heats up, [request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441). We check anchors, straps, piers, and skirting in one visit.
 
@@ -35,7 +35,7 @@ Florida takes this seriously enough to regulate it. Homes here fall under state 
 
 Here's the problem. Anchors rust. Straps stretch. Soil shifts after wet summers, and an anchor that was tight in 2015 can wiggle free by hand today. A quick crawl-around before June tells you more about your storm risk than any weather forecast.
 
-Carl in Summerfield learned this the easy way, which is the way we recommend. He called us in May for a routine check before closing on a refinance. We found 9 of his 22 anchors rusted through at the soil line, straps you could deflect with two fingers. Replacing them cost him $1,850. His neighbor two streets over skipped the check, lost partial roof attachment in a tropical storm that same year, and spent over $11,000 on repairs plus a hotel stay. Same storm, same street, very different bills.
+A common pattern is anchors rusting through at the soil line while the straps above still look fine. A check before the season is far cheaper than repairs after a storm.
 
 ## Your 30-Day Checklist: Inspect Before the Forecast Turns
 
@@ -66,13 +66,13 @@ A storm is named and the cone includes Marion County. Here's your working list, 
 7. **Bag your documents.** Insurance policy, title, tie-down certification if you have one, photos. Waterproof bag, and it goes with you when you evacuate.
 8. **Top off the basics.** Water, meds, fuel, cash, phone batteries. The federal checklist at [ready.gov/hurricanes](https://www.ready.gov/hurricanes) covers the household side well.
 
-Rita in Dunnellon ran this exact list before a storm two seasons back. Her one splurge was calling us four days out to re-tension 14 straps and replace 3 anchors, a $700 same-week job. The storm wobbled inland as a strong tropical storm. Her home didn't move a quarter inch. Her park had two homes shift on their piers, and the cheaper of those two releveling and repair jobs ran about $4,200.
+Re-tensioning loose straps and replacing a few failed anchors before a storm is a small job compared with releveling and repairing a home that shifted on its piers.
 
-If you're inside that one-week window and something under your home doesn't look right, don't wait in line behind everyone else. Call our line at [(352) 820-4441](tel:+13528204441). We run a 24/7 emergency schedule for exactly these deadline situations.
+If you're inside that one-week window and something under your home doesn't look right, don't wait in line behind everyone else. Call [(352) 820-4441](tel:+13528204441) or [reach out here](/contact/).
 
 ## What Prep Costs vs. What Storm Damage Costs
 
-People put off hurricane prep because it feels expensive. Here's what the numbers actually look like in our service area.
+People put off hurricane prep because it feels expensive. Here's what the numbers typically look like in the Ocala area.
 
 | Prep item | Typical cost range | What skipping it can cost after a storm |
 |---|---|---|
@@ -85,7 +85,7 @@ People put off hurricane prep because it feels expensive. Here's what the number
 
 Every home is different, so treat these as honest ballparks, not quotes. Our [tie-down cost guide](/blog/mobile-home-tie-down-cost/) breaks down the anchoring numbers in more detail.
 
-Dave and Sharon in Belleview are the case study we cite most. In 2024 they spent $2,400 total: an inspection, 11 new anchors, full re-tensioning, and two skirting sections. The next season, a hurricane passed close enough to bring sustained tropical storm winds through Belleview for six hours. Their claim afterward was $0. Two homes in their community that skipped prep filed claims of $19,000 and $31,000, and one of those owners was displaced for almost four months.
+Homes that skipped prep often file much larger claims after a storm than homes that were inspected and re-tensioned, and displacement for weeks or months is a real possibility.
 
 There's an insurance angle too. Many Florida carriers ask for proof of a compliant tie-down system, especially during 4-point inspections on older homes. A documented inspection can be the difference between keeping coverage and scrambling for it. Our post on [tie-down certification and insurance](/blog/tie-down-certification-insurance/) covers what carriers actually want to see.
 
@@ -109,7 +109,7 @@ The homes that come through hurricane season fine are almost never the newest on
 
 Put the 30-day checklist on your calendar for late May. Do the crawl-around, or have us do it. Handle the yard and documents the week a storm is named. That's the whole system, and it costs a fraction of what a single strap failure does.
 
-We're local, we're licensed and insured, and we look at the undersides of mobile homes across Marion, Sumter, and Citrus counties every working day. If you want a second set of eyes before the season peaks, [reach out for a free estimate](/contact/) or call [(352) 820-4441](tel:+13528204441).
+If you want a second set of eyes before the season peaks, [reach out for a free estimate](/contact/) or call [(352) 820-4441](tel:+13528204441).
 
 ## Frequently Asked Questions
 

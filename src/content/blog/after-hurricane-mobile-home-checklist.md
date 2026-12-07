@@ -13,11 +13,11 @@ faq:
   - question: "How soon after a hurricane should I inspect my mobile home?"
     answer: "Do the exterior and drive-by checks the day you return, before anyone moves back in. The underside check can wait a day or two if water is still standing, but don't push it past the first week. Soil keeps shifting as it dries, and insurance claims get harder the longer you wait to document damage."
   - question: "Can my mobile home be off level even if it looks fine from outside?"
-    answer: "Yes, and it happens all the time after heavy rain events. A half-inch pier drop won't show from the street, but you'll feel it in sticking doors, new wall cracks, and floors that slope toward one corner. That's why the door test and the marble test matter, and why pros check with water levels at multiple points along the frame."
+    answer: "Yes, and it's common after heavy rain events. A half-inch pier drop won't show from the street, but you'll feel it in sticking doors, new wall cracks, and floors that slope toward one corner. That's why the door test and the marble test matter, and why pros check with water levels at multiple points along the frame."
   - question: "Will insurance cover releveling and tie-down repairs after a storm?"
     answer: "Often yes, if you can tie the damage to the storm event with photos and a professional assessment. Coverage varies a lot by policy, so document everything before repairs start and get a written estimate to submit with your claim. A dated, itemized assessment from a licensed contractor is much harder for an adjuster to dispute than a verbal description."
   - question: "Is it safe to stay in my mobile home while repairs are scheduled?"
-    answer: "Usually yes for minor settling, skirting, and vapor barrier issues. If the home has visibly shifted on its piers, has snapped multiple tie-downs, or has sagging frame or roof lines, stay elsewhere until a professional looks at it. When in doubt, call and describe what you see. We'll tell you honestly whether it can wait."
+    answer: "Usually yes for minor settling, skirting, and vapor barrier issues. If the home has visibly shifted on its piers, has snapped multiple tie-downs, or has sagging frame or roof lines, stay elsewhere until a professional looks at it. When in doubt, call and describe what you see."
 ---
 The most expensive storm damage in Marion County usually isn't the tree on the roof. It's the pier that shifted two inches under the master bedroom while nobody was looking.
 
@@ -37,7 +37,7 @@ Don't rush the reunion. The first checks happen from the road, before you or the
 
 **Photograph everything before you touch anything.** Wide shots of all four sides, the roof line, the skirting, and any debris. Your insurance adjuster will thank you, and so will your wallet. FEMA's guidance on returning home after a disaster is worth reading before you make the trip back; you can find it at [Ready.gov's returning home page](https://www.ready.gov/returning-home).
 
-If anything in this first pass looks off, especially a visible lean, a sagging roof line, or skirting bulging outward, don't go inside yet. Call us at [(352) 820-4441](tel:+13528204441) and describe what you're seeing. We run a 24/7 line for exactly this situation, and a five-minute phone call is free.
+If anything in this first pass looks off, especially a visible lean, a sagging roof line, or skirting bulging outward, don't go inside yet. Call [(352) 820-4441](tel:+13528204441) and describe what you're seeing, and we'll point you to someone who can look at it.
 
 ## Your Step-by-Step Mobile Home Inspection After a Hurricane
 
@@ -71,17 +71,13 @@ Here's the part most homeowners skip, and it's the part that costs them. Pull a 
 
 **Check for water and wet insulation.** Standing water, mud lines on the piers, or belly board insulation hanging down in wet, heavy sags all mean water got where it shouldn't. Wet insulation under a Florida home doesn't dry out on its own. It grows mold, rots subfloor from below, and invites every critter in the county.
 
-**Check the vapor barrier.** If the plastic sheeting on the ground is torn, displaced, or floating on mud, moisture will keep attacking the home's underside long after the storm. A damaged barrier after flooding is one of those repairs that's cheap now and expensive later, and our [vapor barrier service in Ocala](/vapor-barrier-ocala/) exists mostly because people wait.
+**Check the vapor barrier.** If the plastic sheeting on the ground is torn, displaced, or floating on mud, moisture will keep attacking the home's underside long after the storm. A damaged barrier after flooding is one of those repairs that's cheap now and expensive later. Our [vapor barrier page for Ocala](/vapor-barrier-ocala/) covers what the work involves.
 
-Two real-world examples from last storm season show why this crawlspace check matters.
-
-Ray in Summerfield came home to what looked like minor damage: three skirting panels gone, everything else fine. When he pulled a fourth panel to reinstall them, he spotted two piers tilted toward the wash-out where his downspout had dumped storm water. We releveled and reset both piers for $1,400. If he'd skipped that look and lived on it for a year, he'd have been facing cracked ceilings and a likely subfloor repair north of $3,500 on top of the leveling.
-
-Dale in Dunnellon wasn't so lucky with timing. He moved back in, and it wasn't until his floors felt spongy in October that he looked underneath. The storm had shredded his vapor barrier and soaked the belly insulation, and by then mold had a two-month head start. Belly repair, new barrier, and treatment ran him about $2,700. The barrier alone, replaced right after the storm, would have been well under half that.
+A common pattern is that a few missing skirting panels look like the whole problem, until you pull one more and find piers tilted toward a wash-out. Skipping the underside look is how a small fix turns into cracked ceilings and a subfloor repair later.
 
 ## What Post-Storm Repairs Actually Cost in the Ocala Area
 
-Numbers help you plan, so here are honest ranges for the repairs we most often quote after a hurricane in Marion, Sumter, and Citrus counties. Every home is different, so treat these as planning figures, not quotes.
+Numbers help you plan, so here are honest ranges for the repairs most often needed after a hurricane in Marion, Sumter, and Citrus counties. Every home is different, so treat these as planning figures, not quotes.
 
 | Post-storm repair | Typical cost range | Urgency |
 |---|---|---|
@@ -95,9 +91,9 @@ Numbers help you plan, so here are honest ranges for the repairs we most often q
 
 Notice the pattern: the structural items at the top of the table are the cheapest ones on the list when caught early, and the most expensive problems on any mobile home when ignored. A $1,000 relevel this month beats a $6,000 subfloor and pier project next year.
 
-Teresa in Belleview is our favorite example of doing this right. She photographed her home the day she returned, found a dropped pier and two snapped straps during her walkthrough, and called us for a written assessment before she called her insurance company. Her documented claim came back approved at $6,200, covering the leveling, six new anchors, and her skirting. Neighbors two streets over with similar damage but no photos and no written assessment got a fraction of that.
+Homeowners who photograph the home the day they return and get a written assessment before calling the insurance company tend to have a much easier claim than those with no documentation.
 
-Want a set of trained eyes on your home before you file anything? [Request a free written estimate](/contact/) and we'll document what we find, whether or not you hire us for the work.
+Want a set of trained eyes on your home before you file anything? [Request a free written estimate](/contact/) and get a written assessment, whether or not you go ahead with the work.
 
 ## Insurance, Documentation, and the 4-Point Problem
 
@@ -125,7 +121,7 @@ Never crawl under a home that has shifted on its piers. A single-wide weighs 15,
 
 The same goes for tie-down work. Anchor tension and strap placement are specified by Florida code, and getting it wrong means your home is no better protected than it was with the broken straps.
 
-The good news: professional help here is cheaper than most people expect, and a lot cheaper than guessing wrong. Our crews handle [mobile home leveling across the Ocala area](/mobile-home-leveling-ocala/), tie-down repair and certification, vapor barriers, and skirting, and every estimate is free and in writing. If you're staring at something under your home right now and aren't sure what you're looking at, call [(352) 820-4441](tel:+13528204441). We answer 24/7 for storm and deadline emergencies, and we'd rather talk you out of an unnecessary repair than sell you one.
+The good news: professional help here is cheaper than most people expect, and a lot cheaper than guessing wrong. We connect Ocala-area homeowners with pros for [mobile home leveling](/mobile-home-leveling-ocala/), tie-down repair and certification, vapor barriers, and skirting, and every estimate is free and in writing. If you're staring at something under your home right now and aren't sure what you're looking at, call [(352) 820-4441](tel:+13528204441).
 
 One last tip: whatever you find this time, write it down and keep the photos. A record of your home's condition after each storm makes the next inspection faster, makes insurance claims stronger, and helps you spot slow-moving problems like gradual settling before they get expensive.
 
@@ -137,7 +133,7 @@ Do the exterior and drive-by checks the day you return, before anyone moves back
 
 ### Can my mobile home be off level even if it looks fine from outside?
 
-Yes, and it happens all the time after heavy rain events. A half-inch pier drop won't show from the street, but you'll feel it in sticking doors, new wall cracks, and floors that slope toward one corner. That's why the door test and the marble test matter, and why pros check with water levels at multiple points along the frame.
+Yes, and it's common after heavy rain events. A half-inch pier drop won't show from the street, but you'll feel it in sticking doors, new wall cracks, and floors that slope toward one corner. That's why the door test and the marble test matter, and why pros check with water levels at multiple points along the frame.
 
 ### Will insurance cover releveling and tie-down repairs after a storm?
 
@@ -145,4 +141,4 @@ Often yes, if you can tie the damage to the storm event with photos and a profes
 
 ### Is it safe to stay in my mobile home while repairs are scheduled?
 
-Usually yes for minor settling, skirting, and vapor barrier issues. If the home has visibly shifted on its piers, has snapped multiple tie-downs, or has sagging frame or roof lines, stay elsewhere until a professional looks at it. When in doubt, call and describe what you see. We'll tell you honestly whether it can wait.
+Usually yes for minor settling, skirting, and vapor barrier issues. If the home has visibly shifted on its piers, has snapped multiple tie-downs, or has sagging frame or roof lines, stay elsewhere until a professional looks at it. When in doubt, call and describe what you see.

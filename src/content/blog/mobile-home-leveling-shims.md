@@ -17,13 +17,13 @@ faq:
   - question: "Are plastic shims approved for mobile homes in Florida?"
     answer: "Yes, as long as they're structural-grade shims rated for the load, not thin cabinet or window shims. Florida's installation rules follow the federal standard, which allows any shim material that carries the design load without crushing. Most professional installers in Central Florida now prefer rated plastic or composite because it shrugs off our humidity and termites."
   - question: "How much does it cost to have shims replaced?"
-    answer: "If the home is still level and a few shims just need to be tightened or swapped, a service call typically runs $150 to $400 in our area. If the home has settled and needs releveling along with new shims, expect roughly $450 to $900 for a single wide and $600 to $1,400 for a double wide, depending on pier condition and access. Either way, get the estimate in writing before anyone starts work."
+    answer: "If the home is still level and a few shims just need to be tightened or swapped, a service call typically runs $150 to $400 in the Ocala area. If the home has settled and needs releveling along with new shims, expect roughly $450 to $900 for a single wide and $600 to $1,400 for a double wide, depending on pier condition and access. Either way, get the estimate in writing before anyone starts work."
 ---
 Your whole house might be sitting on wedges smaller than a paperback book. That's not an exaggeration. The average double wide in Marion County rests on 30 to 40 piers, and nearly every one of those piers has a shim or two sitting between the cap and the steel frame.
 
 Those little wedges are the fine-tuning system for your entire home. When mobile home leveling shims are the right material, installed tight, and checked every few years, your doors swing clean and your floors stay flat. When they're the wrong material, or somebody stacked six of them like pancakes, you get sticking doors, wavy floors, and cracked drywall seams.
 
-So which material actually belongs under your home here in Central Florida: wood, plastic, or steel? Let's walk through all three, with real prices and a few stories from Ocala and the surrounding towns.
+So which material actually belongs under your home here in Central Florida: wood, plastic, or steel? Let's walk through all three, with typical prices for the Ocala area.
 
 ## What Mobile Home Leveling Shims Actually Do
 
@@ -35,7 +35,7 @@ Federal installation rules are surprisingly specific about this. Under HUD's man
 
 Why the 1 inch limit? Because shims are wedges, not building blocks. Stack too many and the pile can shift, crush, or kick out sideways under load. That's when a pier stops supporting the frame and your floor starts telling you about it.
 
-If your doors are already sticking or you can feel a slope when you walk the hallway, that's usually a shim or pier problem announcing itself. You can [call us at (352) 820-4441](tel:+13528204441) for a free written estimate, and we'll actually crawl under there and look instead of guessing from the driveway.
+If your doors are already sticking or you can feel a slope when you walk the hallway, that's usually a shim or pier problem announcing itself. You can [call us at (352) 820-4441](tel:+13528204441) for a free written estimate, and we'll set up a time to look under the home instead of guessing from the driveway.
 
 ## Wood Shims: The Old Standby
 
@@ -45,11 +45,11 @@ Wood earned its place for good reasons. Hardwood shims are cheap, easy to trim o
 
 The catch is that word "dry." Central Florida crawl spaces are rarely dry. Between summer humidity, rain blowing through vented skirting, and ground moisture rising off the sand, wood shims down here absorb water, swell, dry out, shrink, and repeat. Over the years that cycle crushes the wood fibers and invites rot and termites. A rotted shim compresses, the frame drops a fraction of an inch, and the settling cycle starts.
 
-Softwood shims are worse. The cheap pine wedges sold for hanging interior doors have no business under a 15,000 pound home, but we find them under homes all the time, usually after a DIY "fix."
+Softwood shims are worse. The cheap pine wedges sold for hanging interior doors have no business under a 15,000 pound home, but they turn up under homes, usually after a DIY "fix."
 
-Here's a real example. Ray in Belleview called us about a front door that needed a shoulder to close. Under the home we found original oak shims from the mid 1990s, and about a third of them had gone punky from moisture near a skirting vent. Nothing dramatic, just 30 years of Florida doing its thing. We releveled the home and replaced the bad shims with composite for $680. His door closed with two fingers before we packed up the truck.
+A common pattern is original hardwood shims from the 1990s going punky near a skirting vent while the rest of the set is fine. Replacing the bad ones with composite during a relevel fixes a sticking door.
 
-Wood isn't wrong. It's code-approved and it works. But in our climate, it's the material with the shortest and least predictable lifespan, and moisture control matters as much as the shim itself. A ground cover makes a real difference here, which is why we often pair releveling with [vapor barrier work](/vapor-barrier-ocala/) when the plastic under a home is torn or missing.
+Wood isn't wrong. It's code-approved and it works. But in our climate, it's the material with the shortest and least predictable lifespan, and moisture control matters as much as the shim itself. A ground cover makes a real difference here, which is why releveling is often paired with [vapor barrier work](/vapor-barrier-ocala/) when the plastic under a home is torn or missing.
 
 ## Plastic and Composite Shims: The Modern Middle Ground
 
@@ -61,7 +61,7 @@ They cost more than wood, usually $2 to $5 per shim depending on size and rating
 
 Two cautions. First, not all plastic is structural plastic. The thin shims sold for cabinets and windows can deform under sustained frame loads, especially in a hot crawl space where summer temps push past 100 degrees. Look for shims specifically rated for structural or manufactured housing use. Second, plastic is slick compared to wood, so the pairs must be driven tight and seated properly or they can work loose as the home moves through seasons.
 
-Marlene in Silver Springs learned the first lesson the hard way. Her son-in-law leveled a soft corner of her single wide using a stack of hardware store cabinet shims. It felt solid for about a year. Then the stack compressed and spread, the corner dropped again, and this time it took the skirting out of alignment with it. Our fix, which included two new pier caps, proper structural shims, and a full relevel, came to $1,150. The original stack of cheap shims had cost her about $12. Worst dollar-per-headache ratio in the business.
+A common pattern is a soft corner leveled with a stack of hardware store cabinet shims. It feels solid for a year, then the stack compresses and spreads, the corner drops again, and the skirting goes out of alignment with it. The cheap stack saves a few dollars and costs a full relevel later.
 
 If you're weighing costs on a bigger job like this, our [mobile home leveling cost guide](/mobile-home-leveling-cost/) breaks down what drives the price up or down.
 
@@ -69,11 +69,11 @@ If you're weighing costs on a bigger job like this, our [mobile home leveling co
 
 Steel is the heavyweight of the shim world, literally. Steel shims and bearing plates don't compress, don't rot, and spread load beautifully. You'll see them used where point loads are highest: under heavy double wides and triple wides, at marriage line piers, under frame splices, and anywhere a pier carries extra weight from a porch or addition.
 
-Steel has two enemies under a Florida home. The first is rust. Plain steel in a damp crawl space corrodes, and rust scale can slowly change the bearing surface. Galvanized or painted steel holds up far better, and it's what we use. The second is cost and workability. Steel shims run $4 to $10 apiece, and you can't trim one with a utility knife on site.
+Steel has two enemies under a Florida home. The first is rust. Plain steel in a damp crawl space corrodes, and rust scale can slowly change the bearing surface. Galvanized or painted steel holds up far better, and it's the better choice. The second is cost and workability. Steel shims run $4 to $10 apiece, and you can't trim one with a utility knife on site.
 
 One more note: steel shims fix leveling problems, not anchoring problems. If your inspector flagged rusted straps or loose anchors, that's a separate system, and it's covered under our [tie-down and anchoring service](/mobile-home-tie-downs-ocala/) rather than a shim job.
 
-Dale and Renee in Summerfield are a good example of steel used right. They were selling their 2004 double wide, and the buyer's four point inspection noted "inadequate shimming at marriage wall piers." The original installer had used single wood wedges at the heaviest piers under the center line. We swapped in steel plates with composite wedges at eight marriage line piers, releveled both halves, and handed them paperwork for the buyer's lender. Total was $890, and the sale closed on schedule two weeks later.
+Steel plates with composite wedges at the marriage line piers are the usual fix when a buyer's four point inspection notes inadequate shimming there.
 
 ## Comparing Leveling Shim Materials Side by Side
 
@@ -88,7 +88,7 @@ Here's how the three materials stack up under a Central Florida home:
 | Compression over time | Moderate | Very low | None |
 | Best use | Budget relevels, dry crawl spaces | Most Florida homes | Heavy point loads, marriage lines |
 
-Notice there's no single winner. On most jobs we run a mix: structural plastic wedges as the workhorse, steel plates where loads concentrate, and hardwood only where a customer asks for it.
+Notice there's no single winner. On most jobs a good mix is: structural plastic wedges as the workhorse, steel plates where loads concentrate, and hardwood only where the owner asks for it.
 
 The material matters less than the installation. A properly driven oak pair beats a loose plastic pair every time. Tight, paired, full-bearing contact is the whole game.
 
@@ -105,7 +105,7 @@ There are also situations where no shim of any material will save you:
 - Blocks are crushed or the footing pad has snapped
 - Water is pooling under the home and softening the ground every summer
 
-Those are pier and drainage problems. Stacking shims taller to chase a sinking pier is one of the most common and most dangerous DIY mistakes we see, because a tall shim stack can kick out sideways with a home's weight on it. If a pier needs to grow, it needs more block courses or a new pier, not more wedges. Our post on [when to replace mobile home piers](/blog/when-to-replace-mobile-home-piers/) covers the warning signs.
+Those are pier and drainage problems. Stacking shims taller to chase a sinking pier is one of the most common and most dangerous DIY mistakes, because a tall shim stack can kick out sideways with a home's weight on it. If a pier needs to grow, it needs more block courses or a new pier, not more wedges. Our post on [when to replace mobile home piers](/blog/when-to-replace-mobile-home-piers/) covers the warning signs.
 
 And a safety line we don't cross, and you shouldn't either: never crawl under a home that's supported only by jacks, and never work under a frame while lifting it. Homes have killed people that way. Checking your shims visually from the crawl space entrance with a flashlight is fine. Getting under a lifted frame is professional-only territory, full stop.
 
@@ -127,7 +127,7 @@ If you do peek under the skirting, look for shims that are split, crushed, darke
 
 In Florida, plan on a professional level check every 3 to 5 years, and after any hurricane or tropical storm that soaked the ground for days. Manufactured homes are federally regulated for construction, and HUD's own [manufactured housing program](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome) exists because these homes perform well when they're installed and maintained to standard. Shims are a small, cheap part of that standard. Ignore them and they get expensive.
 
-Ready to know what's actually under your home? Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441). We serve Ocala and all of Marion, Sumter, and Citrus counties with free written estimates, and we're licensed and insured. If you're up against a closing date or an insurance deadline, our emergency line runs 24/7.
+Ready to know what's actually under your home? Call Ocala Level Pros at [(352) 820-4441](tel:+13528204441). We offer free written estimates across Ocala and all of Marion, Sumter, and Citrus counties.
 
 ## Frequently Asked Questions
 

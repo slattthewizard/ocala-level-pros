@@ -15,7 +15,7 @@ faq:
   - question: "Can I just adjust or replace the door instead of releveling?"
     answer: "You can, but if settling is the cause, the new door will start sticking within months because the opening itself is out of square and still moving. You'll have spent $150 to $400 on a door that solves nothing. The reliable order of operations is to level the home first, then see if the door needs any work at all. In most of our jobs, doors close normally the moment the frame comes back to level."
   - question: "How fast does a sticking door turn into expensive damage?"
-    answer: "There's no fixed timeline, but in our experience around Ocala, homes that ignore multiple sticking doors for two or more years often graduate to soft floors, plumbing leaks, or cracked piers, and those repairs run $1,200 to $5,000 instead of $400 to $900 for a relevel. Florida's wet season accelerates everything because saturated soil settles faster. The cheapest version of this repair is always the earliest one."
+    answer: "There's no fixed timeline, but homes that ignore multiple sticking doors for two or more years often graduate to soft floors, plumbing leaks, or cracked piers, and those repairs run $1,200 to $5,000 instead of $400 to $900 for a relevel. Florida's wet season accelerates everything because saturated soil settles faster. The cheapest version of this repair is always the earliest one."
   - question: "Is a mobile home door that won't close a sign of a sinkhole?"
     answer: "Almost never. Marion County does sit on karst limestone, but the overwhelming majority of sticking doors trace back to ordinary pier settling, soil compaction, or moisture swings. Sinkhole warning signs look different: rapidly widening cracks, doors that go from fine to jammed in days, depressions forming in the yard. If you're seeing that combination, get a professional out quickly. Otherwise, assume settling, because that's what it is more than 95 percent of the time."
 ---
@@ -35,9 +35,7 @@ Site-built homes sit on continuous foundations, so they move as one unit. Mobile
 
 That's why sticking doors in a mobile home tend to show up in clusters. One door acting up might be humidity or a loose hinge. Two or three doors acting up in the same end of the home is a settling pattern, and it's worth taking seriously.
 
-Carl in Belleview learned this the practical way last year. His front door started dragging in June. By September his bathroom door wouldn't latch and there was a hairline crack over the hallway doorway. We found two piers on the south side had sunk into softened soil. The relevel ran him $625, and every door in the house closed properly again the same afternoon, no carpentry needed.
-
-If your doors are doing the same thing, don't wait for door number three. [Request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441). We'll tell you honestly whether it's a $10 hinge problem or a settling problem.
+If your doors are doing the same thing, don't wait for door number three. [Request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441). A contractor can tell you whether it's a $10 hinge problem or a settling problem.
 
 ## The Chain Reaction: From Florida Soil to Your Door Frame
 
@@ -71,9 +69,9 @@ Before you call anyone, spend 20 minutes ruling out the simple stuff. You'll eit
 
 ## Why Shaving the Door Makes Everything Worse
 
-This is the most common mistake we see in Marion County, and it's an expensive one.
+This is one of the most common mistakes, and it's an expensive one.
 
-Miguel in Dunnellon had a double-wide where the back door dragged along the top. He planed a quarter inch off the door in 2023. It closed fine for about eight months, then started dragging again, so he planed it again. By the time he called us in early 2026, the door had a visible wedge shape, daylight showed through the top corner, and his electric bill had crept up from the air leak. The home had continued settling the whole time. His relevel cost $780. The replacement exterior door he no longer had a choice about cost another $340 installed. Two years of planing bought him nothing except a ruined door.
+Planing a dragging door works for a few months at most. The home keeps settling, the door drags again, and after a couple of rounds the door is wedge-shaped, lets daylight and hot air through, and often has to be replaced on top of the relevel the home needed all along.
 
 Shaving, adjusting strike plates, and bending latch tongues all treat the symptom while the cause keeps working underneath you. Meanwhile, the same settling that's racking your door frames is doing quieter damage:
 
@@ -88,7 +86,7 @@ A door you've shaved is also a door an inspector will notice. Which brings us to
 
 If you own a manufactured home in Florida, you'll eventually face a 4-point inspection or a wind mitigation inspection for insurance, and settling evidence shows up in those reports. Doors that won't close, visibly out-of-level floors, and racked frames give inspectors a reason to note structural concerns, and that can complicate your coverage or a sale.
 
-Donna in Summerfield ran into this head-on last spring. She listed her 2004 double-wide, and the buyer's inspector flagged three doors that wouldn't latch plus a noticeable slope in the master bedroom. The buyer's agent came back asking for a $4,000 credit for "foundation issues." Donna called us instead. The actual problem was four settled piers and a rotted set of shims. The relevel and shim replacement came to $890, we documented the work in writing, and the sale closed with no credit. The gap between a scary inspection note and the real repair cost was more than $3,000 in her favor.
+A common version: a buyer's inspector flags doors that won't latch and a sloping bedroom, and the buyer asks for a large credit for "foundation issues." Often the real problem is a few settled piers and rotted shims, and a relevel with written documentation costs far less than the credit.
 
 If you're heading into a sale or an insurance renewal, get ahead of it. Our guide to the [4-point inspection for mobile homes](/blog/four-point-inspection-mobile-home/) explains what inspectors look for. And if you already know your doors are sticking, [get a free written estimate](/contact/) before the inspector shows up, not after. A dated, itemized repair record from a licensed contractor is worth real money at the closing table.
 
@@ -136,7 +134,7 @@ You can, but if settling is the cause, the new door will start sticking within m
 
 ### How fast does a sticking door turn into expensive damage?
 
-There's no fixed timeline, but in our experience around Ocala, homes that ignore multiple sticking doors for two or more years often graduate to soft floors, plumbing leaks, or cracked piers, and those repairs run $1,200 to $5,000 instead of $400 to $900 for a relevel. Florida's wet season accelerates everything because saturated soil settles faster. The cheapest version of this repair is always the earliest one.
+There's no fixed timeline, but homes that ignore multiple sticking doors for two or more years often graduate to soft floors, plumbing leaks, or cracked piers, and those repairs run $1,200 to $5,000 instead of $400 to $900 for a relevel. Florida's wet season accelerates everything because saturated soil settles faster. The cheapest version of this repair is always the earliest one.
 
 ### Is a mobile home door that won't close a sign of a sinkhole?
 

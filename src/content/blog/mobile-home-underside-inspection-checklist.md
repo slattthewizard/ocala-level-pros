@@ -19,7 +19,7 @@ faq:
   - question: "Will a good underside inspection help with my Florida homeowners insurance?"
     answer: "Indirectly, yes. Insurers on older mobile homes usually require a 4-point inspection, and tie-downs and underside condition are common failure points. Finding and fixing rusted straps or leaning piers before you apply means you pass on the first try instead of scrambling against a deadline. Keep your dated photos, since they help document the home's condition over time."
 ---
-Twenty minutes with a flashlight can save you four thousand dollars. That's not a sales line, it's the honest math we see on job sites all over Marion County, because almost every big-ticket repair we quote started as a small problem hiding under the home for years.
+Twenty minutes with a flashlight can save you four thousand dollars. That's not a sales line, it's the honest math, because almost every big-ticket repair under a mobile home starts as a small problem hiding under the home for years.
 
 Nobody looks under their mobile home. The skirting goes on, the panels stay shut, and whatever happens down there happens in the dark. Piers lean a quarter inch a year. Anchor straps rust one rainy season at a time. The belly wrap sags, fills with water, and drops insulation onto the dirt. None of it makes a sound until a door stops latching or a floor goes soft.
 
@@ -31,7 +31,7 @@ Central Florida is hard on the space under a mobile home. Our sandy soil shifts 
 
 That combination means small problems grow fast here. A pier that's fine in October can be visibly leaning by June. A strap with surface rust can lose real strength in two or three wet seasons.
 
-Ray in Belleview learned that the cheap way. During his first yearly check, he spotted two anchor straps with flaking rust near the ground line, where straps almost always fail first. We replaced both anchors and straps for about $480. His neighbor two streets over skipped the crawl for a decade, failed the tie-down portion of a 4-point inspection when he shopped for new insurance, and paid $3,900 to bring the whole system up to standard on the insurer's deadline. Same age homes, same park, very different bills.
+Rusted straps are a good example. Flaking rust near the ground line is where straps almost always fail first, and replacing a couple of straps found early costs a fraction of bringing a whole tie-down system up to standard on an insurer's deadline.
 
 There's an insurance angle too. Florida insurers lean hard on 4-point inspections for older mobile homes, and the underside is where those inspections go sideways. Catching rusted straps or leaning piers a year early means you fix them on your schedule and your budget, not under a 30-day cancellation notice.
 
@@ -81,7 +81,7 @@ Whole thing done? Write the date on your checklist and file your photos. You now
 
 ## What Problems Cost When You Catch Them Early vs. Late
 
-Here's why the 20 minutes matter. These are typical Central Florida price ranges we see, and the gap between the columns is the money your flashlight saves.
+Here's why the 20 minutes matter. These are typical Central Florida price ranges, and the gap between the columns is the money your flashlight saves.
 
 | Problem you spot | Caught early | Caught late |
 |---|---|---|
@@ -91,9 +91,7 @@ Here's why the 20 minutes matter. These are typical Central Florida price ranges
 | Damp soil, poor drainage | $400 to $900 grading and vapor barrier work | $3,000 plus for mold remediation and floor repairs |
 | One loose skirting panel | Often a free DIY fix | $1,200 to $3,000 skirting replacement after animals and weather get in |
 
-Marlene in Summerfield is the belly board row on that table. Her yearly crawl turned up a torn section under the guest bathroom with insulation drooping out of it. The patch and a small plumbing fix ran her about $350. Left alone another year or two, that slow drip would have soaked the subfloor, and we price those repairs at $2,800 and up once the wood goes spongy.
-
-Every repair above starts with a free written estimate from us, and we'll tell you honestly when something can wait. Call (352) 820-4441 and we'll put a number on whatever you found.
+Every repair above should start with a free written estimate, and a good contractor will tell you honestly when something can wait. Call (352) 820-4441 and we'll connect you with a local contractor.
 
 ## Red Flags That Mean Stop and Call a Pro
 
@@ -106,8 +104,6 @@ Most of what you find on a yearly check is watch-and-wait material. These findin
 - **Sewage smell or raw water leaks.** Health hazard first, repair second.
 - **New gaps between the home and its steps, or doors that suddenly won't latch.** Settling has reached the structure. Our post on [how often mobile homes need releveling](/blog/how-often-relevel-mobile-home/) explains what's normal and what's not.
 
-Doug in Dunnellon hit the first bullet last July. His marble test rolled hard toward the back corner, and under the home, three piers leaned the same way after weeks of heavy rain. He called that week, and releveling ran him $680. The estimator's honest take: another wet season of movement and he'd have been looking at pier replacement and interior repairs closer to $4,200. The marble was the cheapest inspector he ever hired.
-
 The federal standards that govern how these homes are installed and anchored come from HUD, and their [manufactured housing program](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome) is worth knowing about if you ever buy, sell, or refinance. But standards only protect you if the hardware under your home still meets them.
 
 ## Make It Stick: Log Your Underside Inspection Every Year
@@ -118,7 +114,7 @@ Keep it simple. Create a note on your phone called "Under-home check" with three
 
 Two timing tips for Central Florida. Run your main check in spring, before the June-through-September rains, so you fix drainage and pier issues before the wet season tests them. And add a quick bonus check after any named storm or any week with flooding rain, because saturated sand is when piers and anchors actually move.
 
-If this year's check turns up anything on the red flag list, or you just want trained eyes under there once, that's what we do all day. Ocala Level Pros is licensed and insured, estimates are free and in writing, and we keep a 24/7 line for pre-closing inspections and insurance deadlines. Call (352) 820-4441 or [book your free underside inspection](/contact/) and we'll tell you exactly what's under your home and what, if anything, it needs.
+If this year's check turns up anything on the red flag list, or you just want trained eyes under there once, call (352) 820-4441 or [request a free estimate](/contact/) and a local contractor will look at what's under your home and what, if anything, it needs.
 
 ## Frequently Asked Questions
 

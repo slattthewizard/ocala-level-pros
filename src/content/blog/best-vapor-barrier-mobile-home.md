@@ -2,7 +2,7 @@
 title: "The Best Vapor Barrier for a Mobile Home (and What to Skip)"
 navTitle: "The Best Vapor Barrier for a"
 metaTitle: "Best Vapor Barrier for a Mobile Home (and What to Skip)"
-metaDescription: "The best vapor barrier for a mobile home isn't the cheapest roll at the store. Compare 6-mil vs 10-mil poly, real Ocala costs, and the materials to skip."
+metaDescription: "The best vapor barrier for a mobile home isn't the cheapest roll at the store. Compare 6-mil vs 10-mil poly, typical Ocala costs, and the materials to skip."
 primaryKeyword: "best vapor barrier for mobile home"
 secondaryKeywords: "mobile home vapor barrier thickness, 6 mil vs 10 mil vapor barrier, vapor barrier under mobile home, mobile home moisture barrier, belly wrap vs ground vapor barrier"
 publishedDate: "2026-08-05"
@@ -13,7 +13,7 @@ faq:
   - question: "What thickness vapor barrier is best under a mobile home?"
     answer: "Go with 10 mil or thicker, string-reinforced polyethylene. Codes generally accept 6 mil as a minimum, and 6-mil virgin poly is fine over smooth, clean ground. But Florida crawl spaces are rough on plastic, and the upgrade from 6 to 10 mil usually costs less than $200 on a double wide while doubling the working life."
   - question: "Does a vapor barrier go on the ground or attach to the bottom of the home?"
-    answer: "The ground. A vapor barrier lies on the soil across the whole crawl space footprint, overlapped and taped at the seams. The black sheeting attached to the underside of the home is the belly wrap, which is a separate component with its own repair methods. Most moisture problems we see involve failures in one or both, so check both."
+    answer: "The ground. A vapor barrier lies on the soil across the whole crawl space footprint, overlapped and taped at the seams. The black sheeting attached to the underside of the home is the belly wrap, which is a separate component with its own repair methods. Most moisture problems involve failures in one or both, so check both."
   - question: "Can I just use plastic sheeting from the hardware store?"
     answer: "Only if it's the right plastic. Virgin 6-mil poly that meets ASTM E1745 is acceptable, but thin painter's plastic and bargain recycled construction film degrade in one to three years under a home. The failed sheet then has to be pulled out in pieces before a proper barrier goes in, so cheap plastic usually costs more in the end."
   - question: "Will a vapor barrier get rid of the musty smell in my mobile home?"
@@ -23,7 +23,7 @@ Pull back the skirting on most mobile homes in Marion County and you'll find one
 
 Picking the best vapor barrier for a mobile home isn't complicated, but the difference between the right material and the wrong one is huge. The right one lasts 20 years and keeps your floors dry. The wrong one shreds in two summers and leaves you paying for subfloor repairs that cost five times what the plastic did.
 
-Our crews at Ocala Level Pros spend a lot of time under homes in Ocala, Belleview, Summerfield, and the rest of Marion County. Here's what we install, what we rip out, and what the numbers actually look like.
+Here's what to install, what to rip out, and what the numbers look like for homes in Ocala, Belleview, Summerfield, and the rest of Marion County.
 
 ## Why the Ground Under Your Home Is the Real Problem
 
@@ -41,13 +41,13 @@ The EPA is blunt about the fix: you can't control mold without controlling moist
 
 If you're already seeing standing water or damp soil under your home, that's a separate drainage problem a barrier alone won't fix. Our post on [water under a mobile home](/blog/water-under-mobile-home/) walks through that.
 
-Not sure what's under your home right now? We'll crawl under there and tell you, with photos. [Request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). It costs you nothing to know.
+Not sure what's under your home right now? A local contractor can crawl under there and tell you. [Request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). It costs you nothing to know.
 
 ## What Makes the Best Vapor Barrier for a Mobile Home in Florida
 
 A ground vapor barrier is just a sheet of plastic laid over the soil in the crawl space, lapped and held down so vapor can't get past it. Simple job, but the material specs matter. Here's what to look for.
 
-**Thickness of 10 mil or more.** A "mil" is one-thousandth of an inch. Building codes generally allow 6-mil polyethylene as a minimum, and 6-mil works fine on smooth, debris-free ground. But Central Florida crawl spaces have roots, limestone chips, old pier rubble, and armadillos. A 10-mil or thicker sheet survives all of that far better. For the small price difference, 10 mil is what we recommend on almost every job.
+**Thickness of 10 mil or more.** A "mil" is one-thousandth of an inch. Building codes generally allow 6-mil polyethylene as a minimum, and 6-mil works fine on smooth, debris-free ground. But Central Florida crawl spaces have roots, limestone chips, old pier rubble, and armadillos. A 10-mil or thicker sheet survives all of that far better. For the small price difference, 10 mil is the better choice for almost every home.
 
 **String reinforcement.** Reinforced poly has a nylon or polyester scrim (a woven grid) laminated between plastic layers. If it gets punctured, the tear stops at the grid instead of running six feet. Under a home that gets crawled on for plumbing and leveling work, reinforcement matters as much as thickness.
 
@@ -74,7 +74,7 @@ Here's how the common options stack up for a typical double wide (roughly 1,500 
 
 Two things jump out. First, the difference between junk plastic and the good stuff is a couple hundred dollars on a job that should last two decades. Second, landscape fabric shows up under homes constantly and it does nothing. It's designed to let water pass through. That's the opposite of the job.
 
-Here's what skipping the good stuff looks like in practice. Ruth in Belleview bought a used 2005 double wide last year. The seller had stapled clear painter's plastic over the dirt to pass a quick look-under. Eighteen months later her hallway floor went spongy. Our crew found the plastic shredded into confetti, wet insulation hanging down, and mold blooming on the decking. The barrier that would have prevented it: about $1,400 installed. Her actual bill: $1,450 for a proper reinforced barrier plus $2,800 in subfloor repairs. The cheap plastic cost her three grand.
+A common pattern is cheap clear plastic stapled over the dirt to pass a quick look-under. Within a couple of years it shreds, the insulation gets wet, and mold shows up on the decking. The subfloor repairs that follow can cost more than a proper barrier would have.
 
 For a full breakdown of installed pricing, see our guide to [vapor barrier cost for a mobile home](/blog/vapor-barrier-cost-mobile-home/).
 
@@ -86,9 +86,9 @@ People use "vapor barrier" for two different things on a mobile home, and mixing
 
 **The belly wrap (or bottom board)** is the black fabric-like sheet attached to the underside of the home itself. It holds the insulation up and keeps moisture, dust, and animals out of the floor cavity. On most homes it's a woven polyethylene material.
 
-A perfect ground barrier won't save you if the belly wrap is torn open. Dale in Dunnellon learned that one the hard way. He'd paid for a decent 6-mil ground barrier a few years back, but a plumber had sliced a four-foot gash in his belly board fixing a leak and never sealed it. Humid air poured into the floor cavity through that gash all summer. By the time Dale called us about a musty smell, the insulation in two bays was soaked and sagging. Repair bill: $2,200 for belly board patching, new insulation, and drying things out.
+A perfect ground barrier won't save you if the belly wrap is torn open. A common pattern is a plumber cutting into the belly board to fix a leak and never sealing it. Humid air pours into the floor cavity all summer, and the insulation ends up soaked and sagging.
 
-So when you evaluate the moisture protection under your home, look at three layers: the ground barrier, the belly wrap, and the skirting ventilation that lets the crawl space breathe. If skirting panels are buckling or vents are blocked, moisture gets trapped no matter how good the plastic is. Our [mobile home skirting service in Ocala](/mobile-home-skirting-ocala/) handles that layer, and we inspect the belly during every barrier install.
+So when you evaluate the moisture protection under your home, look at three layers: the ground barrier, the belly wrap, and the skirting ventilation that lets the crawl space breathe. If skirting panels are buckling or vents are blocked, moisture gets trapped no matter how good the plastic is. Our [mobile home skirting service in Ocala](/mobile-home-skirting-ocala/) handles that layer. The belly should also be checked during any barrier install.
 
 ## Installation Details That Make or Break a Mobile Home Vapor Barrier
 
@@ -96,17 +96,17 @@ The best vapor barrier material in the world fails if it's thrown down like a pi
 
 **Clear the ground first.** Rake out roots, glass, chunks of concrete, and old fallen debris. Sharp points under the sheet become holes within months.
 
-**Overlap seams 12 inches and tape them.** Vapor finds every gap. We overlap a full foot and seal seams with vapor barrier tape, not duct tape, which lets go in humidity.
+**Overlap seams 12 inches and tape them.** Vapor finds every gap. Overlap a full foot and seal seams with vapor barrier tape, not duct tape, which lets go in humidity.
 
 **Seal around piers, not just near them.** Cut the sheet to fit around each pier and tape the collar. Loose flaps around 20 piers add up to a lot of open ground.
 
-**Run it up to the skirting line and secure the edges.** We weigh or pin the perimeter so wind through the skirting vents can't lift and fold the sheet.
+**Run it up to the skirting line and secure the edges.** Weigh or pin the perimeter so wind through the skirting vents can't lift and fold the sheet.
 
 **Leave the vents alone.** A ground barrier works with skirting ventilation, not instead of it. Blocking vents to "keep moisture out" traps it instead.
 
-**Fix the ground before you cover it.** If piers are sinking or the home is out of level, get that corrected first. Nobody wants to slice up a fresh barrier six months later for a releveling job. If your doors are sticking or floors slope, read up on the [signs a mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) before you schedule barrier work, or have us check both in one visit through our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/).
+**Fix the ground before you cover it.** If piers are sinking or the home is out of level, get that corrected first. Nobody wants to slice up a fresh barrier six months later for a releveling job. If your doors are sticking or floors slope, read up on the [signs a mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) before you schedule barrier work, or have both checked in one visit through our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/).
 
-Marcus in Summerfield is a good example of sequencing it right. He called us for a barrier quote and mentioned his back door had started rubbing. Our crew found two piers that had settled into a soft spot. We releveled the home for $700, then installed a 12-mil reinforced barrier for $1,350, all in one trip. Done in the other order, the leveling work would have chewed up his new plastic.
+Sequencing matters here. If piers have settled, releveling the home first and installing the barrier after means the leveling work won't chew up the new plastic.
 
 ## When to DIY and When to Call a Pro
 
@@ -121,9 +121,9 @@ But stop and call a professional if you hit any of these:
 - **Wildlife.** If something's living under there, let it be evicted before anyone crawls in after it.
 - **Signs of settling.** Cracked skirting, sloped floors, or doors that won't latch mean the piers need attention before the plastic goes down.
 
-A professional install of a reinforced 10-12 mil barrier on a double wide in the Ocala area typically runs $1,200 to $1,800 including ground prep, taped seams, and pier collars. That usually includes a full underside inspection, which has caught more than a few problems early for our customers.
+A professional install of a reinforced 10-12 mil barrier on a double wide in the Ocala area typically runs $1,200 to $1,800 including ground prep, taped seams, and pier collars. That usually includes a full underside inspection, which can catch problems early.
 
-Want the exact number for your home? We give free written estimates across Marion, Sumter, and Citrus counties, and our line is answered around the clock for pre-closing deadlines. Call [(352) 820-4441](tel:+13528204441) or [book your free estimate here](/contact/).
+Want the exact number for your home? We give free written estimates across Marion, Sumter, and Citrus counties. Call [(352) 820-4441](tel:+13528204441) or [book your free estimate here](/contact/).
 
 ## Frequently Asked Questions
 
@@ -133,7 +133,7 @@ Go with 10 mil or thicker, string-reinforced polyethylene. Codes generally accep
 
 ### Does a vapor barrier go on the ground or attach to the bottom of the home?
 
-The ground. A vapor barrier lies on the soil across the whole crawl space footprint, overlapped and taped at the seams. The black sheeting attached to the underside of the home is the belly wrap, which is a separate component with its own repair methods. Most moisture problems we see involve failures in one or both, so check both.
+The ground. A vapor barrier lies on the soil across the whole crawl space footprint, overlapped and taped at the seams. The black sheeting attached to the underside of the home is the belly wrap, which is a separate component with its own repair methods. Most moisture problems involve failures in one or both, so check both.
 
 ### Can I just use plastic sheeting from the hardware store?
 

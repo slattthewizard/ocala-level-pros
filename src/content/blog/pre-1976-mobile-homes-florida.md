@@ -21,9 +21,9 @@ faq:
 ---
 If your home rolled off the factory line before June 15, 1976, insurance companies put it in a separate category the second you call for a quote. That one date decides more about your premiums, your inspection results, and your resale options than almost anything else about the home.
 
-Owning a pre-1976 mobile home in Florida isn't a lost cause, though. Here in Marion County we crawl under these homes every week, and plenty of them are solid, dry, and worth keeping. The owners who struggle are usually the ones who never got straight answers about what the 1976 line actually means, what insurers really look for, and which repairs are worth the money.
+Owning a pre-1976 mobile home in Florida isn't a lost cause, though. In Marion County, plenty of these homes are solid, dry, and worth keeping. The owners who struggle are usually the ones who never got straight answers about what the 1976 line actually means, what insurers really look for, and which repairs are worth the money.
 
-This article gives you those answers, with real numbers from real jobs around Ocala.
+This article gives you those answers, with typical numbers for the Ocala area.
 
 ## Why June 15, 1976 Changed Everything
 
@@ -37,7 +37,7 @@ Insurers can't tell the good ones from the bad ones over the phone. So they trea
 - The ones that will often require inspections and certifications first
 - Coverage is usually actual cash value, not replacement cost
 
-None of that means you can't get insured. It means you need to know the game before you play it. If you want someone to look at your home's foundation and tie-downs before you start calling agents, [reach out for a free written estimate](/contact/). It's a lot cheaper to fix problems before an inspector documents them.
+None of that means you can't get insured. It means you need to know the game before you play it. If you want someone to look at your home's foundation and tie-downs before you start calling agents, [reach out for a free written estimate](/contact/) and we'll connect you with a local pro. It's a lot cheaper to fix problems before an inspector documents them.
 
 ## Insuring a Pre-1976 Mobile Home in Florida
 
@@ -50,25 +50,21 @@ Almost all of them will want documentation before they bind coverage. The usual 
 3. Photos of the home, skirting, and any additions
 4. Sometimes a wind mitigation inspection
 
-The 4-point is where older homes get flagged. Aluminum branch wiring, polybutylene pipes, a roof past its service life, or a rusted-out anchor system can each sink an application. We wrote a full breakdown in our guide to the [4-point inspection for mobile homes](/blog/four-point-inspection-mobile-home/), and it's worth reading before you schedule one.
+The 4-point is where older homes get flagged. Aluminum branch wiring, polybutylene pipes, a roof past its service life, or a rusted-out anchor system can each sink an application. Our guide to the [4-point inspection for mobile homes](/blog/four-point-inspection-mobile-home/) is worth reading before you schedule one.
 
 Here's the part most owners miss: the tie-down and foundation items are usually the cheapest to fix and the fastest to verify. Electrical and plumbing rework can run five figures. Bringing anchors and piers up to standard often costs a tenth of that, and it's frequently the difference between "declined" and "approved with conditions."
 
-### A real example from Citra
+A common pattern is an owner whose carrier drops them after a portfolio review, with every new quote requiring a current tie-down certification. The fix is usually rusted anchors replaced, leaning piers reset, and a relevel. The new policy may cost more than the old one, but without the certification there may be no offers at all.
 
-Earl owns a 1972 single wide off Highway 318 in Citra. His carrier dropped him after a portfolio review, and every new quote required a current tie-down certification. His inspection found eleven anchors rusted past the point of certification and three piers leaning from years of settling.
-
-We replaced the anchors, reset the piers, releveled the home, and had him certification-ready for $3,150 total. His new policy costs more than his old one, that's just Florida right now, but he's covered. Without the cert he had exactly zero offers.
-
-If you're staring at a similar deadline, call us at [(352) 820-4441](tel:+13528204441). We keep a 24/7 line specifically because insurance deadlines and closings don't wait for business hours.
+If you're staring at a similar deadline, call [(352) 820-4441](tel:+13528204441) and say so up front.
 
 ## What Inspectors Actually Look For Under an Older Home
 
-When an inspector crawls under a pre-1976 home, they're checking the same core systems we check. Knowing the list ahead of time lets you fix things on your schedule instead of an underwriter's.
+When an inspector crawls under a pre-1976 home, they're checking a standard set of core systems. Knowing the list ahead of time lets you fix things on your schedule instead of an underwriter's.
 
 **Piers and leveling.** Older homes have had fifty years to settle into Florida sand. Inspectors look for leaning piers, crushed blocks, gaps between the pier cap and the frame, and shims that have slipped. If your doors stick or your floors slope, the inspector will find the reason. Our page on [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) covers what a relevel involves.
 
-**Tie-downs and anchors.** Pre-1976 homes often have too few anchors, the wrong type for the soil, or straps so rusted they'd fail in a strong thunderstorm, never mind a hurricane. Florida's current standards call for specific anchor spacing and both frame ties and, for many homes, over-the-top or stabilization systems. See our [tie-down service page](/mobile-home-tie-downs-ocala/) for what compliant looks like.
+**Tie-downs and anchors.** Pre-1976 homes often have too few anchors, the wrong type for the soil, or straps so rusted they'd fail in a strong thunderstorm, never mind a hurricane. Florida's current standards call for specific anchor spacing and both frame ties and, for many homes, over-the-top or stabilization systems. See the [tie-down service page](/mobile-home-tie-downs-ocala/) for what compliant looks like.
 
 **The belly and vapor barrier.** Torn belly board and missing vapor barrier let ground moisture attack the subfloor and insulation from below. On a 1970s home, that moisture has often been working for decades. A new [vapor barrier](/vapor-barrier-ocala/) is one of the highest-value upgrades an older home can get in our climate.
 
@@ -97,17 +93,13 @@ First, problems come in chains. A torn vapor barrier leads to a damp belly, whic
 
 Second, the structural work is cheaper than people fear. Owners put off a relevel for years expecting a five-figure bill, then find out the whole job costs less than their annual insurance premium. Meanwhile the delay warps door frames and cracks walls, and those cosmetic repairs cost more than the relevel would have.
 
-### Donna's math in Belleview
-
-Donna bought a 1974 double wide in a Belleview co-op park for $52,000 last year. Her 4-point flagged the underside: no vapor barrier, four failed piers, and straps the inspector called "decorative rust." Her agent gave her 30 days to fix it or lose the binder.
-
-The full package, four piers, relevel, new vapor barrier, anchor upgrades, and the certification letter, came to $5,400. She was angry about it, understandably. Then her floors stopped bouncing, her back door latched for the first time since closing, and her summer power bill dropped because the belly insulation wasn't hanging in wet sheets anymore. A year later she calls it the best money she put into the house.
+A full package of pier resets, a relevel, a new vapor barrier, anchor upgrades, and a certification letter can land in the low thousands to mid thousands depending on the home. Owners often find the floors stop bouncing, doors latch again, and summer power bills drop once the belly insulation isn't hanging in wet sheets.
 
 ## Repair, Upgrade, or Walk Away: Running the Numbers
 
 At some point every pre-1976 owner asks the same question: is this home worth putting money into?
 
-Here's the honest framework we give people. Add up three numbers: what the home would sell for as-is, what the needed repairs cost, and what the home is worth to you fixed. That last one matters because for a lot of our customers, the alternative isn't a nicer home. It's rent at $1,400 a month, or a new manufactured home at $90,000 plus.
+Here's an honest framework. Add up three numbers: what the home would sell for as-is, what the needed repairs cost, and what the home is worth to you fixed. That last one matters because for a lot of owners, the alternative isn't a nicer home. It's rent at $1,400 a month, or a new manufactured home at $90,000 plus.
 
 Repairs usually make sense when:
 
@@ -125,11 +117,7 @@ Walking away starts to make sense when:
 
 One more Florida wrinkle: title and taxes. Mobile homes here are titled through the state like vehicles unless they've been converted to real property. Before you spend big money, confirm the title situation on the [FLHSMV mobile home page](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/), especially if you're buying or selling.
 
-### Ray's call in Dunnellon
-
-Ray inherited his mother's 1969 single wide outside Dunnellon. He wanted to fix it up and rent it. We crawled it and gave him the bad news straight: the frame rails had rusted through in two spots near the rear axle area, and the repair estimate from a welder started at $6,000 before we could even relevel it. Add the electrical panel and plumbing, and he was looking at $18,000 into a home worth maybe $25,000 finished.
-
-He sold it as-is to a neighbor for $9,500 cash and kept the lot. Sometimes the right repair plan is no repair plan, and a company that only tells you what you want to hear isn't doing you any favors.
+Sometimes the right repair plan is no repair plan, and a contractor who only tells you what you want to hear isn't doing you any favors. Get the frame checked before spending on anything else.
 
 ## How to Protect a Pre-1976 Home Going Forward
 
@@ -145,7 +133,7 @@ Keep your paperwork. Tie-down certifications, relevel invoices, and inspection r
 
 And know when to stop DIYing. Skirting repairs, gutter work, and visual checks are fair game for any homeowner. Anything involving jacks, piers, anchors, or the frame belongs with a licensed pro. The money you save doing it yourself isn't worth what a 15,000 pound home can do in half a second.
 
-If you own a pre-1976 mobile home anywhere in Marion, Sumter, or Citrus County and you want a straight answer about what it needs, [request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We'll tell you what's worth fixing and what isn't, in writing, with no pressure.
+If you own a pre-1976 mobile home anywhere in Marion, Sumter, or Citrus County and you want a straight answer about what it needs, [request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). We'll connect you with a local pro who can tell you what's worth fixing and what isn't, in writing, with no pressure.
 
 ## Frequently Asked Questions
 

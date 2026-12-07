@@ -21,7 +21,7 @@ faq:
 ---
 Most Ocala homeowners find out their vapor barrier is shot the same way: a musty smell that won't quit, a power bill that jumped $60 in one month, or an inspector crawling out from under the house shaking his head two weeks before closing.
 
-So let's skip the runaround and talk real vapor barrier cost for a mobile home. In Marion County, most jobs land between $600 and $3,500 installed. Small patch repairs can run as little as $150. A full replacement on a big double wide with insulation work can push past $4,000. Where you land in that range depends on five things we'll walk through below, with actual numbers from jobs around Ocala, Belleview, Summerfield, and Dunnellon.
+So let's skip the runaround and talk real vapor barrier cost for a mobile home. In Marion County, most jobs land between $600 and $3,500 installed. Small patch repairs can run as little as $150. A full replacement on a big double wide with insulation work can push past $4,000. Where you land in that range depends on five things we'll walk through below, with typical numbers for homes around Ocala, Belleview, Summerfield, and Dunnellon.
 
 If you'd rather just get a number for your home, call us at [(352) 820-4441](tel:+13528204441). We give free written estimates, and we'll show you photos of what's actually under your house before you spend a dime.
 
@@ -45,7 +45,7 @@ First, some homes have a ground vapor barrier, which is 6-mil plastic laid over 
 
 Second, materials are the cheap part. A roll of 6-mil polyethylene big enough for a single wide costs $80 to $150 at any supply house. You're mostly paying for labor: someone willing to spend hours on their back in a 24-inch crawl space doing careful work. That's fair pricing, not padding.
 
-One tip when you're collecting quotes: ask for the price broken out by line. A good estimate separates the barrier material, the labor, any insulation replacement, and any cleanup or animal exclusion. If a contractor hands you one lump number and won't itemize it, you can't compare bids and you can't tell what you're actually buying. Every written estimate we produce is itemized for exactly that reason.
+One tip when you're collecting quotes: ask for the price broken out by line. A good estimate separates the barrier material, the labor, any insulation replacement, and any cleanup or animal exclusion. If a contractor hands you one lump number and won't itemize it, you can't compare bids and you can't tell what you're actually buying. Ask for an itemized written estimate for exactly that reason.
 
 For a deeper look at what's actually under there and how we approach the work, see our [vapor barrier service page](/vapor-barrier-ocala/).
 
@@ -55,11 +55,11 @@ Five factors decide whether you're at the bottom of those ranges or the top.
 
 **1. Square footage.** A 14x70 single wide is about 980 square feet of barrier. A 28x60 double wide is 1,680. Installed pricing usually works out to $1 to $2.50 per square foot for ground barrier and more for belly wrap, so size alone can double the bill.
 
-**2. What's already ruined underneath.** If your old barrier failed years ago, the damage rarely stops at plastic. Wet insulation has to come out. Rodent nests have to be cleared. Sometimes ductwork is sitting in a puddle. On maybe a third of the full replacements we quote, the barrier itself is half the invoice and the cleanup is the rest.
+**2. What's already ruined underneath.** If your old barrier failed years ago, the damage rarely stops at plastic. Wet insulation has to come out. Rodent nests have to be cleared. Sometimes ductwork is sitting in a puddle. On many full replacements, the barrier itself is half the invoice and the cleanup is the rest.
 
 **3. Access and clearance.** A home sitting 30 inches off grade with removable skirting panels is a straightforward job. A home sitting 16 inches off grade with skirting that's mortared in place takes twice the labor hours. If your skirting has to come off and it's brittle or buckling, factor that in too. Our [skirting service page](/mobile-home-skirting-ocala/) covers what panel replacement runs.
 
-**4. Material grade.** Code minimum for ground cover is 6-mil plastic. We usually recommend string-reinforced barrier for Florida homes because it resists tearing when the ground shifts or an armadillo decides to dig. It adds maybe $150 to $300 to a typical job and roughly doubles the lifespan. We compared the options in [our guide to the best vapor barrier for a mobile home](/blog/best-vapor-barrier-mobile-home/).
+**4. Material grade.** Code minimum for ground cover is 6-mil plastic. String-reinforced barrier is usually worth it for Florida homes because it resists tearing when the ground shifts or an armadillo decides to dig. It adds maybe $150 to $300 to a typical job and roughly doubles the lifespan. We compared the options in [our guide to the best vapor barrier for a mobile home](/blog/best-vapor-barrier-mobile-home/).
 
 **5. Standing water.** If there's water pooling under the home, a new barrier alone won't fix it. The grading or drainage problem has to be handled first, or you're wrapping a wet problem in plastic. We wrote about what that means in [what to do about water under your mobile home](/blog/water-under-mobile-home/).
 
@@ -75,19 +75,7 @@ There's also a timing issue specific to Florida. If you're selling, a 4-point in
 
 One more reason not to wait: an open belly and damp ground create exactly the conditions mold needs. The EPA's guidance is blunt about it: control moisture and you control mold. You can read their recommendations at [epa.gov/mold](https://www.epa.gov/mold). If you're already smelling mustiness inside, start with our post on [mold under a mobile home](/blog/mold-under-mobile-home/), then get someone under there quickly.
 
-Not sure which side of the line your home falls on? [Request a free estimate](/contact/) and we'll crawl it, photograph it, and tell you straight. If a $300 patch does the job, that's what we'll quote.
-
-## Real Jobs From Around Marion County
-
-Ranges are useful, but actual jobs tell you more. Here are three from the past year, names changed but numbers real.
-
-**Ruth in Belleview** had a 1998 double wide where raccoons had pulled down about a third of the belly wrap looking for a den. Another contractor quoted her $4,800 and told her the whole underside was "contaminated." We found the insulation dry in two of three zones. Final bill: $2,350 for full belly wrap replacement, new insulation in one zone, and animal exclusion screening at two skirting gaps. She didn't need $4,800 worth of work, and the photos proved it.
-
-**Marcus in Summerfield** was two weeks from closing on the sale of his single wide when the buyer's inspector flagged torn bottom board and "possible moisture intrusion." He called our emergency line on a Thursday. We patched four tears, replaced one 8-foot section of barrier, taped and sealed everything to spec, and gave him dated photos for the buyer's lender. Total: $850. The sale closed on time.
-
-**Carol in Dunnellon** ignored a musty smell for two summers. By the time we got under her double wide, the ground barrier had failed completely, insulation was soaked across half the home, and one bathroom subfloor had gone soft. Her bill was $1,900 for the new reinforced barrier and insulation, plus $400 in subfloor repair. Had she called the first summer, we'd have quoted around $700. Moisture damage doesn't stay the same price while you think about it.
-
-The pattern in all three: the earlier the call, the smaller the check.
+Not sure which side of the line your home falls on? [Request a free estimate](/contact/) and we'll crawl it, photograph it, and tell you straight. If a $300 patch does the job, that's what we'll quote. A common pattern is that the earlier the call, the smaller the check, since moisture damage doesn't stay the same price while you think about it.
 
 ## Where DIY Ends and a Pro Call Begins
 
@@ -103,7 +91,7 @@ Whichever route you take, a little maintenance protects the investment. Walk you
 
 One honest warning about the low bid. A vapor barrier job quoted at $300 for a full double wide replacement isn't a bargain, it's a red flag. That price doesn't cover the labor hours the job takes, which means corners get cut where you'll never see them. Under-home work is the easiest place in the trades to get ripped off, because almost no homeowner crawls under to check.
 
-If you want real numbers for your home, we'll put them in writing for free. Call [(352) 820-4441](tel:+13528204441) or [request your estimate online](/contact/). We serve Ocala and all of Marion, Sumter, and Citrus counties, and we answer the emergency line 24/7 for inspection and insurance deadlines.
+If you want real numbers for your home, we'll put them in writing for free. Call [(352) 820-4441](tel:+13528204441) or [request your estimate online](/contact/). We serve Ocala and all of Marion, Sumter, and Citrus counties.
 
 ## Frequently Asked Questions
 

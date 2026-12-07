@@ -39,11 +39,11 @@ For a mobile home, each of those four points has its own quirks:
 
 Here's what surprises most mobile home owners: even though the inspection is officially about those four systems, the inspector is walking around and under your home with a camera. Sagging floors, a home that's visibly out of level, rusted tie-downs, and standing water under the belly all end up in the photos. Those photos shape how the underwriter reads the whole report.
 
-If you're staring down a deadline and want a second set of eyes under your home before the inspector shows up, [call us at (352) 820-4441](tel:+13528204441). We do free written estimates, and our 24/7 line exists precisely for pre-closing and insurance crunches.
+If you're staring down a deadline and want a second set of eyes under your home before the inspector shows up, [call (352) 820-4441](tel:+13528204441). Free written estimates are available.
 
 ## Why Mobile Homes Fail the 4 Point Inspection
 
-Mobile homes fail at a higher rate than site-built homes, and it's rarely because the furnace died. The most common failure points we see in Marion County reports:
+Mobile homes fail at a higher rate than site-built homes, and it's rarely because the furnace died. The most common failure points in Marion County reports:
 
 1. **Polybutylene or galvanized plumbing.** The single biggest killer on older manufactured homes.
 2. **Outdated or flagged electrical panels.** Zinsco, Federal Pacific, and certain fuse boxes.
@@ -51,25 +51,25 @@ Mobile homes fail at a higher rate than site-built homes, and it's rarely becaus
 4. **Water damage evidence.** Stains, soft subfloor, torn belly board. Inspectors photograph it even when the leak was fixed years ago.
 5. **Structural notes.** Out-of-level frames, failing piers, missing skirting, and corroded anchors get written up as supporting comments, and underwriters read them.
 
-That last category is where we spend most of our time. A 4 point inspection for a mobile home technically isn't a foundation inspection, but Florida underwriters treat manufactured homes as higher risk to begin with, so any hint of settlement or tie-down failure can push a "pass with notes" into a decline. If your doors have started sticking or you've noticed cracks creeping across the drywall, deal with it before the inspection, not after. Our post on [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) covers the early warnings most owners miss.
+That last category is the one owners overlook. A 4 point inspection for a mobile home technically isn't a foundation inspection, but Florida underwriters treat manufactured homes as higher risk to begin with, so any hint of settlement or tie-down failure can push a "pass with notes" into a decline. If your doors have started sticking or you've noticed cracks creeping across the drywall, deal with it before the inspection, not after. Our post on [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) covers the early warnings most owners miss.
 
-Rita, a retired teacher in Belleview, learned this the expensive way. Her carrier non-renewed after an inspection noted "visible settlement, multiple interior doors out of square." She'd been living with sticky doors for two years and figured it was just an old house being old. We releveled her double wide for $1,850, she got a re-inspection, and her new policy came in about $400 a year cheaper than the surplus-lines quote she'd almost signed out of panic. The frustrating part? If she'd fixed it before the first inspection, she'd have skipped the non-renewal entirely.
+A common pattern is an owner living with sticky doors for years and writing it off as an old house being old. Then the inspector notes "visible settlement, multiple interior doors out of square," the carrier non-renews, and the home has to be releveled and re-inspected anyway. Fixing it before the first inspection skips the non-renewal entirely.
 
 ## The Structure Question: Piers, Level, and Tie-Downs
 
 Let's talk about the part of the report that isn't one of the four points but sinks more mobile home policies than people realize.
 
-Florida insurers care about wind. A lot. Many carriers require proof of proper tie-downs on manufactured homes, and some ask for a separate tie-down certification alongside the 4 point. Marion County sits in Wind Zone 2 under the HUD map, which sets minimum anchoring requirements for newer homes, and older homes are often grandfathered with fewer anchors than they should have. If your straps are rusted through or your anchors have pulled loose in our sandy soil, that's a real safety issue and an insurance issue at the same time. We covered how the paperwork side works in [tie-down certification and insurance](/blog/tie-down-certification-insurance/).
+Florida insurers care about wind. A lot. Many carriers require proof of proper tie-downs on manufactured homes, and some ask for a separate tie-down certification alongside the 4 point. Marion County sits in Wind Zone 2 under the HUD map, which sets minimum anchoring requirements for newer homes, and older homes are often grandfathered with fewer anchors than they should have. If your straps are rusted through or your anchors have pulled loose in sandy soil, that's a real safety issue and an insurance issue at the same time. We covered how the paperwork side works in [tie-down certification and insurance](/blog/tie-down-certification-insurance/).
 
 The level of the home matters too, for a sneaky reason. An out-of-level frame stresses everything the inspector is actually grading. Doors rack, plumbing joints pull, roof seams open up, and ductwork separates at the crossover. So a home that's 3 inches low on one corner doesn't just get a structural note, it often fails on a "point" that the settling caused.
 
-Dave in Summerfield hit both problems at once during a sale. The buyer's insurer wanted a 4 point plus tie-down verification before closing, and the report came back with corroded frame ties and two leaning piers. He had 12 days. We replaced the failed anchors and straps, reset the piers, and releveled the home for $3,200 total. The deal closed on schedule, and the buyer's carrier bound the policy the same week. Compare that to losing a $140,000 sale over hardware that costs less than a used golf cart.
+Closings are where this gets tight. A buyer's insurer may want a 4 point plus tie-down verification before closing, and a report with corroded frame ties and leaning piers can put a sale on the clock. Replacing anchors and straps and resetting piers is a fraction of what a lost sale costs.
 
-If you're not sure what's going on under your home, that's exactly what our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/) starts with: a full under-home check, measurements, and a written estimate at no charge.
+If you're not sure what's going on under your home, a full under-home check, measurements, and a written estimate are the right starting point. Our [mobile home leveling service in Ocala](/mobile-home-leveling-ocala/) page covers what that involves.
 
 ## How to Prep Before the Inspector Shows Up
 
-You can knock out a surprising amount of this yourself in a weekend. Here's the prep list we give customers:
+You can knock out a surprising amount of this yourself in a weekend. Here's a prep list:
 
 **Two weeks out:**
 
@@ -94,7 +94,7 @@ What you should not do is crawl under the home and start jacking on piers yourse
 
 ## What Inspection-Related Repairs Cost Around Marion County
 
-Real numbers help you budget, so here's what the common fixes run in our area. Structural work is ours; the rest are typical local ranges so you can plan.
+Real numbers help you budget, so here's what the common fixes typically run in this area.
 
 | Repair | Typical Cost Range | Timeline | Affects Which Part of Report |
 |---|---|---|---|
@@ -110,7 +110,7 @@ Real numbers help you budget, so here's what the common fixes run in our area. S
 
 A pattern worth noticing: the structural items on that list are the cheapest lines, and they're the ones that quietly influence how everything else gets graded. For a deeper breakdown of what drives leveling prices up or down, see our guide to [mobile home leveling cost factors](/blog/mobile-home-leveling-cost-factors/).
 
-One more Marion County example. Carla in Silver Springs got a 4 point report with a moisture note: "high humidity readings at floor, belly wrap compromised." No active plumbing leak, just 20 years of ground moisture rising into torn insulation. We replaced her vapor barrier and repaired the belly board for $2,100, and her re-inspection came back clean. Left alone, that moisture would have eventually cost her a subfloor, which runs far more than the barrier that prevents it.
+Moisture notes are another common one, such as "high humidity readings at floor, belly wrap compromised." That usually means years of ground moisture rising into torn insulation rather than an active leak. Replacing the vapor barrier and repairing the belly board before re-inspection is far cheaper than the subfloor replacement that comes if it's left alone.
 
 ## When to Call a Pro (and What to Ask)
 
@@ -123,7 +123,7 @@ Call a professional when the problem involves:
 - **Panel work or repiping.** Licensed trades only, both for safety and because insurers want permits and receipts.
 - **Anything under a home with standing water or sagging insulation.** You don't know what's soaked until it's opened up.
 
-When you're hiring, ask whether the contractor is licensed and insured, whether the estimate is written, and whether they'll document the work with photos you can hand to your insurer. Re-inspections go smoother when there's a paper trail. If your straps and anchors are the issue, our [mobile home tie-down service](/mobile-home-tie-downs-ocala/) includes photo documentation for exactly that reason.
+When you're hiring, ask whether the contractor is licensed and insured, whether the estimate is written, and whether they'll document the work with photos you can hand to your insurer. Re-inspections go smoother when there's a paper trail. If your straps and anchors are the issue, look for photo documentation on [mobile home tie-down work](/mobile-home-tie-downs-ocala/) for exactly that reason.
 
 And check your title situation while you're at it. Florida mobile homes are titled through the state, and insurers sometimes ask for ownership documentation along with the inspection. The [Florida Highway Safety and Motor Vehicles mobile home page](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/) covers titles and the annual registration rules.
 

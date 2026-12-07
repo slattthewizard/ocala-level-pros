@@ -61,17 +61,17 @@ You don't need to be an expert on piers or tie-downs. You just need to recognize
 
 **9. The price makes no sense, high or low.** A $9,000 quote for a routine relevel is a scam. So is a $300 quote for full pier replacement, because that bid exists only to get a foot in the door before the "surprise problems" appear.
 
-## Three Local Stories, Three Expensive Lessons
+## Three Common Scam Patterns
 
-These are the patterns we hear about most often, told through composite examples based on the kinds of calls we get. Names and details are illustrative, but the dollar amounts and tactics are exactly what happens around here.
+These are three of the most common patterns.
 
-**The vanishing deposit in Summerfield.** Earl, a retired truck driver off Highway 42, had a door-knocker point out that his skirting was bowing. The man quoted $2,400 to relevel the home and fix the skirting, but needed $800 in cash that day "to order materials." Earl paid. The man never came back, the phone number went dead, and the business name didn't exist anywhere. Skirting that bows is often just a symptom of normal settling, and our post on [mobile home skirting buckling](/blog/mobile-home-skirting-buckling/) explains why it's rarely an emergency.
+**The vanishing deposit.** A door-knocker points out bowing skirting, quotes a relevel and skirting fix, and asks for a large cash deposit that day "to order materials." Then he disappears, and the phone number goes dead. Skirting that bows is often just a symptom of normal settling, and our post on [mobile home skirting buckling](/blog/mobile-home-skirting-buckling/) explains why it's rarely an emergency.
 
-**The inflated inspection in Belleview.** Gloria got a "free 21-point underside inspection" from a company that cold-called her park. The verdict: cracked piers, failed anchors, and a quote of $9,500 to "save the home." She called for a second opinion before signing. The actual finding was minor settling on one corner that needed a standard relevel, done for $650. The piers were fine. The anchors were fine. The only thing failing was the first company's honesty.
+**The inflated inspection.** A company offers a "free" underside inspection, then reports cracked piers and failed anchors and quotes thousands to "save the home." A second opinion often finds minor settling that a standard relevel fixes.
 
-**The recycled photos in Dunnellon.** Marta let a storm-chaser crew inspect under her double-wide after a tropical system passed through. They showed her photos of soaked insulation and a shredded vapor barrier and quoted $4,200 for emergency repairs. Her son-in-law crawled under the home that weekend and found dry insulation and an intact barrier. The photos were of somebody else's house. Real water problems under a home do matter, and our article on [water under a mobile home](/blog/water-under-mobile-home/) covers what actual damage looks like.
+**The recycled photos.** After a storm, a crew inspects under the home and shows photos of soaked insulation and a shredded vapor barrier that belong to somebody else's house. If you can, have someone you trust look under the home before you pay. Real water problems under a home do matter, and our article on [water under a mobile home](/blog/water-under-mobile-home/) covers what actual damage looks like.
 
-Three different towns, one common thread: nobody who got scammed had a trusted local number to call first. Save ours now: [(352) 820-4441](tel:+13528204441). A five-minute phone call is free, and it would've saved these three homeowners over $5,000 combined.
+The common thread: none of these homeowners had a trusted local number to call first. Save ours now: [(352) 820-4441](tel:+13528204441). A five-minute phone call is free.
 
 ## What Honest Mobile Home Repairs Actually Cost
 
@@ -120,7 +120,7 @@ Getting conned feels awful, and a lot of folks stay quiet out of embarrassment. 
 
 **5. Warn your park.** Scam crews work one community at a time. A note on the park bulletin board or a word with the manager can stop the same crew from hitting six more homes that week.
 
-If your home does need real work after a scam, don't let one bad experience keep you from fixing genuine problems. Settling, loose anchors, and torn vapor barriers get more expensive the longer they wait. [Request a free written estimate](/contact/) and we'll show you exactly what we see under there, with your own photos, not stock ones.
+If your home does need real work after a scam, don't let one bad experience keep you from fixing genuine problems. Settling, loose anchors, and torn vapor barriers get more expensive the longer they wait. [Request a free written estimate](/contact/) and ask the contractor to show you exactly what's under there, with photos, not stock ones.
 
 ## Frequently Asked Questions
 

@@ -13,7 +13,7 @@ faq:
   - question: "How long do mobile home piers last?"
     answer: "Concrete block piers routinely last 30 to 50 years when the soil is stable and the underside stays dry. In Central Florida's sandy, wet conditions, expect trouble spots sooner, especially on homes without a working vapor barrier. Individual pier failures in the 15-to-25-year range are common here, which is why periodic inspection matters more than the calendar."
   - question: "Can I replace just one or two bad piers?"
-    answer: "Yes, and that's the most common repair we do. Isolated replacements run $150 to $350 per pier, and we relevel the surrounding area so the new pier carries its fair share. Replacing only the failed piers is completely legitimate as long as the rest of the grid checks out sound."
+    answer: "Yes, and it's a common repair. Isolated replacements run $150 to $350 per pier, and the surrounding area gets releveled so the new pier carries its fair share. Replacing only the failed piers is completely legitimate as long as the rest of the grid checks out sound."
   - question: "Will homeowners insurance pay for pier replacement?"
     answer: "Usually not for wear, settling, or age, which insurers treat as maintenance. Damage from a covered event like a hurricane may qualify, so document conditions with photos before and after storms. Where piers really intersect with insurance is the 4-point inspection, since visible pier failure can hold up coverage or a sale."
   - question: "How do I know if my piers failed or the home just settled?"
@@ -35,7 +35,7 @@ Our soil is the real enemy. Marion County sits on sandy soil over limestone, and
 
 Age matters too. Concrete blocks are rated for decades of service, but constant moisture, soil movement, and point loading crack them early. A pier that went in when the home was set in 1985 has been through 40 years of wet seasons.
 
-Here's the good news: most pier problems we see are still fixable with a standard relevel. If you're not sure which camp you're in, call us at [(352) 820-4441](tel:+13528204441) and we'll take a look. The inspection and written estimate are free, and we'll tell you plainly if shims will do the job.
+Here's the good news: most pier problems are still fixable with a standard relevel. If you're not sure which camp you're in, call [(352) 820-4441](tel:+13528204441) and a local contractor can take a look. Ask for a free written estimate and a plain answer on whether shims will do the job.
 
 ## When Releveling Is Still the Right Call
 
@@ -48,13 +48,13 @@ Releveling usually solves the problem when:
 - **Only a few piers are slightly out of plumb.** A pier leaning a degree or two can often be re-stacked square during the relevel.
 - **Your symptoms are doors sticking, minor floor slopes, or small drywall cracks.** These usually trace back to settling, not structural pier failure. Our post on the [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) covers the full list.
 
-Marcus in Summerfield is a good example. He called us convinced he needed all new piers because a door-to-door outfit had quoted him $4,800 after a five-minute look. His 2004 double-wide had settled at the north end after a wet summer, and three doors wouldn't latch. Under the home, every block was sound. He needed a relevel with new shims and two re-stacked piers. Total: $850. The doors worked that afternoon.
+A common case: a door-to-door outfit quotes thousands for all new piers after a five-minute look, when the blocks are sound and the home only needs a relevel with new shims and a couple of re-stacked piers.
 
 That's the relevel side. Now for the piers that are genuinely past saving.
 
 ## When to Replace Mobile Home Piers: 7 Signs They're Done
 
-Some pier conditions can't be shimmed away. When we see these under a home, replacement goes in the estimate, because jacking a home onto a failing pier just transfers thousands of pounds onto a component that's already losing the fight.
+Some pier conditions can't be shimmed away. When these show up under a home, replacement belongs in the estimate, because jacking a home onto a failing pier just transfers thousands of pounds onto a component that's already losing the fight.
 
 **1. Cracked or split blocks.** Hairline surface cracks are common and usually cosmetic. Cracks that run through the block, spall off chunks, or let the block shift under hand pressure mean the pier has lost load capacity. Replace it.
 
@@ -86,8 +86,6 @@ Here's how the two jobs compare for homes in our service area. Every home is dif
 
 Two things jump out of that table. First, replacing a handful of piers during a relevel adds hundreds, not thousands. Second, ignoring bad piers is the expensive path, because a collapsed pier can twist the frame, crack the subfloor, and open plumbing joints. We break the numbers down further in our [mobile home pier replacement cost guide](/blog/mobile-home-pier-replacement-cost/) and on our [mobile home leveling cost page](/mobile-home-leveling-cost/).
 
-Ruth in Belleview learned the cheap-now-expensive-later lesson secondhand, fortunately. Her 1988 single-wide had eight piers with through-cracked blocks, and a handyman offered to "shim it up" for $300. She called us for a second opinion instead. We replaced the eight piers and releveled the home for $2,650. Six months later, Hurricane season dumped 11 inches of rain on her park and her floors stayed dead level. Her neighbor, who took the $300 shim job on a similar home, ended up with a dropped corner and a $1,900 repair that winter.
-
 ## How Pros Decide Whether to Replace Mobile Home Piers or Reshim
 
 When we inspect under a home, we're not eyeballing it and guessing. Here's the actual process, so you can judge whether any contractor's recommendation holds up.
@@ -98,8 +96,6 @@ We also look at the pattern. Ten piers all settled evenly points to soil, so rel
 
 The moisture question matters more than most owners realize. Standing water under a home destroys piers faster than anything else, and it usually comes with a shredded vapor barrier. If that's part of your problem, pairing pier work with a new [vapor barrier](/vapor-barrier-ocala/) protects the investment. Otherwise you're putting new piers into the same swamp that killed the old ones.
 
-The Hendersons in Dunnellon are the textbook case. Their double-wide sits low near the Withlacoochee, and years of under-home moisture had rotted shims and cracked 14 piers on the river side. We replaced the 14 piers, releveled the home, and installed a new vapor barrier in the same visit for $5,400 total. The pier work alone would have been about $4,200, but without the moisture fix they'd have been calling us back in five years.
-
 ## What Pier Replacement Day Actually Looks Like
 
 Replacement is less dramatic than it sounds. Your home doesn't get lifted into the air, and you don't need to move out.
@@ -108,7 +104,7 @@ The crew jacks the frame just enough to unload the failed pier, usually less tha
 
 Permits deserve a mention. In Florida, mobile home installation and stabilization work falls under state rules, and licensed installers are regulated through the [FLHSMV mobile home program](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/). Reputable contractors handle any required paperwork. If someone shrugs off the question, that tells you something.
 
-One more practical note: if you're facing a 4-point inspection or a pre-closing deadline, pier condition often shows up in the report. We run a 24/7 line for exactly those situations. Call [(352) 820-4441](tel:+13528204441) or [request your free written estimate](/contact/) and we'll get eyes under the home fast.
+One more practical note: if you're facing a 4-point inspection or a pre-closing deadline, pier condition often shows up in the report. Call [(352) 820-4441](tel:+13528204441) or [request your free written estimate](/contact/) and say what your deadline is.
 
 ## Where DIY Ends and the Pros Begin
 
@@ -126,7 +122,7 @@ Concrete block piers routinely last 30 to 50 years when the soil is stable and t
 
 ### Can I replace just one or two bad piers?
 
-Yes, and that's the most common repair we do. Isolated replacements run $150 to $350 per pier, and we relevel the surrounding area so the new pier carries its fair share. Replacing only the failed piers is completely legitimate as long as the rest of the grid checks out sound.
+Yes, and it's a common repair. Isolated replacements run $150 to $350 per pier, and the surrounding area gets releveled so the new pier carries its fair share. Replacing only the failed piers is completely legitimate as long as the rest of the grid checks out sound.
 
 ### Will homeowners insurance pay for pier replacement?
 

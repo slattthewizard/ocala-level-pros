@@ -2,7 +2,7 @@
 title: "How Much Does Mobile Home Skirting Cost?"
 navTitle: "How Much Does Mobile Home"
 metaTitle: "Mobile Home Skirting Cost in Florida: 2026 Price Guide"
-metaDescription: "Real mobile home skirting cost numbers for vinyl, brick, and concrete panels, what Ocala homeowners pay per linear foot, and how to avoid overpaying."
+metaDescription: "Typical mobile home skirting cost numbers for vinyl, brick, and concrete panels, what Ocala homeowners pay per linear foot, and how to avoid overpaying."
 primaryKeyword: "mobile home skirting cost"
 secondaryKeywords: "cost to skirt a mobile home, mobile home skirting prices, vinyl skirting cost, skirting replacement cost, mobile home underpinning cost"
 publishedDate: "2026-09-08"
@@ -21,7 +21,7 @@ faq:
 ---
 Most skirting quotes in Marion County land somewhere between $1,200 and $8,000, and the gap between those two numbers usually comes down to one decision you make before anyone touches a panel. Which material you pick matters more than the size of your home, the shape of your lot, or which contractor you call.
 
-So let's put real numbers on it. This guide breaks down mobile home skirting cost by material, by home size, and by the extras that show up on quotes here in Central Florida. We install and repair skirting all over Ocala, Belleview, Summerfield, and the surrounding towns, so the prices below come from actual local jobs, not national averages that never quite match what you pay here.
+So let's put numbers on it. This guide breaks down mobile home skirting cost by material, by home size, and by the extras that show up on quotes here in Central Florida. The prices below are typical ranges for Ocala, Belleview, Summerfield, and the surrounding towns, not national averages that never quite match what you pay here.
 
 ## The Short Answer on Mobile Home Skirting Cost
 
@@ -38,7 +38,7 @@ Per linear foot, that shakes out like this:
 
 A single-wide has around 140 to 170 linear feet of perimeter. A double-wide runs about 180 to 220. Multiply it out and you'll be within shouting distance of any honest quote.
 
-Want a number for your exact home instead of a range? [Request a free written estimate](/contact/) or call us at [(352) 820-4441](tel:+13528204441). We'll measure your perimeter, check your ground clearance, and give you a firm price with no pressure.
+Want a number for your exact home instead of a range? [Request a free written estimate](/contact/) or call [(352) 820-4441](tel:+13528204441). A good estimate measures your perimeter, checks your ground clearance, and gives you a firm price.
 
 ## Mobile Home Skirting Cost by Material
 
@@ -53,11 +53,11 @@ Material choice is the biggest lever you have, so it deserves a closer look. Her
 | Concrete board (Hardie type) | $20 - $40 | $3,800 - $7,600 | 25+ years | Permanence, impact resistance |
 | Block / brick underpinning | $35 - $60+ | $6,700 - $11,000+ | 30+ years | Permanent foundations, FHA loans |
 
-A few notes on those numbers. Standard vinyl is the workhorse here in Florida, and it's what most parks and most budgets call for. It handles our heat fine, but it's the most vulnerable to mower strikes, string trimmers, and the occasional armadillo looking for shade.
+A few notes on those numbers. Standard vinyl is the workhorse here in Florida, and it's what most parks and most budgets call for. It handles Florida heat fine, but it's the most vulnerable to mower strikes, string trimmers, and the occasional armadillo looking for shade.
 
 Insulated vinyl earns its higher price in homes where the floors feel cold in January or the AC ducts run through the belly. The Department of Energy's guidance on [weatherization](https://www.energy.gov/energysaver/weatherize) is aimed at whole homes, but the same logic applies under a mobile home: sealing and insulating the perimeter cuts energy loss.
 
-Block and brick underpinning sits in its own category. If you're pursuing an FHA or conventional loan that requires a permanent foundation, skirting alone won't cut it, and the price reflects real masonry work. We cover that decision in more depth in our guide to [permanent foundations vs. piers](/blog/permanent-foundation-vs-piers/).
+Block and brick underpinning sits in its own category. If you're pursuing an FHA or conventional loan that requires a permanent foundation, skirting alone won't cut it, and the price reflects real masonry work. Our guide to [permanent foundations vs. piers](/blog/permanent-foundation-vs-piers/) covers that decision in more depth.
 
 ## What Drives Your Skirting Price Up or Down
 
@@ -71,19 +71,11 @@ Two neighbors in the same park can get quotes $1,500 apart for the same material
 
 **Ventilation and access doors.** Florida code requires ventilation openings in skirting, generally 1 square foot of net vent area per 150 square feet of under-floor space, plus at least one access panel. Good installers include vents and an access door in the base price. If a quote doesn't mention ventilation at all, that's a red flag, because a sealed crawl space in our humidity breeds mold fast.
 
-**What's going on underneath.** This is the one that surprises people. Skirting is the last thing you install, not the first thing you fix. If your home is out of level, if the vapor barrier is shredded, or if piers are leaning, doing skirting first just means pulling it back off later. Buckled or popping panels are often a symptom, not the problem, and we wrote about that in [why mobile home skirting buckles](/blog/mobile-home-skirting-buckling/).
+**What's going on underneath.** This is the one that surprises people. Skirting is the last thing you install, not the first thing you fix. If your home is out of level, if the vapor barrier is shredded, or if piers are leaning, doing skirting first just means pulling it back off later. Buckled or popping panels are often a symptom, not the problem, and our post on [why mobile home skirting buckles](/blog/mobile-home-skirting-buckling/) explains more.
 
-Donna in Summerfield learned that the hard way before she called us. She'd paid another company $1,900 for new vinyl skirting, and within eight months the panels along one side were bowing and pulling out of the track. The skirting wasn't the issue. Her home had settled almost two inches on the south side, and the frame was slowly pressing down on the new panels. We releveled the home for $950, reset the skirting she'd already bought, and the total came in under what a second full skirting job would have cost. If your panels are buckling, check our list of [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) before you spend money on new skirting.
+A common pattern is paying for new vinyl skirting and watching panels bow and pull out of the track within a year, because the home had settled and the frame was pressing down on them. The skirting wasn't the issue. If your panels are buckling, check our list of [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/) before you spend money on new skirting.
 
-## Real Skirting Cost Examples from Around Marion County
-
-Ranges are useful, but real jobs are better. Here are two recent ones, with the homeowners' permission and rounded numbers.
-
-**Carl in Belleview, 16x76 single-wide.** Carl's original skirting was 20 years old, brittle, and missing panels after a lawn crew backed into it. He wanted straightforward white vinyl, nothing fancy. Tear-out, disposal, 158 linear feet of new panels, vents, and one access door came to $1,850 installed. The job took one day. He'd budgeted $3,000 based on a national cost site, so he put the difference toward a new [vapor barrier](/vapor-barrier-ocala/) while the underside was easy to reach. Smart move, since doing both at once saved him a second mobilization charge.
-
-**Ray in Dunnellon, 28x60 double-wide on a sloped lot.** Ray wanted the faux stone look to match the block homes on his street, and his lot drops about 18 inches from front to back. Between the taller panels on the low side, the stone-pattern material, and extra framing, his total landed at $6,400. That's real money, but two years later it still looks like a site-built foundation, and his realtor cousin figures it added more than it cost to his resale value.
-
-Both of those jobs started with a free measurement visit. If you want the same for your place, [set up your free estimate here](/contact/) or call [(352) 820-4441](tel:+13528204441). We'll tell you honestly whether you need full replacement or just repairs.
+If you're skirting and the underside is already open, it's also a good time to look at the [vapor barrier](/vapor-barrier-ocala/), since both jobs need the same access. Want a number for your place? [Set up your free estimate here](/contact/) or call [(352) 820-4441](tel:+13528204441).
 
 ## DIY Skirting vs. Hiring a Pro
 
@@ -91,7 +83,7 @@ Vinyl skirting is one of the more DIY-friendly projects on a mobile home, so let
 
 A skirting kit for a single-wide runs $700 to $1,400 at supply houses, and a handy homeowner with a helper can install it over a weekend. You'll need a circular saw or snips, a level, a string line, and patience for the cutting. If your lot is flat, your home is level, and you're comfortable with the work, DIY can genuinely save you $500 to $1,200 in labor.
 
-Here's where we tell people to stop and call a professional instead:
+Here's where to stop and call a professional instead:
 
 - **The old skirting failed for a reason you can't name.** Buckling, gaps at the top rail, or panels popping out usually trace back to settling. Fix the cause first.
 - **Your lot slopes more than a few inches.** Stepped bottom track and tapered panels are where DIY jobs go visibly wrong.
@@ -104,15 +96,15 @@ One more honest note: crawling under a mobile home to check the belly and vapor 
 
 The lowest bid is not always the cheapest skirting job. Florida is hard on skirting in ways that thinner material and sloppy installation make worse.
 
-Sun exposure turns bargain-grade vinyl chalky and brittle in a few summers, and brittle panels shatter instead of flexing when something hits them. Afternoon storms drive rain sideways against the panels, so a bottom track that isn't set right lets water pool in the crawl space. And our humidity means any skirting job without proper ventilation traps moisture against your belly board and floor joists.
+Sun exposure turns bargain-grade vinyl chalky and brittle in a few summers, and brittle panels shatter instead of flexing when something hits them. Afternoon storms drive rain sideways against the panels, so a bottom track that isn't set right lets water pool in the crawl space. And Florida humidity means any skirting job without proper ventilation traps moisture against your belly board and floor joists.
 
-There's also the pest issue. Gaps and loose panels are an open invitation for raccoons, opossums, snakes, and feral cats, and once they're in, they tear up vapor barriers and insulation. We've seen $1,000 skirting savings turn into $2,500 in belly repair. If you've already got visitors, read our guide on [animals under a mobile home](/blog/animals-under-mobile-home/) before sealing anything up.
+There's also the pest issue. Gaps and loose panels are an open invitation for raccoons, opossums, snakes, and feral cats, and once they're in, they tear up vapor barriers and insulation. A $1,000 skirting savings can turn into $2,500 in belly repair. If you've already got visitors, read our guide on [animals under a mobile home](/blog/animals-under-mobile-home/) before sealing anything up.
 
 Finally, skirting matters at insurance and inspection time. Missing or damaged skirting gets flagged on four-point inspections, and some Florida carriers won't bind or renew a policy on a mobile home with open, unskirted sections. Spending $300 on panel repairs before an inspection is a lot cheaper than scrambling for coverage after a flag.
 
-Our rule of thumb: buy the best material you'll realistically keep maintained, insist on real ventilation, and never skirt over a problem. Do those three things and your cost per year of service drops even when the upfront price is higher. You can compare all the material options side by side in our full breakdown of [mobile home skirting options](/blog/mobile-home-skirting-options/), and see everything we install on our [mobile home skirting service page](/mobile-home-skirting-ocala/).
+A good rule of thumb: buy the best material you'll realistically keep maintained, insist on real ventilation, and never skirt over a problem. Do those three things and your cost per year of service drops even when the upfront price is higher. You can compare all the material options side by side in our full breakdown of [mobile home skirting options](/blog/mobile-home-skirting-options/), and see our [mobile home skirting service page](/mobile-home-skirting-ocala/).
 
-If you're weighing skirting against other under-home work like leveling, releveling costs are covered in our [mobile home leveling cost guide](/mobile-home-leveling-cost/), and it often makes sense to bundle jobs into one visit. Call [(352) 820-4441](tel:+13528204441) and we'll help you sequence the work so you're not paying twice.
+If you're weighing skirting against other under-home work like leveling, releveling costs are covered in our [mobile home leveling cost guide](/mobile-home-leveling-cost/), and it often makes sense to bundle jobs into one visit. Call [(352) 820-4441](tel:+13528204441) to talk through sequencing the work so you're not paying twice.
 
 ## Frequently Asked Questions
 

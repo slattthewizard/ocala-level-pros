@@ -39,7 +39,7 @@ Central Florida throws three very different soil situations at installers:
 
 Florida also regulates this more tightly than most states. The state requires anchors rated for at least 4,725 pounds of working load, and homes in Wind Zone 2 and Zone 3 need more anchors, spaced closer together, than older installs typically have. You can read the state's installer and installation rules through the [Florida Department of Highway Safety and Motor Vehicles](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/), which oversees mobile home installation licensing in Florida.
 
-If you're not sure what's under your home right now, that's a five minute crawl for us and a free written estimate after. Call [(352) 820-4441](tel:+13528204441) and we'll take a look, no pressure and no invented problems.
+If you're not sure what's under your home right now, that's a quick look under the home and a free written estimate after. Call [(352) 820-4441](tel:+13528204441) and we'll take a look, no pressure and no invented problems.
 
 ## Auger Anchors: The Standard for Central Florida Sand
 
@@ -54,7 +54,7 @@ Two details separate a good auger install from a bad one:
 1. **Stabilizer plates.** Florida requires stabilizer devices on most anchor installs because a bare anchor shaft can slice sideways through sand under load. The plate is driven in against the shaft and stops that lateral movement. Older installs often skipped them. Inspectors notice.
 2. **The probe test.** A licensed installer is supposed to test the soil with a torque probe and match the anchor to the reading. If nobody probed your soil, your anchors were guessed at, not engineered.
 
-Ray in Belleview found this out during a 4-point inspection last spring. His 1998 double wide had 22 auger anchors, all original, and the inspector flagged rust-through on 14 of them plus missing stabilizer plates on every single one. His insurance carrier gave him 30 days. We replaced the 14 failed anchors, added plates throughout, and re-tensioned all his straps for $1,850. His agent accepted the certification the same week. If your anchor heads look scaly or flake when you tap them, read our guide to [rusted mobile home anchors](/blog/rusted-mobile-home-anchors/) before your insurer finds them first.
+A common pattern is an older home with original anchors getting flagged in a 4-point inspection for rust-through and missing stabilizer plates, with the insurer setting a deadline to fix it. If your anchor heads look scaly or flake when you tap them, read our guide to [rusted mobile home anchors](/blog/rusted-mobile-home-anchors/) before your insurer finds them first.
 
 Expect to pay roughly $50 to $85 per auger anchor installed as part of a larger job, more for one-off replacements.
 
@@ -70,9 +70,7 @@ Rock anchors solve this two ways:
 
 Rock anchors typically cost more per point, usually $75 to $120 installed, because of the drilling time. But when the rock is solid, holding power is excellent. Rock doesn't get soggy in a tropical storm.
 
-Donna in Dunnellon had the classic version of this problem. A previous installer had put standard auger anchors under her single wide, and half of them had hit refusal at about 18 inches. They looked installed from above. Underneath, they were barely bit into the ground. During her pre-sale inspection the tester pulled two of them by hand with a strap and a pry bar. We drilled and set 16 rock anchors and re-strapped the home for $2,400, and her sale closed on schedule.
-
-That's the trap with mobile home anchor types on rocky lots: an anchor that couldn't reach depth looks identical to one that did. Only a pull test or an experienced eye under the home tells the difference. If your home is prepping for a sale or an insurance renewal, our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) includes checking every anchor for depth and movement, not just counting heads.
+The trap with mobile home anchor types on rocky lots is that an anchor that couldn't reach depth looks identical to one that did. Only a pull test or an experienced eye under the home tells the difference. If your home is prepping for a sale or an insurance renewal, our [mobile home tie-down service in Ocala](/mobile-home-tie-downs-ocala/) includes checking every anchor for depth and movement, not just counting heads.
 
 ## Concrete Anchors: For Slabs, Runners, and Permanent Foundations
 
@@ -84,13 +82,13 @@ If your home sits on a poured slab or concrete runners, soil anchors are the wro
 
 Concrete anchoring is common on homes being converted to real property, and it's required hardware for an engineer-certified permanent foundation. If you're weighing that route for financing or insurance reasons, our post on [permanent foundations vs piers](/blog/permanent-foundation-vs-piers/) walks through when the conversion actually pays off.
 
-One honest caution: concrete anchors are only as good as the concrete. A cracked 4 inch runner poured in 1985 won't develop the strength the bolt is rated for. We test-drill and sound the concrete before we trust it, and sometimes the right answer is soil anchors beside the runner instead of bolts into it.
+One honest caution: concrete anchors are only as good as the concrete. A cracked 4 inch runner poured in 1985 won't develop the strength the bolt is rated for. The concrete should be test-drilled and sounded before we trust it, and sometimes the right answer is soil anchors beside the runner instead of bolts into it.
 
 Installed cost runs about $60 to $110 per point depending on hardware and concrete condition.
 
 ## Mobile Home Anchor Types Compared: Cost and Holding Power
 
-Here's the whole picture in one table. Prices reflect what we typically see for installed anchors in Marion County as part of a multi-anchor job. Single-anchor service calls cost more per point.
+Here's the whole picture in one table. Prices reflect typical installed anchors in Marion County as part of a multi-anchor job. Single-anchor service calls cost more per point.
 
 | Anchor type | Best soil | Typical installed cost per anchor | Holding strength | Weak spot |
 |---|---|---|---|---|
@@ -105,7 +103,7 @@ For a written quote on your specific home, [request a free estimate](/contact/) 
 
 ## Which Mobile Home Anchor Type Do You Actually Need?
 
-You usually don't get to choose based on preference. The ground chooses. But here's the decision path we follow on every job:
+You usually don't get to choose based on preference. The ground chooses. But here's the decision path to expect from a good installer:
 
 **Step 1: Probe the soil.** A torque probe reading tells us the soil class at anchor depth. Class 2 or 3 soil takes standard augers. A refusal reading within a couple feet means rock hardware.
 
@@ -113,17 +111,15 @@ You usually don't get to choose based on preference. The ground chooses. But her
 
 **Step 3: Match anchors to the tie-down style.** Frame ties, over-the-top straps, and longitudinal stabilizing systems each load anchors at different angles, and anchor angle matters. An anchor installed vertical but loaded diagonally needs a stabilizer plate or it will rotate through the soil. If you're not sure which strap style your home has, our explainer on [frame ties vs over-the-top ties](/blog/frame-ties-vs-over-the-top-ties/) shows the difference with the home's skirting off.
 
-**Step 4: Fix the level first.** Anchors and straps assume the home is sitting square on its piers. Strapping down an unlevel home locks the problem in place. We check level on every anchor job, and if the home needs correction, [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) happens before the straps get tensioned, not after.
+**Step 4: Fix the level first.** Anchors and straps assume the home is sitting square on its piers. Strapping down an unlevel home locks the problem in place. Level should be checked on every anchor job, and if the home needs correction, [mobile home leveling in Ocala](/mobile-home-leveling-ocala/) happens before the straps get tensioned, not after.
 
 A quick word on DIY. Swapping a visible strap buckle or clearing debris from anchor heads is fine homeowner territory. Installing or replacing the anchors themselves is not. Florida requires a licensed installer for anchoring work, the torque equipment isn't rental-store gear, and a mis-set anchor fails exactly when you need it most. This is one of those jobs where doing it yourself can void the insurance benefit you were trying to protect.
-
-Mike in Summerfield learned the cheap version of that lesson. He'd bought a dozen anchors online for $340 and got four of them partway in with a hand tool before hitting soil he couldn't turn through. He called us, we probed the lot, and it turned out his soil needed 5 foot anchors with plates, not the 30 inch ones he'd bought. We installed the correct set for $1,680, and he returned what he could of the online order. His words: "I saved money right up until I didn't."
 
 ## What This Means for Your Insurance and Your Next Inspection
 
 Anchors are one of the four things a Florida 4-point inspection and every tie-down certification looks at, and they're the item homeowners can least see for themselves. The heads sit at dirt level behind skirting. Rust, missing plates, and short-set anchors all hide down there for years.
 
-If your home is more than 15 years old, has never had its anchors inspected, or is heading into a sale or a policy renewal, get eyes under it before the inspector's. We check anchor type, depth, corrosion, plate presence, and strap tension, then give you a written report and a fixed price for anything that needs correcting. Free estimates, licensed and insured, and a 24/7 line for pre-closing and insurance deadline crunches: [(352) 820-4441](tel:+13528204441).
+If your home is more than 15 years old, has never had its anchors inspected, or is heading into a sale or a policy renewal, get eyes under it before the inspector's. A good check covers anchor type, depth, corrosion, plate presence, and strap tension, and ends with a written report and a fixed price for anything that needs correcting. For a free estimate, call [(352) 820-4441](tel:+13528204441).
 
 ## Frequently Asked Questions
 

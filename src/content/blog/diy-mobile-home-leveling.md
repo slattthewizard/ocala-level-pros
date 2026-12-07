@@ -21,7 +21,7 @@ faq:
 ---
 Somewhere in your garage there's a bottle jack, and somewhere in your head there's a voice saying you could level your own mobile home this weekend. Before you crawl under 15,000 pounds of steel and wood with that jack, it's worth knowing exactly what the job involves, because DIY mobile home leveling is one of those projects that looks simple on YouTube and feels very different once you're on your back in a 24-inch crawl space in July.
 
-Here's the honest answer up front. Yes, some homeowners can relevel a mobile home themselves. It's legal for an owner to work on their own home in Florida in most cases, and the basic concept isn't complicated. But the gap between "concept" and "done right" is wide, and the price of getting it wrong is measured in cracked frames, broken piers, and in the worst cases, crushed limbs. Around Ocala and Marion County, we get called out a few times a year to fix DIY jobs that went sideways, and those repairs almost always cost more than the original leveling would have.
+Here's the honest answer up front. Yes, some homeowners can relevel a mobile home themselves. It's legal for an owner to work on their own home in Florida in most cases, and the basic concept isn't complicated. But the gap between "concept" and "done right" is wide, and the price of getting it wrong is measured in cracked frames, broken piers, and in the worst cases, crushed limbs. Repairs to DIY jobs that went sideways almost always cost more than the original leveling would have.
 
 So let's walk through the whole thing honestly. The tools, the steps, the money, and the moments where smart people put the jack down and pick up the phone.
 
@@ -38,7 +38,7 @@ Leveling means raising the low sections of the frame back to a common plane and 
 
 If you've never done it, plan on a full weekend for a single wide and considerably more for a double wide. Pros do a single wide in a day because they've done hundreds. Your first one will not go like their five hundredth.
 
-If you'd rather skip the crawl space entirely, we get it. [Call Ocala Level Pros at (352) 820-4441](tel:+13528204441) and we'll come out, measure everything, and hand you a free written estimate. No pressure, and you'll at least know what the pro price is before you buy tools.
+If you'd rather skip the crawl space entirely, that's a fair call. [Call Ocala Level Pros at (352) 820-4441](tel:+13528204441) for a free written estimate. No pressure, and you'll at least know what the pro price is before you buy tools.
 
 ## The Tools You'll Need and What They Cost
 
@@ -74,23 +74,19 @@ Assuming you've decided to try it, here's the sequence a careful DIYer follows. 
 
 **7. Check your tie-downs when you're done.** Raising the frame changes strap tension. Florida law cares a lot about this, and so does your insurance company. The state's mobile home installation standards are administered by the [Florida Department of Highway Safety and Motor Vehicles](https://www.flhsmv.gov/motor-vehicles-tags-titles/mobile-homes/), and loose or rusted straps are a common 4-point inspection failure. If your straps look questionable, our [tie-down service page](/mobile-home-tie-downs-ocala/) explains what proper anchoring involves.
 
-Written out like that, it sounds manageable. Now let me tell you about a few neighbors of yours.
+Written out like that, it sounds manageable. The next section covers where it tends to go wrong.
 
-## Where DIY Jobs Go Wrong: Three Local Stories
+## Where DIY Jobs Go Wrong
 
-**Gary in Belleview** watched two videos, bought a 12-ton jack, and started lifting his 1998 single wide at the low corner. He raised it almost two inches in one go because "that's where it needed to be." The fast lift cracked drywall in three rooms, popped the kitchen window frame out of square, and split a pier cap. Our releveling quote before he started was $600. The bill after, including pier repair and releveling the twist he'd put into the frame, came to $1,375. The drywall repair was on top of that.
+A common pattern is lifting too fast. A big jump in one go cracks drywall, pops window frames out of square and splits pier caps, and then the frame twist has to be fixed on top of the original leveling. Another is shimming with pine scraps, which compress under point load and leave the home further out of level within a year or two. The smartest DIY move there is, though, is recognizing the moment the job stops being DIY, like when the soil is saturated and the jack pad tilts on the first pump. Back out and get the drainage looked at first.
 
-**Denise in Summerfield** did almost everything right on her double wide, but she shimmed with pressure-treated pine scraps from a fence project. Pine compresses under point load. Fourteen months later her marriage line had opened up, the ceiling seam cracked, and interior doors were sticking again. Releveling with proper hardwood shims and two rebuilt marriage-line piers ran her $1,100. The pine had also crushed unevenly, so the home was further out of level than when she started.
-
-**Ray in Dunnellon** never got past step three, and he's the story we're happiest to tell. He crawled under with his jack, saw the soil was saturated from a wet June, and felt the jack pad tilt on the first pump. He backed out and called us instead. We found a washed-out footer and standing water that needed drainage work before any leveling made sense. His total came to $840 for the leveling plus a graded swale, and nobody got hurt. Ray made the single smartest DIY move there is: recognizing the moment the job stopped being DIY.
-
-If any of these sound like where you're headed, [reach out through our contact form](/contact/) before the small problem becomes a Gary-sized one. Written estimates are free, and telling you "yours is actually fine" costs us nothing.
+If any of this sounds like where you're headed, [reach out through our contact form](/contact/) before the small problem gets bigger. Written estimates are free.
 
 ## DIY vs. Professional Mobile Home Leveling: The Real Math
 
 Money is usually the whole reason people consider DIY, so let's be straight about it.
 
-A pro crew brings a truck full of 20-ton jacks, cribbing, blocks, caps, and hardwood shims. They level a single wide in two to five hours and warranty the work. You bring $350 to $800 in new tools, a free weekend, and a learning curve. If your home just needs routine shimming and your piers are sound, DIY can genuinely save you $200 to $500.
+A pro crew brings a truck full of 20-ton jacks, cribbing, blocks, caps, and hardwood shims, and levels a single wide in two to five hours. You bring $350 to $800 in new tools, a free weekend, and a learning curve. If your home just needs routine shimming and your piers are sound, DIY can genuinely save you $200 to $500.
 
 But the math flips fast when anything is nonstandard. Cracked piers, a twisted frame, soft soil, plumbing that's already tight, a double wide marriage line, or a home that hasn't been releveled in 15 years all raise the odds of the DIY job costing more than the pro job would have. HUD's [manufactured housing program](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome) sets the construction standards these homes are built to, and those standards assume the support system is installed and maintained correctly. When a DIY fix drifts from that, you can create inspection and insurance problems that follow the home for years.
 
@@ -109,9 +105,9 @@ Some situations take DIY off the table completely. Stop and call a pro if you se
 
 And a hard safety rule that applies to everyone, DIY or not: never put any part of your body under the frame unless the home is supported by cribbing or piers, not just the jack. Jacks fail. Hydraulics leak. Sand shifts. Every year people are killed under vehicles and structures held up by nothing but a jack, and a mobile home outweighs your truck several times over.
 
-If you're not sure which side of the line your home falls on, the symptoms usually tell the story. Doors that won't latch, cracks radiating from window corners, and floors that slope toward one end are covered in our guide to the [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/). And if you want to understand what a pro crew actually does before you hire one, [how mobile home leveling works](/blog/how-mobile-home-leveling-works/) walks through our whole process.
+If you're not sure which side of the line your home falls on, the symptoms usually tell the story. Doors that won't latch, cracks radiating from window corners, and floors that slope toward one end are covered in our guide to the [signs your mobile home needs leveling](/blog/signs-mobile-home-needs-leveling/). And if you want to understand what a pro crew actually does before you hire one, [how mobile home leveling works](/blog/how-mobile-home-leveling-works/) walks through the whole process.
 
-The bottom line: DIY mobile home leveling is possible for a sound single wide on good soil with a patient owner who respects the weight involved. For everything else, the pro price is cheaper than it looks once you count tools, time, and the cost of mistakes. [Call (352) 820-4441](tel:+13528204441) for a free written estimate anywhere in Marion, Sumter, or Citrus County, and we'll give you real numbers for your exact home. If you start the DIY job and hit something that worries you, call anyway. We'd rather finish your job than fix it.
+The bottom line: DIY mobile home leveling is possible for a sound single wide on good soil with a patient owner who respects the weight involved. For everything else, the pro price is cheaper than it looks once you count tools, time, and the cost of mistakes. [Call (352) 820-4441](tel:+13528204441) for a free written estimate anywhere in Marion, Sumter, or Citrus County, and you'll get real numbers for your exact home. If you start the DIY job and hit something that worries you, call anyway.
 
 ## Frequently Asked Questions
 
