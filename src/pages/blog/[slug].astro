@@ -27,6 +27,24 @@ const title = post.data.metaTitle ?? post.data.title;
 const navTitle = post.data.navTitle ?? post.data.title;
 const faq = post.data.faq ?? [];
 
+// Cluster each post to its money page, and link related guides in the same cluster.
+const CLUSTERS = [
+  { key: 'skirting', test: /skirting|underpinning|lattice/, href: '/mobile-home-skirting-ocala/', label: 'mobile home skirting in Ocala', pin: 'mobile-home-skirting-cost' },
+  { key: 'vapor', test: /vapor|belly|mold|water-under|crawl-space|encapsulation|moisture|drain-pipe|termite|animals/, href: '/vapor-barrier-ocala/', label: 'vapor barrier and underbelly repair in Ocala', pin: 'best-vapor-barrier-mobile-home' },
+  { key: 'tiedown', test: /tie-down|anchor|strap|wind|hurricane|frame-ties|four-point|flood|frame-rust|carport/, href: '/mobile-home-tie-downs-ocala/', label: 'tie-downs and anchor certifications in Ocala', pin: 'florida-mobile-home-tie-down-requirements' },
+  { key: 'foundation', test: /foundation|pier|jacks|soil|fha|hud|serial|setup|permit|pre-1976|axles|data-plate/, href: '/mobile-home-leveling-ocala/', label: 'mobile home leveling in Ocala', pin: 'permanent-foundation-vs-piers' },
+  { key: 'leveling', test: /./, href: '/mobile-home-leveling-ocala/', label: 'mobile home leveling in Ocala', pin: 'signs-mobile-home-needs-leveling' },
+];
+const clusterOf = (slug) => CLUSTERS.find(c => c.test.test(slug));
+const cluster = clusterOf(post.slug);
+const allPosts = await getCollection('blog');
+const sameCluster = allPosts
+  .filter(p => p.slug !== post.slug && clusterOf(p.slug).key === cluster.key)
+  .sort((a, b) => (b.data.publishedDate || '').localeCompare(a.data.publishedDate || ''));
+const pinned = sameCluster.find(p => p.slug === cluster.pin);
+const related = [...(pinned ? [pinned] : []), ...sameCluster.filter(p => p !== pinned)].slice(0, 4);
+const isCostPost = /cost/.test(post.slug);
+
 const breadcrumbSchema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -166,12 +184,26 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
 
       <div class="article-content">
         <Content />
+        <div style="margin-top:40px;padding:24px 26px;background:#F5F0E4;border:1px solid #E4DCC8;border-radius:8px;">
+          <p style="font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;color:#1F6D5A;margin:0 0 8px;">In Ocala or Marion County?</p>
+          <p style="font-size:15px;line-height:1.7;color:#555;margin:0;">See our page on <a href={cluster.href} style="color:#E07B1F;font-weight:600;">{cluster.label}</a>{isCostPost ? (<span>, or the <a href="/mobile-home-leveling-cost/" style="color:#E07B1F;font-weight:600;">mobile home leveling cost guide</a></span>) : null}, or call <a href="tel:+13528204441" style="color:#E07B1F;font-weight:600;">(352) 820-4441</a> to reach a local contractor for a free estimate.</p>
+        </div>
+        {related.length > 0 && (
+          <div style="margin-top:32px;">
+            <p style="font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;color:#1F6D5A;margin:0 0 12px;">Related guides</p>
+            <ul style="padding-left:18px;margin:0;">
+              {related.map(p => (
+                <li style="margin-bottom:8px;"><a href={`/blog/${p.slug}/`} style="color:#E07B1F;font-weight:600;">{p.data.navTitle ?? p.data.title}</a></li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
 
       <aside>
         <div style="background:#F5F0E4;border:1px solid #E4DCC8;border-radius:8px;padding:28px;margin-bottom:24px;">
           <h3 style="font-family:'Poppins',sans-serif;font-weight:700;font-size:20px;color:#1F6D5A;margin-bottom:12px;">Sloping Floors? Sticking Doors?</h3>
-          <p style="font-size:14px;line-height:1.7;color:#555;margin-bottom:20px;">A licensed mobile home specialist will inspect your piers and tie-downs and give you a clear written estimate before any work starts.</p>
+          <p style="font-size:14px;line-height:1.7;color:#555;margin-bottom:20px;">A local mobile home contractor can inspect your piers and tie-downs and give you a written estimate before any work starts.</p>
           <a href="/contact/" class="btn-primary-blog" style="width:100%;justify-content:center;margin-bottom:12px;">Request Estimate</a>
           <a href="tel:+13528204441" class="btn-copper-blog" style="width:100%;justify-content:center;">Call (352) 820-4441</a>
         </div>
@@ -208,7 +240,7 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
 <!-- CTA BANNER -->
 <section style="background:linear-gradient(135deg, #1F6D5A 0%, #2A8570 50%, #1F6D5A 100%);padding:64px 24px;text-align:center;">
   <h2 style="font-family:'Poppins',sans-serif;font-size:clamp(26px,4vw,40px);font-weight:700;color:#F5F0E4;margin-bottom:16px;">Mobile Home Trouble in Ocala & Marion County?</h2>
-  <p style="font-size:16px;color:rgba(245,240,228,0.8);margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto;">Get a free, no-obligation estimate from a licensed mobile home leveling specialist. Insurance certification requests handled fast.</p>
+  <p style="font-size:16px;color:rgba(245,240,228,0.8);margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto;">Get a free, no-obligation estimate from a local mobile home contractor.</p>
   <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
     <a href="/contact/" class="btn-primary-blog" style="background:#F5F0E4;color:#1F6D5A;border-color:#F5F0E4;font-weight:700;">Get Free Estimate</a>
     <a href="tel:+13528204441" class="btn-primary-blog" style="background:transparent;border-color:rgba(245,240,228,0.5);color:#F5F0E4;">Call (352) 820-4441</a>
