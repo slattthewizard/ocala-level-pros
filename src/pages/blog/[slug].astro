@@ -149,7 +149,7 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
     <li>/</li>
     <li><a href="/blog/" style="color:#E07B1F;text-decoration:none;">Blog</a></li>
     <li>/</li>
-    <li style="color:#333A3F;">{post.data.navTitle ?? post.data.title}</li>
+    <li style="color:#333A3F;">{post.data.title}</li>
   </ol>
 </nav>
 
@@ -193,7 +193,7 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
             <p style="font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;color:#1F6D5A;margin:0 0 12px;">Related guides</p>
             <ul style="padding-left:18px;margin:0;">
               {related.map(p => (
-                <li style="margin-bottom:8px;"><a href={`/blog/${p.slug}/`} style="color:#E07B1F;font-weight:600;">{p.data.navTitle ?? p.data.title}</a></li>
+                <li style="margin-bottom:8px;"><a href={`/blog/${p.slug}/`} style="color:#E07B1F;font-weight:600;">{p.data.title}</a></li>
               ))}
             </ul>
           </div>
