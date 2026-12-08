@@ -376,7 +376,8 @@
   },
   {
     "draft": "drafts/brick-skirting-mobile-home-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-08T04:03:01.341704Z"
   },
   {
     "draft": "drafts/mobile-home-frame-rust-2026-11-23.md",
