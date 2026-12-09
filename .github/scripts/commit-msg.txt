@@ -1,1 +1,1 @@
-Publish blog post: brick-skirting-mobile-home
+Publish blog post: mobile-home-frame-rust
