@@ -1,1 +1,1 @@
-Publish blog post: mobile-home-frame-rust
+Publish blog post: drain-pipe-under-mobile-home
